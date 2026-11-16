@@ -1,0 +1,26 @@
+# Legacy detection placeholders are retained; active provisional strategies live in speech_style.yaml.
+extension:
+  duration_threshold: null
+  min_volume_threshold: null
+emphasis:
+  pitch_threshold: null
+  volume_threshold: null
+pause:
+  duration_threshold: null
+pitch_mapping:
+  low_color: "#83BF9A"
+  neutral_color: "#FFFFFF"
+  high_color: "#D35634"
+volume_mapping:
+  font_weights: [300, 500, 700, 900]
+punctuation:
+  extension: "~"
+  emphasis: "!"
+  pause_before: "…"
+  suffix_order: [extension, emphasis]
+caption:
+  font_family: "Noto Sans KR"
+  font_size_px: 18
+  text_color: "#FFFFFF"
+  background_color: "#000000BF"
+  max_lines: 2

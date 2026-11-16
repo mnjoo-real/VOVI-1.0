@@ -1,0 +1,477 @@
+{
+  "metrics": {
+    "neutral_minority_only": {
+      "full_test": {
+        "distribution": {
+          "n": 6585,
+          "soft_cross_entropy": 1.6499828100204468,
+          "target_entropy": 0.548130452632904,
+          "kl_target_to_prediction": 1.1018521785736084,
+          "brier_sum_classes": 0.3542559742927551,
+          "expected_vote_agreement": 0.49497342109680176
+        },
+        "strict_majority": {
+          "n": 5481,
+          "macro_f1": 0.5616991716916598,
+          "uar_present_classes": 0.6001250884818375,
+          "n_present_classes": 7,
+          "accuracy": 0.6126619230067506
+        }
+      },
+      "unanimous_test": {
+        "distribution": {
+          "n": 2011,
+          "soft_cross_entropy": 0.7229159474372864,
+          "target_entropy": 0.0,
+          "kl_target_to_prediction": 0.7229159474372864,
+          "brier_sum_classes": 0.33014532923698425,
+          "expected_vote_agreement": 0.7707608342170715
+        },
+        "strict_majority": {
+          "n": 2011,
+          "macro_f1": 0.649762371867025,
+          "uar_present_classes": 0.7715237312997486,
+          "n_present_classes": 7,
+          "accuracy": 0.7707608155146694
+        }
+      },
+      "exclude_mixed_test": {
+        "distribution": {
+          "n": 2764,
+          "soft_cross_entropy": 0.9387860894203186,
+          "target_entropy": 0.13632525503635406,
+          "kl_target_to_prediction": 0.8024607300758362,
+          "brier_sum_classes": 0.3347524106502533,
+          "expected_vote_agreement": 0.7015195488929749
+        },
+        "strict_majority": {
+          "n": 2764,
+          "macro_f1": 0.6305935309705922,
+          "uar_present_classes": 0.7279724278919903,
+          "n_present_classes": 7,
+          "accuracy": 0.7279305354558611
+        }
+      },
+      "include_mixed_test": {
+        "distribution": {
+          "n": 3661,
+          "soft_cross_entropy": 1.1278966665267944,
+          "target_entropy": 0.22552962601184845,
+          "kl_target_to_prediction": 0.902367115020752,
+          "brier_sum_classes": 0.34760791063308716,
+          "expected_vote_agreement": 0.6504780054092407
+        },
+        "strict_majority": {
+          "n": 3661,
+          "macro_f1": 0.6278626500266989,
+          "uar_present_classes": 0.692711399425531,
+          "n_present_classes": 7,
+          "accuracy": 0.6935263589183284
+        }
+      },
+      "neutral_minority_only_test": {
+        "distribution": {
+          "n": 2537,
+          "soft_cross_entropy": 0.9028384685516357,
+          "target_entropy": 0.10374917089939117,
+          "kl_target_to_prediction": 0.7990893125534058,
+          "brier_sum_classes": 0.3392540514469147,
+          "expected_vote_agreement": 0.7130469083786011
+        },
+        "strict_majority": {
+          "n": 2537,
+          "macro_f1": 0.6122945332698724,
+          "uar_present_classes": 0.7400942104947744,
+          "n_present_classes": 7,
+          "accuracy": 0.731572723689397
+        }
+      }
+    },
+    "existing_all_softlabel": {
+      "full_test": {
+        "distribution": {
+          "n": 6585,
+          "soft_cross_entropy": 1.199788212776184,
+          "target_entropy": 0.548130452632904,
+          "kl_target_to_prediction": 0.65165776014328,
+          "brier_sum_classes": 0.23183634877204895,
+          "expected_vote_agreement": 0.5699923634529114
+        },
+        "strict_majority": {
+          "n": 5481,
+          "macro_f1": 0.6414176335386247,
+          "uar_present_classes": 0.6109298024485028,
+          "n_present_classes": 7,
+          "accuracy": 0.7006020799124247
+        }
+      },
+      "unanimous_test": {
+        "distribution": {
+          "n": 2011,
+          "soft_cross_entropy": 0.5510761141777039,
+          "target_entropy": 0.0,
+          "kl_target_to_prediction": 0.5510761141777039,
+          "brier_sum_classes": 0.2500954270362854,
+          "expected_vote_agreement": 0.8582794666290283
+        },
+        "strict_majority": {
+          "n": 2011,
+          "macro_f1": 0.7713622816526965,
+          "uar_present_classes": 0.7835042458629561,
+          "n_present_classes": 7,
+          "accuracy": 0.8582794629537543
+        }
+      },
+      "exclude_mixed_test": {
+        "distribution": {
+          "n": 2764,
+          "soft_cross_entropy": 0.7092748284339905,
+          "target_entropy": 0.13632525503635406,
+          "kl_target_to_prediction": 0.5729495286941528,
+          "brier_sum_classes": 0.2475673109292984,
+          "expected_vote_agreement": 0.7878437638282776
+        },
+        "strict_majority": {
+          "n": 2764,
+          "macro_f1": 0.7429154955044275,
+          "uar_present_classes": 0.7350075696417385,
+          "n_present_classes": 7,
+          "accuracy": 0.8198263386396527
+        }
+      },
+      "include_mixed_test": {
+        "distribution": {
+          "n": 3661,
+          "soft_cross_entropy": 0.8342128992080688,
+          "target_entropy": 0.22552962601184845,
+          "kl_target_to_prediction": 0.6086833477020264,
+          "brier_sum_classes": 0.250448614358902,
+          "expected_vote_agreement": 0.7349904775619507
+        },
+        "strict_majority": {
+          "n": 3661,
+          "macro_f1": 0.7237499799396038,
+          "uar_present_classes": 0.708254045372893,
+          "n_present_classes": 7,
+          "accuracy": 0.7842119639442775
+        }
+      },
+      "neutral_minority_only_test": {
+        "distribution": {
+          "n": 2537,
+          "soft_cross_entropy": 0.669175386428833,
+          "target_entropy": 0.10374917089939117,
+          "kl_target_to_prediction": 0.5654261708259583,
+          "brier_sum_classes": 0.24657376110553741,
+          "expected_vote_agreement": 0.8057547807693481
+        },
+        "strict_majority": {
+          "n": 2537,
+          "macro_f1": 0.7252548252501443,
+          "uar_present_classes": 0.7466743931908375,
+          "n_present_classes": 7,
+          "accuracy": 0.8312968072526606
+        }
+      }
+    },
+    "previous_unanimous_balanced": {
+      "full_test": {
+        "distribution": {
+          "n": 6585,
+          "soft_cross_entropy": 1.7881765365600586,
+          "target_entropy": 0.548130452632904,
+          "kl_target_to_prediction": 1.2400460243225098,
+          "brier_sum_classes": 0.37729591131210327,
+          "expected_vote_agreement": 0.5031131505966187
+        },
+        "strict_majority": {
+          "n": 5481,
+          "macro_f1": 0.5638235914925104,
+          "uar_present_classes": 0.5798470195439426,
+          "n_present_classes": 7,
+          "accuracy": 0.6219667943805874
+        }
+      },
+      "unanimous_test": {
+        "distribution": {
+          "n": 2011,
+          "soft_cross_entropy": 0.6579462289810181,
+          "target_entropy": 0.0,
+          "kl_target_to_prediction": 0.6579462289810181,
+          "brier_sum_classes": 0.30231669545173645,
+          "expected_vote_agreement": 0.7881650924682617
+        },
+        "strict_majority": {
+          "n": 2011,
+          "macro_f1": 0.6698975760350337,
+          "uar_present_classes": 0.746603953062348,
+          "n_present_classes": 7,
+          "accuracy": 0.7881650919940328
+        }
+      },
+      "exclude_mixed_test": {
+        "distribution": {
+          "n": 2764,
+          "soft_cross_entropy": 0.9295135140419006,
+          "target_entropy": 0.13632525503635406,
+          "kl_target_to_prediction": 0.7931881546974182,
+          "brier_sum_classes": 0.31961435079574585,
+          "expected_vote_agreement": 0.7187409996986389
+        },
+        "strict_majority": {
+          "n": 2764,
+          "macro_f1": 0.6481051639434879,
+          "uar_present_classes": 0.7052253068147953,
+          "n_present_classes": 7,
+          "accuracy": 0.7474674384949349
+        }
+      },
+      "include_mixed_test": {
+        "distribution": {
+          "n": 3661,
+          "soft_cross_entropy": 1.1412094831466675,
+          "target_entropy": 0.22552962601184845,
+          "kl_target_to_prediction": 0.9156798124313354,
+          "brier_sum_classes": 0.33911198377609253,
+          "expected_vote_agreement": 0.6667030453681946
+        },
+        "strict_majority": {
+          "n": 3661,
+          "macro_f1": 0.6457450365313889,
+          "uar_present_classes": 0.6802867398350998,
+          "n_present_classes": 7,
+          "accuracy": 0.7110079213329691
+        }
+      },
+      "neutral_minority_only_test": {
+        "distribution": {
+          "n": 2537,
+          "soft_cross_entropy": 0.8851074576377869,
+          "target_entropy": 0.10374917089939117,
+          "kl_target_to_prediction": 0.7813582420349121,
+          "brier_sum_classes": 0.3212701678276062,
+          "expected_vote_agreement": 0.7301537394523621
+        },
+        "strict_majority": {
+          "n": 2537,
+          "macro_f1": 0.6304987981482711,
+          "uar_present_classes": 0.7150722941491537,
+          "n_present_classes": 7,
+          "accuracy": 0.7508868742609381
+        }
+      }
+    },
+    "previous_exclude_mixed": {
+      "full_test": {
+        "distribution": {
+          "n": 6585,
+          "soft_cross_entropy": 1.5673637390136719,
+          "target_entropy": 0.548130452632904,
+          "kl_target_to_prediction": 1.0192333459854126,
+          "brier_sum_classes": 0.33294355869293213,
+          "expected_vote_agreement": 0.5056340098381042
+        },
+        "strict_majority": {
+          "n": 5481,
+          "macro_f1": 0.5751874283208441,
+          "uar_present_classes": 0.6043757276287476,
+          "n_present_classes": 7,
+          "accuracy": 0.6232439335887612
+        }
+      },
+      "unanimous_test": {
+        "distribution": {
+          "n": 2011,
+          "soft_cross_entropy": 0.6803262829780579,
+          "target_entropy": 0.0,
+          "kl_target_to_prediction": 0.6803262829780579,
+          "brier_sum_classes": 0.3124229907989502,
+          "expected_vote_agreement": 0.7841869592666626
+        },
+        "strict_majority": {
+          "n": 2011,
+          "macro_f1": 0.6810220209975446,
+          "uar_present_classes": 0.7840176698681779,
+          "n_present_classes": 7,
+          "accuracy": 0.7841869716558926
+        }
+      },
+      "exclude_mixed_test": {
+        "distribution": {
+          "n": 2764,
+          "soft_cross_entropy": 0.8826171159744263,
+          "target_entropy": 0.13632525503635406,
+          "kl_target_to_prediction": 0.7462918758392334,
+          "brier_sum_classes": 0.3145960867404938,
+          "expected_vote_agreement": 0.7172214388847351
+        },
+        "strict_majority": {
+          "n": 2764,
+          "macro_f1": 0.6583124500530688,
+          "uar_present_classes": 0.7377423232184066,
+          "n_present_classes": 7,
+          "accuracy": 0.7445730824891461
+        }
+      },
+      "include_mixed_test": {
+        "distribution": {
+          "n": 3661,
+          "soft_cross_entropy": 1.0699384212493896,
+          "target_entropy": 0.22552962601184845,
+          "kl_target_to_prediction": 0.8444087505340576,
+          "brier_sum_classes": 0.32928842306137085,
+          "expected_vote_agreement": 0.6614586710929871
+        },
+        "strict_majority": {
+          "n": 3661,
+          "macro_f1": 0.6434251985731645,
+          "uar_present_classes": 0.6968543760754284,
+          "n_present_classes": 7,
+          "accuracy": 0.7039060366020213
+        }
+      },
+      "neutral_minority_only_test": {
+        "distribution": {
+          "n": 2537,
+          "soft_cross_entropy": 0.8519150018692017,
+          "target_entropy": 0.10374917089939117,
+          "kl_target_to_prediction": 0.7481658458709717,
+          "brier_sum_classes": 0.3206155598163605,
+          "expected_vote_agreement": 0.7273945808410645
+        },
+        "strict_majority": {
+          "n": 2537,
+          "macro_f1": 0.6414677253761736,
+          "uar_present_classes": 0.7540790138357912,
+          "n_present_classes": 7,
+          "accuracy": 0.7461568782026015
+        }
+      }
+    },
+    "previous_include_mixed": {
+      "full_test": {
+        "distribution": {
+          "n": 6585,
+          "soft_cross_entropy": 1.41071617603302,
+          "target_entropy": 0.548130452632904,
+          "kl_target_to_prediction": 0.8625858426094055,
+          "brier_sum_classes": 0.29308992624282837,
+          "expected_vote_agreement": 0.5340622663497925
+        },
+        "strict_majority": {
+          "n": 5481,
+          "macro_f1": 0.6245050949751638,
+          "uar_present_classes": 0.6530243487025347,
+          "n_present_classes": 7,
+          "accuracy": 0.6648421820835614
+        }
+      },
+      "unanimous_test": {
+        "distribution": {
+          "n": 2011,
+          "soft_cross_entropy": 0.6153982877731323,
+          "target_entropy": 0.0,
+          "kl_target_to_prediction": 0.6153982877731323,
+          "brier_sum_classes": 0.28522950410842896,
+          "expected_vote_agreement": 0.816011905670166
+        },
+        "strict_majority": {
+          "n": 2011,
+          "macro_f1": 0.7486807199464761,
+          "uar_present_classes": 0.840701380996296,
+          "n_present_classes": 7,
+          "accuracy": 0.8160119343610144
+        }
+      },
+      "exclude_mixed_test": {
+        "distribution": {
+          "n": 2764,
+          "soft_cross_entropy": 0.8114801645278931,
+          "target_entropy": 0.13632525503635406,
+          "kl_target_to_prediction": 0.6751549243927002,
+          "brier_sum_classes": 0.2883683443069458,
+          "expected_vote_agreement": 0.7460202574729919
+        },
+        "strict_majority": {
+          "n": 2764,
+          "macro_f1": 0.7038312736687283,
+          "uar_present_classes": 0.7720472732126814,
+          "n_present_classes": 7,
+          "accuracy": 0.7760492040520984
+        }
+      },
+      "include_mixed_test": {
+        "distribution": {
+          "n": 3661,
+          "soft_cross_entropy": 0.942203938961029,
+          "target_entropy": 0.22552962601184845,
+          "kl_target_to_prediction": 0.7166743874549866,
+          "brier_sum_classes": 0.28931206464767456,
+          "expected_vote_agreement": 0.7004097700119019
+        },
+        "strict_majority": {
+          "n": 3661,
+          "macro_f1": 0.7051877597044804,
+          "uar_present_classes": 0.7526409564143303,
+          "n_present_classes": 7,
+          "accuracy": 0.7500682873531822
+        }
+      },
+      "neutral_minority_only_test": {
+        "distribution": {
+          "n": 2537,
+          "soft_cross_entropy": 0.7767326831817627,
+          "target_entropy": 0.10374917089939117,
+          "kl_target_to_prediction": 0.6729834675788879,
+          "brier_sum_classes": 0.291964054107666,
+          "expected_vote_agreement": 0.7584548592567444
+        },
+        "strict_majority": {
+          "n": 2537,
+          "macro_f1": 0.6858181339682882,
+          "uar_present_classes": 0.7831806964919427,
+          "n_present_classes": 7,
+          "accuracy": 0.7800551832873472
+        }
+      }
+    }
+  },
+  "selection": {
+    "neutral_minority_only": {
+      "best_epoch": 79,
+      "epochs_run": 99,
+      "common_dev_balanced_soft_ce": 1.1408990621566772
+    }
+  },
+  "verification": {
+    "neutral_minority_only": {
+      "checkpoint_sha256": "6f11a5d9feee3c819de57c5219ea06523f332e6ad8bbd4ba64a54dc7b676dbed",
+      "probabilities_valid": true
+    },
+    "existing_all_softlabel": {
+      "checkpoint_sha256": "9bbaedb64f19eb34ac071b133f270e276853ec3eb7e33151557bcebaa8d556fe",
+      "probabilities_valid": true
+    },
+    "previous_unanimous_balanced": {
+      "checkpoint_sha256": "1c8c0a67402a76b8f7445f1a7a77b73acc55fa697ea7c4858823e29dc1119ada",
+      "probabilities_valid": true
+    },
+    "previous_exclude_mixed": {
+      "checkpoint_sha256": "aba9f6ccb70aa1db5eb64fe664bf070bc2a6d0c8797e02e66e31def00c0c48f3",
+      "probabilities_valid": true
+    },
+    "previous_include_mixed": {
+      "checkpoint_sha256": "6b1a55e77609a08ade1cfe13dbea05cd71ca83270142e9f25aae5b766819b6fc",
+      "probabilities_valid": true
+    }
+  },
+  "scope_counts": {
+    "full_test": 6585,
+    "unanimous_test": 2011,
+    "exclude_mixed_test": 2764,
+    "include_mixed_test": 3661,
+    "neutral_minority_only_test": 2537
+  },
+  "elapsed_seconds": 53.57549239997752,
+  "production_updated": false
+}

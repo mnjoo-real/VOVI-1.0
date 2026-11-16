@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "windows": 1026,
+  "ok": 1013,
+  "exact_silence": 13,
+  "errors": 0,
+  "ordered_unique_windows": true,
+  "end_of_file_covered": true,
+  "jsonl_csv_sqlite_match": true,
+  "sqlite_integrity": "ok",
+  "interactive_javascript_syntax": "ok",
+  "calibration_applied": false,
+  "human_accuracy_evaluated": false
+}

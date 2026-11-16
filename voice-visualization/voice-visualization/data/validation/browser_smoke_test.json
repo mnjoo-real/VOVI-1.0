@@ -1,0 +1,24 @@
+{
+  "browser": "Chrome headless",
+  "event_state": {
+    "event": "emphasis_positive_word_0007_0003",
+    "word": "짧은 — positive",
+    "audioDuration": 3.44,
+    "preview": "여러분 이 짧은!",
+    "previewPaused": true
+  },
+  "checks": [
+    "category/event loading",
+    "native event audio playback",
+    "unchanged production iframe preview",
+    "explicit judgment save",
+    "real JSON download",
+    "cache restoration",
+    "pause category",
+    "no auto-judgments"
+  ],
+  "result": "PASS",
+  "human_annotations_created": false,
+  "test_annotation_location": "isolated temporary browser profile only; cache cleared",
+  "judgment_accuracy_assessed": false
+}

@@ -1,0 +1,49 @@
+{
+  "label": "NOISE",
+  "split": "calibration",
+  "source": "hardware",
+  "distance_m": 0.5,
+  "angle_deg": null,
+  "note": "venue noise 2",
+  "gains": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "noise_power": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "floor": 0.002,
+  "threshold_db": 3,
+  "seconds": 10.0,
+  "warmup_s": 1,
+  "interval_s": 0.5,
+  "window_packets": 32,
+  "sample_rate": 16000,
+  "oled_updates": false,
+  "save_raw": false,
+  "stream": "energy",
+  "highpass_hz": 150.0,
+  "offset_db": 0.0,
+  "noise_profile": null,
+  "direction_frame": "wearer_mic12_right_mic34_left_v1",
+  "left_mics": [
+    3,
+    4
+  ],
+  "right_mics": [
+    1,
+    2
+  ],
+  "trial_id": "20261024T015014Z_noise_ee72e4",
+  "status": "complete",
+  "rows": 19,
+  "started_utc": "2026-10-24T01:50:14.159270+00:00",
+  "gaps": [],
+  "gap_total_s": 0,
+  "ended_utc": "2026-10-24T01:50:25.179592+00:00"
+}

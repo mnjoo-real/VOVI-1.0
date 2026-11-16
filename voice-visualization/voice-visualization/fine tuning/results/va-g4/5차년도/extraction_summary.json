@@ -1,0 +1,12 @@
+{
+  "status_counts": {
+    "ok": 10011
+  },
+  "expected_rows": 10011,
+  "completed": 10011,
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "accuracy_evaluated": false,
+  "thresholds_fitted": false,
+  "training": false,
+  "note": "One VA per audio; annotator rows repeat that prediction and are not independent recordings."
+}

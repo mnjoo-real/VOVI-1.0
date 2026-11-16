@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoVi caption visualization prototype</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="emotion.css">
+</head>
+<body>
+<main>
+<h1>VoVi caption visualization prototype</h1>
+<p><a href="live.html">실시간 마이크 자막</a></p>
+<p>Caption replay research prototype · See loading status for timeline source</p>
+<label for="condition">Visualization condition</label>
+<select id="condition"><option value="stt">Only STT</option><option value="ahn">Ahn</option><option value="ahn" data-emotion="emoji">Ahn + Emotion → Emoji</option></select>
+<div class="stage" aria-label="Caption visualization area"><div id="emotion-indicator" class="emotion-indicator" hidden></div><div id="caption" lang="ko" hidden></div></div>
+<audio id="audio" controls preload="auto"></audio>
+<button id="restart" disabled>Restart</button>
+<p id="status" role="status">Loading timeline...</p>
+<details id="debug-panel" hidden><summary>Developer word inspection</summary><output id="debug"></output></details>
+</main>
+<script src="emoji-catalog.js"></script><script src="emotion.js"></script><script src="app.js"></script><script src="emotion-replay.js"></script>
+</body>
+</html>

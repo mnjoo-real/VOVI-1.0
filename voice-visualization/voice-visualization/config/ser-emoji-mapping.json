@@ -1,0 +1,54 @@
+{
+  "version": "2026-10-22-user-confirmed-v1",
+  "label_space": "vovi-seven-emotion-soft-labels",
+  "status": "user_confirmed_mapping",
+  "human_suitability_validated": false,
+  "mapping": {
+    "happiness": "smiling_eyes",
+    "angry": "angry",
+    "disgust": "steam",
+    "fear": "screaming",
+    "neutral": "neutral",
+    "sadness": "pensive",
+    "surprise": "open_mouth"
+  },
+  "rationale": "User-selected seven emotion emoji mapping, confirmed 2026-10-22.",
+  "evaluation_note": "Existing internal holdout class metrics describe SER, not emoji suitability or live accuracy. Human general-listener and DHH evaluation is deferred to future work.",
+  "items": {
+    "smiling_eyes": {
+      "glyph": "😊",
+      "role": "happiness",
+      "asset_url": "assets/twemoji-14.0.2/1f60a.svg"
+    },
+    "angry": {
+      "glyph": "😡",
+      "role": "angry",
+      "asset_url": "assets/twemoji-14.0.2/1f621.svg"
+    },
+    "steam": {
+      "glyph": "😤",
+      "role": "disgust",
+      "asset_url": "assets/twemoji-14.0.2/1f624.svg"
+    },
+    "screaming": {
+      "glyph": "😱",
+      "role": "fear",
+      "asset_url": "assets/twemoji-14.0.2/1f631.svg"
+    },
+    "neutral": {
+      "glyph": "😐",
+      "role": "neutral",
+      "asset_url": "assets/twemoji-14.0.2/1f610.svg"
+    },
+    "pensive": {
+      "glyph": "😔",
+      "role": "sadness",
+      "asset_url": "assets/twemoji-14.0.2/1f614.svg"
+    },
+    "open_mouth": {
+      "glyph": "😮",
+      "role": "surprise",
+      "asset_url": "assets/twemoji-14.0.2/1f62e.svg"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "tests": [
+    "3 analytic selection/loss tests",
+    "subset inclusion and original 4:1 targets",
+    "split count consistency",
+    "recomputed all confusion macro-F1",
+    "unique test IDs and normalized probabilities"
+  ],
+  "subset_sizes": {
+    "exclude_mixed": 18902,
+    "include_mixed": 24929
+  }
+}

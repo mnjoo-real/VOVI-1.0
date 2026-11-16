@@ -1,0 +1,11 @@
+# Engineering decision rules; not research significance thresholds.
+counts: {continuous_only_f0: 12, f0_disagreement: 8, new_pause: 12, weight_900: 15, emphasis: 8, extension: 8}
+duration_edges: [0.0, 0.2, 0.3, 0.5, null]
+duration_bin_quota: 3
+pause_edges: [0.4599999999999938, 0.65, 1.2, null]
+pause_bin_quota: 4
+minimum_completion: 0.90
+minimum_judgeable_f0_per_group: 3
+acceptable_continuous_only_rate: 0.80
+maximum_clearly_implausible_rate: 0.20
+context_seconds: 1.5

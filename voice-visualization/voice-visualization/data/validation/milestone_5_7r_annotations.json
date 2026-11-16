@@ -1,0 +1,2258 @@
+{
+  "review_version": "milestone_5_7r",
+  "workflow_version": "milestone_5_7r",
+  "UI_language": "ko",
+  "reviewer": null,
+  "dataset_id": "aa55c3340b2a883efc9b376be6ec4848b57e0108a4d490dacccdf3a77e2befa8",
+  "source_timeline_sha256": "4218025a4d8ab65b2d1217b4073d5a65708abcd392e2810822587488568cf42b",
+  "selected_unique": 56,
+  "completed": 56,
+  "events": [
+    {
+      "event_id": "review_5_7_word_0001_0001",
+      "canonical_id": "word_0001_0001",
+      "categories": [
+        "extension"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "extension": "not_elongated"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T13:49:40.746Z"
+    },
+    {
+      "event_id": "review_5_7_word_0004_0002",
+      "canonical_id": "word_0004_0002",
+      "categories": [
+        "weight_900"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:35:15.283Z"
+    },
+    {
+      "event_id": "review_5_7_word_0005_0002",
+      "canonical_id": "word_0005_0002",
+      "categories": [
+        "continuous_only_f0"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "f0_plausibility": "plausible"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T13:51:42.672Z",
+        "revealed_at": "2026-10-06T13:52:04.728Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "continuous",
+          "frequency_hz": 152.82122781686914,
+          "used_at": "2026-10-06T13:52:09.662Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 152.82122781686914,
+          "used_at": "2026-10-06T13:52:12.389Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 152.82122781686914,
+          "used_at": "2026-10-06T13:52:28.036Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 152.82122781686914,
+          "used_at": "2026-10-06T13:52:30.167Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 152.82122781686914,
+          "used_at": "2026-10-06T13:52:31.692Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 152.82122781686914,
+          "used_at": "2026-10-06T13:52:32.935Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 152.82122781686914,
+          "used_at": "2026-10-06T13:53:07.495Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T13:53:18.401Z"
+    },
+    {
+      "event_id": "review_5_7_word_0005_0007",
+      "canonical_id": "word_0005_0007",
+      "categories": [
+        "continuous_only_f0"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "f0_plausibility": "questionable"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T13:53:46.728Z",
+        "revealed_at": "2026-10-06T13:53:49.687Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T13:53:51.910Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T13:53:53.544Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T13:54:00.601Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T13:54:21.723Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T13:54:23.996Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T13:54:27.499Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T13:54:40.329Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T14:35:32.487Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T14:35:38.847Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T14:35:53.699Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T14:36:09.618Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T14:36:17.171Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T14:36:28.937Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T14:36:29.949Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T14:36:37.042Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T14:36:50.191Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 135.36407982952485,
+          "used_at": "2026-10-06T14:37:05.610Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:37:08.991Z"
+    },
+    {
+      "event_id": "review_5_7_word_0007_0003",
+      "canonical_id": "word_0007_0003",
+      "categories": [
+        "emphasis"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "emphasis": "possibly_emphasized"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T13:55:19.224Z"
+    },
+    {
+      "event_id": "review_5_7_word_0012_0007",
+      "canonical_id": "word_0012_0007",
+      "categories": [
+        "continuous_only_f0"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "clearly_voiced": "partly",
+        "f0_plausibility": "plausible"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T13:55:41.524Z",
+        "revealed_at": "2026-10-06T13:55:44.085Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "continuous",
+          "frequency_hz": 184.9127823656466,
+          "used_at": "2026-10-06T13:55:54.415Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 184.9127823656466,
+          "used_at": "2026-10-06T13:55:55.652Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 184.9127823656466,
+          "used_at": "2026-10-06T13:55:56.452Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 184.9127823656466,
+          "used_at": "2026-10-06T13:55:56.673Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 184.9127823656466,
+          "used_at": "2026-10-06T13:55:59.373Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 184.9127823656466,
+          "used_at": "2026-10-06T13:56:00.410Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 184.9127823656466,
+          "used_at": "2026-10-06T13:56:10.047Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 184.9127823656466,
+          "used_at": "2026-10-06T13:56:12.724Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 184.9127823656466,
+          "used_at": "2026-10-06T13:56:27.692Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 184.9127823656466,
+          "used_at": "2026-10-06T13:56:54.911Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T13:57:01.768Z"
+    },
+    {
+      "event_id": "review_5_7_word_0013_0001",
+      "canonical_id": "word_0013_0001",
+      "categories": [
+        "extension",
+        "new_pause"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "extension": "not_elongated",
+        "pause_character": "clearly_meaningful",
+        "ellipsis_justified": "maybe"
+      },
+      "note": "\"어... 역시\" 라고 말하는 부분이 \"역시\"를 늘여말한 것으로 감지된 것으로 보임",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T13:59:14.665Z"
+    },
+    {
+      "event_id": "review_5_7_word_0015_0003",
+      "canonical_id": "word_0015_0003",
+      "categories": [
+        "continuous_only_f0"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "f0_plausibility": "plausible"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T13:59:28.075Z",
+        "revealed_at": "2026-10-06T13:59:29.500Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "continuous",
+          "frequency_hz": 278.66110025943624,
+          "used_at": "2026-10-06T13:59:30.996Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 278.66110025943624,
+          "used_at": "2026-10-06T13:59:38.105Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T13:59:42.331Z"
+    },
+    {
+      "event_id": "review_5_7_word_0024_0001",
+      "canonical_id": "word_0024_0001",
+      "categories": [
+        "continuous_only_f0"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "f0_plausibility": "plausible"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T13:59:52.740Z",
+        "revealed_at": "2026-10-06T13:59:55.058Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "continuous",
+          "frequency_hz": 213.63948179230545,
+          "used_at": "2026-10-06T13:59:56.059Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 213.63948179230545,
+          "used_at": "2026-10-06T14:00:05.260Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 213.63948179230545,
+          "used_at": "2026-10-06T14:00:23.219Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 213.63948179230545,
+          "used_at": "2026-10-06T14:00:32.951Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 213.63948179230545,
+          "used_at": "2026-10-06T14:00:33.444Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 213.63948179230545,
+          "used_at": "2026-10-06T14:00:34.833Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 213.63948179230545,
+          "used_at": "2026-10-06T14:00:37.222Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:00:42.967Z"
+    },
+    {
+      "event_id": "review_5_7_word_0024_0003",
+      "canonical_id": "word_0024_0003",
+      "categories": [
+        "weight_900"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "\"어떻게 해야 될까요?\" 자체가 큰 발화",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:02:22.016Z"
+    },
+    {
+      "event_id": "review_5_7_word_0035_0001",
+      "canonical_id": "word_0035_0001",
+      "categories": [
+        "extension",
+        "f0_disagreement"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "extension": "possibly_elongated",
+        "estimate_preference": "estimate_a"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:02:33.061Z",
+        "revealed_at": "2026-10-06T14:02:35.277Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "A",
+          "frequency_hz": 228.9731271349986,
+          "used_at": "2026-10-06T14:02:44.140Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 299.5366304149195,
+          "used_at": "2026-10-06T14:02:45.757Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 228.9731271349986,
+          "used_at": "2026-10-06T14:02:53.616Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 299.5366304149195,
+          "used_at": "2026-10-06T14:02:54.725Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 228.9731271349986,
+          "used_at": "2026-10-06T14:03:14.396Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 228.9731271349986,
+          "used_at": "2026-10-06T14:03:34.684Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 299.5366304149195,
+          "used_at": "2026-10-06T14:03:36.335Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 228.9731271349986,
+          "used_at": "2026-10-06T14:03:40.616Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 228.9731271349986,
+          "used_at": "2026-10-06T14:03:46.661Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 228.9731271349986,
+          "used_at": "2026-10-06T14:03:47.342Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 299.5366304149195,
+          "used_at": "2026-10-06T14:03:48.374Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 228.9731271349986,
+          "used_at": "2026-10-06T14:04:00.509Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 299.5366304149195,
+          "used_at": "2026-10-06T14:04:02.239Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:04:06.185Z"
+    },
+    {
+      "event_id": "review_5_7_word_0037_0001",
+      "canonical_id": "word_0037_0001",
+      "categories": [
+        "continuous_only_f0"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "f0_plausibility": "plausible"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:04:38.569Z",
+        "revealed_at": "2026-10-06T14:04:40.058Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "continuous",
+          "frequency_hz": 218.63306796596578,
+          "used_at": "2026-10-06T14:04:42.231Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 218.63306796596578,
+          "used_at": "2026-10-06T14:04:51.528Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:04:56.495Z"
+    },
+    {
+      "event_id": "review_5_7_word_0043_0001",
+      "canonical_id": "word_0043_0001",
+      "categories": [
+        "extension",
+        "f0_disagreement"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "extension": "not_elongated",
+        "estimate_preference": "neither_plausible"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:05:06.483Z",
+        "revealed_at": "2026-10-06T14:05:08.105Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "A",
+          "frequency_hz": 215.65521644695923,
+          "used_at": "2026-10-06T14:05:09.025Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 118.52392351256819,
+          "used_at": "2026-10-06T14:05:10.671Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 118.52392351256819,
+          "used_at": "2026-10-06T14:05:11.853Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 118.52392351256819,
+          "used_at": "2026-10-06T14:05:12.795Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 118.52392351256819,
+          "used_at": "2026-10-06T14:05:13.630Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 118.52392351256819,
+          "used_at": "2026-10-06T14:05:17.136Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 215.65521644695923,
+          "used_at": "2026-10-06T14:05:21.868Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 118.52392351256819,
+          "used_at": "2026-10-06T14:05:23.500Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 118.52392351256819,
+          "used_at": "2026-10-06T14:05:28.888Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 118.52392351256819,
+          "used_at": "2026-10-06T14:05:31.313Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 215.65521644695923,
+          "used_at": "2026-10-06T14:05:34.251Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 118.52392351256819,
+          "used_at": "2026-10-06T14:05:35.890Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 215.65521644695923,
+          "used_at": "2026-10-06T14:05:45.717Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 215.65521644695923,
+          "used_at": "2026-10-06T14:06:10.844Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 215.65521644695923,
+          "used_at": "2026-10-06T14:06:29.004Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 118.52392351256819,
+          "used_at": "2026-10-06T14:06:30.488Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:06:33.863Z"
+    },
+    {
+      "event_id": "review_5_7_word_0043_0002",
+      "canonical_id": "word_0043_0002",
+      "categories": [
+        "weight_900"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:07:16.533Z"
+    },
+    {
+      "event_id": "review_5_7_word_0054_0001",
+      "canonical_id": "word_0054_0001",
+      "categories": [
+        "weight_900"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:07:29.485Z"
+    },
+    {
+      "event_id": "review_5_7_word_0066_0004",
+      "canonical_id": "word_0066_0004",
+      "categories": [
+        "continuous_only_f0"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "f0_plausibility": "plausible"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:07:41.806Z",
+        "revealed_at": "2026-10-06T14:07:44.308Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "continuous",
+          "frequency_hz": 258.50251019256234,
+          "used_at": "2026-10-06T14:07:45.697Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 258.50251019256234,
+          "used_at": "2026-10-06T14:07:50.627Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 258.50251019256234,
+          "used_at": "2026-10-06T14:08:04.946Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:08:07.165Z"
+    },
+    {
+      "event_id": "review_5_7_word_0066_0005",
+      "canonical_id": "word_0066_0005",
+      "categories": [
+        "continuous_only_f0"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "f0_plausibility": "plausible"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:08:17.031Z",
+        "revealed_at": "2026-10-06T14:08:18.417Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "continuous",
+          "frequency_hz": 261.5061646776419,
+          "used_at": "2026-10-06T14:08:20.153Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 261.5061646776419,
+          "used_at": "2026-10-06T14:08:29.033Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 261.5061646776419,
+          "used_at": "2026-10-06T14:08:34.249Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 261.5061646776419,
+          "used_at": "2026-10-06T14:08:40.303Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:08:42.950Z"
+    },
+    {
+      "event_id": "review_5_7_word_0087_0001",
+      "canonical_id": "word_0087_0001",
+      "categories": [
+        "continuous_only_f0"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "f0_plausibility": "plausible"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:08:53.121Z",
+        "revealed_at": "2026-10-06T14:08:54.306Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "continuous",
+          "frequency_hz": 253.33840057111257,
+          "used_at": "2026-10-06T14:08:55.593Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 253.33840057111257,
+          "used_at": "2026-10-06T14:09:06.269Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:09:11.378Z"
+    },
+    {
+      "event_id": "review_5_7_word_0087_0004",
+      "canonical_id": "word_0087_0004",
+      "categories": [
+        "continuous_only_f0"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "f0_plausibility": "plausible"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:09:20.774Z",
+        "revealed_at": "2026-10-06T14:09:22.226Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "continuous",
+          "frequency_hz": 221.17346184722248,
+          "used_at": "2026-10-06T14:09:23.829Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 221.17346184722248,
+          "used_at": "2026-10-06T14:09:26.735Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 221.17346184722248,
+          "used_at": "2026-10-06T14:09:41.405Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 221.17346184722248,
+          "used_at": "2026-10-06T14:09:50.146Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:09:52.603Z"
+    },
+    {
+      "event_id": "review_5_7_word_0094_0001",
+      "canonical_id": "word_0094_0001",
+      "categories": [
+        "new_pause"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "pause_character": "noticeable_unclear",
+        "ellipsis_justified": "maybe"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:10:35.588Z"
+    },
+    {
+      "event_id": "review_5_7_word_0099_0003",
+      "canonical_id": "word_0099_0003",
+      "categories": [
+        "weight_900"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:10:49.621Z"
+    },
+    {
+      "event_id": "review_5_7_word_0101_0001",
+      "canonical_id": "word_0101_0001",
+      "categories": [
+        "emphasis",
+        "new_pause"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "emphasis": "clearly_emphasized",
+        "pause_character": "clearly_meaningful",
+        "ellipsis_justified": "maybe"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:11:48.383Z"
+    },
+    {
+      "event_id": "review_5_7_word_0104_0005",
+      "canonical_id": "word_0104_0005",
+      "categories": [
+        "weight_900"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:12:51.881Z"
+    },
+    {
+      "event_id": "review_5_7_word_0106_0001",
+      "canonical_id": "word_0106_0001",
+      "categories": [
+        "extension"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "extension": "possibly_elongated"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:13:27.896Z"
+    },
+    {
+      "event_id": "review_5_7_word_0119_0001",
+      "canonical_id": "word_0119_0001",
+      "categories": [
+        "new_pause"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "pause_character": "clearly_meaningful",
+        "ellipsis_justified": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:13:41.576Z"
+    },
+    {
+      "event_id": "review_5_7_word_0120_0006",
+      "canonical_id": "word_0120_0006",
+      "categories": [
+        "continuous_only_f0"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "f0_plausibility": "plausible"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:13:52.258Z",
+        "revealed_at": "2026-10-06T14:13:54.127Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "continuous",
+          "frequency_hz": 183.84776310850236,
+          "used_at": "2026-10-06T14:13:55.647Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 183.84776310850236,
+          "used_at": "2026-10-06T14:14:03.243Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:14:06.517Z"
+    },
+    {
+      "event_id": "review_5_7_word_0122_0002",
+      "canonical_id": "word_0122_0002",
+      "categories": [
+        "emphasis"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "emphasis": "clearly_emphasized"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:14:25.873Z"
+    },
+    {
+      "event_id": "review_5_7_word_0136_0001",
+      "canonical_id": "word_0136_0001",
+      "categories": [
+        "new_pause"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "ellipsis_justified": "yes",
+        "pause_character": "clearly_meaningful"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:15:36.732Z"
+    },
+    {
+      "event_id": "review_5_7_word_0138_0002",
+      "canonical_id": "word_0138_0002",
+      "categories": [
+        "weight_900"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:16:04.242Z"
+    },
+    {
+      "event_id": "review_5_7_word_0162_0002",
+      "canonical_id": "word_0162_0002",
+      "categories": [
+        "emphasis",
+        "weight_900"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "emphasis": "clearly_emphasized",
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:16:31.957Z"
+    },
+    {
+      "event_id": "review_5_7_word_0166_0001",
+      "canonical_id": "word_0166_0001",
+      "categories": [
+        "f0_disagreement"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "estimate_preference": "estimate_b"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:16:40.897Z",
+        "revealed_at": "2026-10-06T14:16:42.497Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "A",
+          "frequency_hz": 291.8401325604369,
+          "used_at": "2026-10-06T14:16:51.602Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 228.6872736697212,
+          "used_at": "2026-10-06T14:16:53.449Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 291.8401325604369,
+          "used_at": "2026-10-06T14:17:00.699Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 228.6872736697212,
+          "used_at": "2026-10-06T14:17:02.266Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 228.6872736697212,
+          "used_at": "2026-10-06T14:17:04.938Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 291.8401325604369,
+          "used_at": "2026-10-06T14:17:11.915Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 228.6872736697212,
+          "used_at": "2026-10-06T14:17:14.931Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 228.6872736697212,
+          "used_at": "2026-10-06T14:17:22.116Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 228.6872736697212,
+          "used_at": "2026-10-06T14:17:28.605Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 228.6872736697212,
+          "used_at": "2026-10-06T14:17:31.937Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 291.8401325604369,
+          "used_at": "2026-10-06T14:17:35.963Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 291.8401325604369,
+          "used_at": "2026-10-06T14:17:41.466Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 228.6872736697212,
+          "used_at": "2026-10-06T14:17:43.146Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 228.6872736697212,
+          "used_at": "2026-10-06T14:17:48.796Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 228.6872736697212,
+          "used_at": "2026-10-06T14:17:50.059Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:17:54.955Z"
+    },
+    {
+      "event_id": "review_5_7_word_0170_0001",
+      "canonical_id": "word_0170_0001",
+      "categories": [
+        "f0_disagreement"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "estimate_preference": "estimate_a"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:18:02.317Z",
+        "revealed_at": "2026-10-06T14:18:03.536Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "A",
+          "frequency_hz": 284.3627400204714,
+          "used_at": "2026-10-06T14:18:10.977Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 237.04784702513638,
+          "used_at": "2026-10-06T14:18:12.692Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 284.3627400204714,
+          "used_at": "2026-10-06T14:18:33.316Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 237.04784702513638,
+          "used_at": "2026-10-06T14:18:35.873Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 284.3627400204714,
+          "used_at": "2026-10-06T14:19:01.151Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 237.04784702513638,
+          "used_at": "2026-10-06T14:19:02.759Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 237.04784702513638,
+          "used_at": "2026-10-06T14:19:21.951Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 284.3627400204714,
+          "used_at": "2026-10-06T14:19:24.001Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 284.3627400204714,
+          "used_at": "2026-10-06T14:19:26.911Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:19:30.423Z"
+    },
+    {
+      "event_id": "review_5_7_word_0171_0001",
+      "canonical_id": "word_0171_0001",
+      "categories": [
+        "new_pause"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "pause_character": "clearly_meaningful",
+        "ellipsis_justified": "yes"
+      },
+      "note": "\"... 높습니다\" + \"예.\" + \"왜냐하면요\"로, \"높습니다\"와 \"왜냐하면\" 사이에 \"예.\"가 들어가있음\n관객들이 웃어서 \"예.\"라고 반응한 것으로 보이고 만일 관객들이 웃지 않았다면 의미있는 휴지였을 것.",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:22:03.554Z"
+    },
+    {
+      "event_id": "review_5_7_word_0178_0003",
+      "canonical_id": "word_0178_0003",
+      "categories": [
+        "emphasis"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "emphasis": "possibly_emphasized"
+      },
+      "note": "\"번째\"만 강조된 것은 아니고 앞에 오는 \"두\"와 함께 강조됨",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:23:03.701Z"
+    },
+    {
+      "event_id": "review_5_7_word_0189_0002",
+      "canonical_id": "word_0189_0002",
+      "categories": [
+        "emphasis"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "emphasis": "clearly_emphasized"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:23:13.725Z"
+    },
+    {
+      "event_id": "review_5_7_word_0191_0001",
+      "canonical_id": "word_0191_0001",
+      "categories": [
+        "new_pause"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "pause_character": "not_perceptible",
+        "ellipsis_justified": "no"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:23:39.709Z"
+    },
+    {
+      "event_id": "review_5_7_word_0205_0001",
+      "canonical_id": "word_0205_0001",
+      "categories": [
+        "continuous_only_f0",
+        "weight_900"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "f0_plausibility": "plausible",
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:23:47.054Z",
+        "revealed_at": "2026-10-06T14:23:48.867Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "continuous",
+          "frequency_hz": 325.6927540422733,
+          "used_at": "2026-10-06T14:23:50.408Z"
+        },
+        {
+          "estimate": "continuous",
+          "frequency_hz": 325.6927540422733,
+          "used_at": "2026-10-06T14:23:57.625Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:24:08.124Z"
+    },
+    {
+      "event_id": "review_5_7_word_0214_0001",
+      "canonical_id": "word_0214_0001",
+      "categories": [
+        "new_pause"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "pause_character": "clearly_meaningful",
+        "ellipsis_justified": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:24:20.929Z"
+    },
+    {
+      "event_id": "review_5_7_word_0221_0003",
+      "canonical_id": "word_0221_0003",
+      "categories": [
+        "f0_disagreement"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "estimate_preference": "estimate_b"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:24:28.557Z",
+        "revealed_at": "2026-10-06T14:24:30.459Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "A",
+          "frequency_hz": 113.17157322849613,
+          "used_at": "2026-10-06T14:24:31.289Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 113.17157322849613,
+          "used_at": "2026-10-06T14:24:37.551Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 113.17157322849613,
+          "used_at": "2026-10-06T14:24:38.034Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 113.17157322849613,
+          "used_at": "2026-10-06T14:24:39.267Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 113.17157322849613,
+          "used_at": "2026-10-06T14:24:43.492Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 146.930470904,
+          "used_at": "2026-10-06T14:24:44.918Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 113.17157322849613,
+          "used_at": "2026-10-06T14:24:53.094Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 146.930470904,
+          "used_at": "2026-10-06T14:24:55.141Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 146.930470904,
+          "used_at": "2026-10-06T14:24:57.667Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 146.930470904,
+          "used_at": "2026-10-06T14:25:04.588Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:25:08.443Z"
+    },
+    {
+      "event_id": "review_5_7_word_0224_0001",
+      "canonical_id": "word_0224_0001",
+      "categories": [
+        "new_pause"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "pause_character": "clearly_meaningful",
+        "ellipsis_justified": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:25:24.602Z"
+    },
+    {
+      "event_id": "review_5_7_word_0226_0002",
+      "canonical_id": "word_0226_0002",
+      "categories": [
+        "weight_900"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:25:34.018Z"
+    },
+    {
+      "event_id": "review_5_7_word_0228_0002",
+      "canonical_id": "word_0228_0002",
+      "categories": [
+        "weight_900"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:25:50.042Z"
+    },
+    {
+      "event_id": "review_5_7_word_0253_0001",
+      "canonical_id": "word_0253_0001",
+      "categories": [
+        "new_pause"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "pause_character": "clearly_meaningful",
+        "ellipsis_justified": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:26:07.553Z"
+    },
+    {
+      "event_id": "review_5_7_word_0272_0002",
+      "canonical_id": "word_0272_0002",
+      "categories": [
+        "weight_900"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:26:17.040Z"
+    },
+    {
+      "event_id": "review_5_7_word_0292_0002",
+      "canonical_id": "word_0292_0002",
+      "categories": [
+        "emphasis",
+        "weight_900"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "emphasis": "clearly_emphasized",
+        "rms_source": "speech_plus_applause",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:26:34.629Z"
+    },
+    {
+      "event_id": "review_5_7_word_0302_0001",
+      "canonical_id": "word_0302_0001",
+      "categories": [
+        "extension"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "extension": "possibly_elongated"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:27:06.523Z"
+    },
+    {
+      "event_id": "review_5_7_word_0322_0001",
+      "canonical_id": "word_0322_0001",
+      "categories": [
+        "new_pause"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "pause_character": "clearly_meaningful",
+        "ellipsis_justified": "yes"
+      },
+      "note": "\"되었습니다\" 뒤에 박수가 이어졌고 박수를 기다리기 위해 의도적으로 화자가 휴지를 만든 것이므로 '…' 를 표시하는 것이 타당해보임",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:28:26.737Z"
+    },
+    {
+      "event_id": "review_5_7_word_0354_0003",
+      "canonical_id": "word_0354_0003",
+      "categories": [
+        "f0_disagreement"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "estimate_preference": "estimate_b"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:28:35.349Z",
+        "revealed_at": "2026-10-06T14:28:37.604Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "A",
+          "frequency_hz": 111.87168684176291,
+          "used_at": "2026-10-06T14:28:39.228Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 111.87168684176291,
+          "used_at": "2026-10-06T14:28:41.571Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 111.87168684176291,
+          "used_at": "2026-10-06T14:28:45.126Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 185.9870738835266,
+          "used_at": "2026-10-06T14:28:46.497Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 185.9870738835266,
+          "used_at": "2026-10-06T14:28:54.752Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:29:00.063Z"
+    },
+    {
+      "event_id": "review_5_7_word_0356_0002",
+      "canonical_id": "word_0356_0002",
+      "categories": [
+        "f0_disagreement"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "estimate_preference": "estimate_a"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:29:10.554Z",
+        "revealed_at": "2026-10-06T14:29:12.388Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "B",
+          "frequency_hz": 196.4757111190233,
+          "used_at": "2026-10-06T14:29:13.723Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 154.86771903722996,
+          "used_at": "2026-10-06T14:29:15.444Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 196.4757111190233,
+          "used_at": "2026-10-06T14:29:20.724Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 154.86771903722996,
+          "used_at": "2026-10-06T14:29:21.852Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 154.86771903722996,
+          "used_at": "2026-10-06T14:29:27.053Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 154.86771903722996,
+          "used_at": "2026-10-06T14:29:27.544Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 154.86771903722996,
+          "used_at": "2026-10-06T14:29:29.467Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 154.86771903722996,
+          "used_at": "2026-10-06T14:29:36.594Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 196.4757111190233,
+          "used_at": "2026-10-06T14:29:38.561Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 154.86771903722996,
+          "used_at": "2026-10-06T14:29:40.308Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:29:44.087Z"
+    },
+    {
+      "event_id": "review_5_7_word_0364_0002",
+      "canonical_id": "word_0364_0002",
+      "categories": [
+        "f0_disagreement"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "clearly_voiced": "clearly",
+        "estimate_preference": "estimate_a"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": true,
+        "pitch_values_revealed": true,
+        "voicing_submitted_at": "2026-10-06T14:29:53.749Z",
+        "revealed_at": "2026-10-06T14:29:55.370Z"
+      },
+      "reference_tone_usage": [
+        {
+          "estimate": "A",
+          "frequency_hz": 269.16888019875813,
+          "used_at": "2026-10-06T14:29:57.169Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 190.3311404729313,
+          "used_at": "2026-10-06T14:29:58.631Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 269.16888019875813,
+          "used_at": "2026-10-06T14:30:04.888Z"
+        },
+        {
+          "estimate": "A",
+          "frequency_hz": 269.16888019875813,
+          "used_at": "2026-10-06T14:30:22.135Z"
+        },
+        {
+          "estimate": "B",
+          "frequency_hz": 190.3311404729313,
+          "used_at": "2026-10-06T14:30:31.815Z"
+        }
+      ],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:30:34.399Z"
+    },
+    {
+      "event_id": "review_5_7_word_0368_0001",
+      "canonical_id": "word_0368_0001",
+      "categories": [
+        "new_pause"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "pause_character": "clearly_meaningful",
+        "ellipsis_justified": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:30:47.294Z"
+    },
+    {
+      "event_id": "review_5_7_word_0368_0003",
+      "canonical_id": "word_0368_0003",
+      "categories": [
+        "weight_900"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "rms_source": "loud_speech",
+        "weight_defensible": "yes"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:30:59.361Z"
+    },
+    {
+      "event_id": "review_5_7_word_0402_0005",
+      "canonical_id": "word_0402_0005",
+      "categories": [
+        "weight_900"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "rms_source": "speech_plus_background",
+        "weight_defensible": "maybe"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:33:45.556Z"
+    },
+    {
+      "event_id": "review_5_7_word_0428_0001",
+      "canonical_id": "word_0428_0001",
+      "categories": [
+        "emphasis"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "emphasis": "clearly_emphasized"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:33:57.705Z"
+    },
+    {
+      "event_id": "review_5_7_word_0458_0003",
+      "canonical_id": "word_0458_0003",
+      "categories": [
+        "extension"
+      ],
+      "estimate_order": [
+        "legacy",
+        "continuous"
+      ],
+      "judgments": {
+        "extension": "possibly_elongated"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:34:24.728Z"
+    },
+    {
+      "event_id": "review_5_7_word_0468_0003",
+      "canonical_id": "word_0468_0003",
+      "categories": [
+        "extension"
+      ],
+      "estimate_order": [
+        "continuous",
+        "legacy"
+      ],
+      "judgments": {
+        "extension": "possibly_elongated"
+      },
+      "note": "",
+      "submitted": true,
+      "stages": {
+        "voicing_submitted": false,
+        "pitch_values_revealed": false
+      },
+      "reference_tone_usage": [],
+      "review_mode": "blind",
+      "diagnostic_exposed_before_judgment": false,
+      "automatic_values_seen_before_submission": false,
+      "annotated_at": "2026-10-06T14:34:38.093Z"
+    }
+  ]
+}

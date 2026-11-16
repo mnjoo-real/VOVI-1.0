@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VOVI · 사전 분석 영상 재생</title>
+<style>
+body{background:#15171c;color:#eee;font-family:Arial,sans-serif;max-width:1100px;margin:20px auto;padding:0 16px}
+select,button{padding:8px;margin:5px}#stage{position:relative;background:#000}video{display:block;width:100%;max-height:78vh}
+#overlay{position:absolute;left:5%;right:5%;bottom:12%;pointer-events:none;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
+#emotion-indicator{display:flex;justify-content:center;align-items:center;height:44px;width:100%}
+#emotion-indicator img{width:40px;height:40px;display:block}#caption{background:#000000bf;padding:8px 14px;border-radius:6px;font-family:'Noto Sans KR',sans-serif;font-size:clamp(18px,2.5vw,30px);line-height:1.5;max-width:100%;overflow-wrap:anywhere;white-space:pre-wrap}
+[hidden]{display:none!important}#status{white-space:pre-wrap;color:#bac7dd}#stage:fullscreen{display:flex;align-items:center;justify-content:center;width:100%;height:100%}#stage:fullscreen video{max-height:100%;height:100%;object-fit:contain}
+#va-panel{position:absolute;top:12px;right:12px;width:min(260px,42%);background:#000c;border-radius:8px;padding:10px;font-size:14px;pointer-events:none}#va-panel label{display:block;margin-top:6px}#va-panel meter{width:100%;height:14px}#va-state{font-size:12px;color:#ccc;margin-top:6px}#va-panel strong{font-variant-numeric:tabular-nums}
+</style></head><body>
+<h2>VOVI · 사전 분석 영상 재생</h2>
+<p>저장된 STT·음절 스타일·SER 결과를 영상 시각에 맞춰 표시합니다. 재생 중 모델 추론은 수행하지 않습니다.</p>
+<select id="videos" aria-label="영상 선택" disabled></select>
+<label>표시 <select id="condition"><option value="ahn_emoji">Ahn + Emoji</option><option value="ahn">Ahn</option><option value="stt">Only STT</option></select></label>
+<button id="fullscreen">전체 화면</button>
+<div id="stage"><video id="video" controls playsinline preload="metadata"></video>
+<aside id="va-panel" aria-label="원시 VA 추정값"><b>VA · 모델 추정 (발화 단위)</b>
+<label>Valence <strong id="va-v">—</strong><meter id="va-v-bar" min="0" max="1" value="0" hidden></meter></label>
+<label>Arousal <strong id="va-a">—</strong><meter id="va-a-bar" min="0" max="1" value="0" hidden></meter></label>
+<div id="va-state">저장된 VA를 읽는 중...</div></aside>
+<div id="overlay"><div id="emotion-indicator" hidden></div><div id="caption" hidden></div></div></div>
+<p id="status" role="status">저장된 분석 목록을 읽는 중...</p>
+<script src="live-core.js"></script><script src="emoji-catalog.js"></script><script src="emotion.js"></script><script src="video-replay.js"></script>
+</body></html>

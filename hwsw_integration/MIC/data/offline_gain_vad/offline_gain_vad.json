@@ -1,0 +1,213 @@
+{
+  "gain_power": [
+    4.297569609365717,
+    1.5228526705241618,
+    0.34056049480466277,
+    0.44866782123757354
+  ],
+  "gain_amplitude": [
+    2.073058033284577,
+    1.2340391689586525,
+    0.5835756119001743,
+    0.6698267098567909
+  ],
+  "noise_power": [
+    0.00010025157689597108,
+    0.00028556564291193354,
+    1.4922183140697598e-05,
+    0.00022550042979219143
+  ],
+  "center_speech_power": [
+    4.9282185895035646e-05,
+    0.0001390768972501576,
+    7.711190497179156e-05,
+    0.0002727054251942286
+  ],
+  "vad": {
+    "threshold": 0.5,
+    "min_speech_ms": 250
+  },
+  "results": [
+    {
+      "name": "A) original energy rule",
+      "best": {
+        "threshold_db": 2.25,
+        "macro_f1": 0.4717486794551015,
+        "balanced_accuracy": 0.5028248587570622,
+        "accuracy": 0.5028248587570622,
+        "rows": 177,
+        "trials": 3,
+        "confusion": {
+          "LEFT": {
+            "LEFT": 51,
+            "CENTER": 5,
+            "RIGHT": 3,
+            "UNKNOWN": 0
+          },
+          "CENTER": {
+            "LEFT": 32,
+            "CENTER": 26,
+            "RIGHT": 1,
+            "UNKNOWN": 0
+          },
+          "RIGHT": {
+            "LEFT": 23,
+            "CENTER": 19,
+            "RIGHT": 12,
+            "UNKNOWN": 5
+          }
+        }
+      },
+      "stats": {
+        "NOISE": {
+          "n_active": 56,
+          "median": -5.067571497274637,
+          "p10": -16.79474992426337,
+          "p90": 10.208179057210684
+        },
+        "LEFT": {
+          "n_active": 59,
+          "median": 4.401201178317754,
+          "p10": 1.900317672531719,
+          "p90": 8.939380915279811
+        },
+        "CENTER": {
+          "n_active": 59,
+          "median": 2.929840045881126,
+          "p10": -1.1297613714881762,
+          "p90": 8.488033425627446
+        },
+        "RIGHT": {
+          "n_active": 54,
+          "median": 1.8511693598416836,
+          "p10": -3.4517726793566355,
+          "p90": 7.21265768150211
+        }
+      },
+      "lr_separation": 0.6548672566371682,
+      "noise_active": 56,
+      "noise_rows": 59
+    },
+    {
+      "name": "B) gain-corrected (+noise subtracted)",
+      "best": {
+        "threshold_db": 1.5,
+        "macro_f1": 0.5456558281900747,
+        "balanced_accuracy": 0.5536723163841808,
+        "accuracy": 0.5536723163841808,
+        "rows": 177,
+        "trials": 3,
+        "confusion": {
+          "LEFT": {
+            "LEFT": 47,
+            "CENTER": 7,
+            "RIGHT": 5,
+            "UNKNOWN": 0
+          },
+          "CENTER": {
+            "LEFT": 22,
+            "CENTER": 20,
+            "RIGHT": 17,
+            "UNKNOWN": 0
+          },
+          "RIGHT": {
+            "LEFT": 18,
+            "CENTER": 5,
+            "RIGHT": 31,
+            "UNKNOWN": 5
+          }
+        }
+      },
+      "stats": {
+        "NOISE": {
+          "n_active": 56,
+          "median": -16.134651011635384,
+          "p10": -29.327232334827876,
+          "p90": 7.096787316499077
+        },
+        "LEFT": {
+          "n_active": 59,
+          "median": 5.3266572795738405,
+          "p10": -1.0323241049160352,
+          "p90": 9.216097608132195
+        },
+        "CENTER": {
+          "n_active": 59,
+          "median": 0.33174836970044563,
+          "p10": -6.010793371579075,
+          "p90": 4.960476644446148
+        },
+        "RIGHT": {
+          "n_active": 54,
+          "median": -1.836083496653528,
+          "p10": -8.89012017546755,
+          "p90": 4.596255725522267
+        }
+      },
+      "lr_separation": 0.7433628318584071,
+      "noise_active": 56,
+      "noise_rows": 59
+    },
+    {
+      "name": "C) gain-corrected + Silero VAD",
+      "best": {
+        "threshold_db": 1.5,
+        "macro_f1": 0.5637615258304913,
+        "balanced_accuracy": 0.5762711864406779,
+        "accuracy": 0.576271186440678,
+        "rows": 177,
+        "trials": 3,
+        "confusion": {
+          "LEFT": {
+            "LEFT": 47,
+            "CENTER": 6,
+            "RIGHT": 5,
+            "UNKNOWN": 1
+          },
+          "CENTER": {
+            "LEFT": 21,
+            "CENTER": 20,
+            "RIGHT": 17,
+            "UNKNOWN": 1
+          },
+          "RIGHT": {
+            "LEFT": 18,
+            "CENTER": 6,
+            "RIGHT": 35,
+            "UNKNOWN": 0
+          }
+        }
+      },
+      "stats": {
+        "NOISE": {
+          "n_active": 0,
+          "median": -16.134651011635384,
+          "p10": -29.327232334827876,
+          "p90": 7.096787316499077
+        },
+        "LEFT": {
+          "n_active": 58,
+          "median": 5.416497800968058,
+          "p10": -0.817152834802496,
+          "p90": 9.227145836869138
+        },
+        "CENTER": {
+          "n_active": 58,
+          "median": 0.3146843606954449,
+          "p10": -6.060600526311549,
+          "p90": 4.471759606677515
+        },
+        "RIGHT": {
+          "n_active": 59,
+          "median": -1.9724038837578073,
+          "p10": -9.053445683658671,
+          "p90": 4.051840012665971
+        }
+      },
+      "lr_separation": 0.7435897435897436,
+      "noise_active": 0,
+      "noise_rows": 59
+    }
+  ],
+  "caution": "Gain fitted on the CENTER trial; one trial per label, overlapping windows, no validation set."
+}

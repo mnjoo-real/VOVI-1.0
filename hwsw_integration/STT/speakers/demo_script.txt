@@ -1,0 +1,10 @@
+# 시연 대본: 한 줄에 "감정|문장". 감정: neutral angry happiness sadness fear surprise disgust
+# 고치거나 줄을 추가한 뒤 녹음:  .\.venv\Scripts\python.exe STT\ahn_calibrate.py --name minjoo --script STT\speakers\demo_script.txt
+# 같은 문장을 여러 번 녹음하면(--repeat 2 등) 그 문장이 더 안정적으로 잡힌다.
+neutral|오늘 회의에서는 지난주 진행 상황을 함께 확인하겠습니다
+neutral|각 팀에서 준비한 내용을 차례대로 말씀해 주세요
+neutral|오늘 논의한 내용은 회의록으로 정리해서 공유하겠습니다
+surprise|어 벌써 실험이 다 끝났다고요 정말 놀랐어요
+sadness|열심히 준비했는데 이번 결과는 아쉽게도 실패했습니다
+fear|이대로라면 마감까지 못 끝낼까 봐 너무 걱정돼요
+angry|같은 문제를 몇 번이나 말씀드렸는데 왜 아직 그대로예요

@@ -1,0 +1,21 @@
+{
+  "study_id": "1c0bb69b4e223b4464a1",
+  "participant_codes": 0,
+  "by_group": {
+    "general": 0,
+    "dhh": 0
+  },
+  "primary_responses": 0,
+  "repeat_responses": 0,
+  "evaluable_primary": 0,
+  "unevaluable_primary": 0,
+  "duplicate_or_empty_exports": 0,
+  "repeat_evaluable_pairs": 0,
+  "repeat_exact_choice_agreement": null,
+  "group_item_cells_with_5_evaluable": 0,
+  "total_group_item_cells": 168,
+  "groups_merged": false,
+  "actual_identity_verified": false,
+  "quality_policy": "Repeat disagreements are reported, not automatically discarded. None, unevaluable and neutral are distinct.",
+  "response_files_sha256": {}
+}

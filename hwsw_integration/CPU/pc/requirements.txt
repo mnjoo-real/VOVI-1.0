@@ -1,0 +1,5 @@
+numpy>=1.24,<3
+Pillow>=10,<13
+sounddevice>=0.5,<0.6
+soxr>=0.5,<2
+# Optional live backend: pip install faster-whisper

@@ -1,0 +1,11 @@
+﻿scope,group,count,percent
+all_csv_rows,neutral_only,3,0.029967036260113874
+all_csv_rows,nonneutral_unanimous,3862,38.577564678853264
+all_csv_rows,one_nonneutral_plus_neutral,1131,11.29757267006293
+all_csv_rows,multiple_nonneutral_plus_neutral,1494,14.92358405753671
+all_csv_rows,multiple_nonneutral_without_neutral,3521,35.171311557286984
+audio_matched_rows,neutral_only,3,0.029967036260113874
+audio_matched_rows,nonneutral_unanimous,3862,38.577564678853264
+audio_matched_rows,one_nonneutral_plus_neutral,1131,11.29757267006293
+audio_matched_rows,multiple_nonneutral_plus_neutral,1494,14.92358405753671
+audio_matched_rows,multiple_nonneutral_without_neutral,3521,35.171311557286984

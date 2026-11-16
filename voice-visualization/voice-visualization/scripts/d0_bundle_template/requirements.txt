@@ -1,0 +1,8 @@
+# Choose the appropriate CPU/CUDA PyTorch build for the destination computer.
+torch>=2.6,<3
+transformers==4.57.6
+safetensors>=0.4,<1
+numpy>=2.0,<3
+scipy>=1.14,<2
+soundfile>=0.12,<1
+PyYAML>=6,<7

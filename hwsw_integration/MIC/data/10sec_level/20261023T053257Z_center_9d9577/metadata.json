@@ -1,0 +1,168 @@
+{
+  "label": "CENTER",
+  "split": "calibration",
+  "source": "hardware",
+  "distance_m": 0.5,
+  "angle_deg": null,
+  "note": "d0.5 t2 mic-height",
+  "gains": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "noise_power": [
+    3.4734297645261617e-07,
+    3.719318483054832e-07,
+    4.827491568896858e-07,
+    1.5426073375196476e-06
+  ],
+  "floor": 0.004887376190863635,
+  "threshold_db": 3,
+  "seconds": 10.0,
+  "warmup_s": 1,
+  "interval_s": 0.5,
+  "window_packets": 32,
+  "sample_rate": 16000,
+  "oled_updates": false,
+  "save_raw": true,
+  "highpass_hz": 150.0,
+  "offset_db": 0.0,
+  "noise_profile": {
+    "path": "MIC\\data\\10sec_level\\noise_profile.json",
+    "source_trial": "20261023T053209Z_noise_a63462",
+    "floor": 0.004887376190863635,
+    "noise_power": [
+      3.4734297645261617e-07,
+      3.719318483054832e-07,
+      4.827491568896858e-07,
+      1.5426073375196476e-06
+    ]
+  },
+  "direction_frame": "wearer_mic12_right_mic34_left_v1",
+  "left_mics": [
+    3,
+    4
+  ],
+  "right_mics": [
+    1,
+    2
+  ],
+  "trial_id": "20261023T053257Z_center_9d9577",
+  "status": "complete",
+  "rows": 14,
+  "started_utc": "2026-10-23T05:32:57.062556+00:00",
+  "gaps": [
+    {
+      "group": 0,
+      "at_s": 1.2,
+      "missing_s": 1.248
+    },
+    {
+      "group": 1,
+      "at_s": 1.184,
+      "missing_s": 1.264
+    },
+    {
+      "group": 0,
+      "at_s": 2.656,
+      "missing_s": 0.16
+    },
+    {
+      "group": 1,
+      "at_s": 2.64,
+      "missing_s": 0.176
+    },
+    {
+      "group": 0,
+      "at_s": 3.2,
+      "missing_s": 0.032
+    },
+    {
+      "group": 1,
+      "at_s": 3.2,
+      "missing_s": 0.032
+    },
+    {
+      "group": 1,
+      "at_s": 3.584,
+      "missing_s": 0.112
+    },
+    {
+      "group": 0,
+      "at_s": 3.584,
+      "missing_s": 0.128
+    },
+    {
+      "group": 0,
+      "at_s": 3.888,
+      "missing_s": 1.008
+    },
+    {
+      "group": 1,
+      "at_s": 3.888,
+      "missing_s": 1.008
+    },
+    {
+      "group": 0,
+      "at_s": 6.624,
+      "missing_s": 0.8
+    },
+    {
+      "group": 1,
+      "at_s": 6.624,
+      "missing_s": 0.8
+    },
+    {
+      "group": 0,
+      "at_s": 7.568,
+      "missing_s": 0.192
+    },
+    {
+      "group": 1,
+      "at_s": 7.552,
+      "missing_s": 0.208
+    },
+    {
+      "group": 0,
+      "at_s": 10.928,
+      "missing_s": 0.176
+    },
+    {
+      "group": 1,
+      "at_s": 10.928,
+      "missing_s": 0.176
+    }
+  ],
+  "raw_files": [
+    "MIC1_raw.csv",
+    "MIC1.wav",
+    "MIC2_raw.csv",
+    "MIC2.wav",
+    "MIC3_raw.csv",
+    "MIC3.wav",
+    "MIC4_raw.csv",
+    "MIC4.wav"
+  ],
+  "raw_samples_per_mic": [
+    176000,
+    176000,
+    176000,
+    176000
+  ],
+  "raw_group_start_indices": [
+    3335424,
+    3335424
+  ],
+  "raw_capture_complete": true,
+  "raw_gap_frames": [
+    58240,
+    58752
+  ],
+  "raw_format": "ESP32 transmitted PCM16 before PC gain/noise calibration; not I2S signed32",
+  "raw_time_reference": "time_s starts at each bus's first packet; buses are not sample synchronized",
+  "raw_gap_fill": "audio dropped by the device is zero-filled and marked phase=gap",
+  "wav_warmup_excluded": true,
+  "gap_total_s": 7.52,
+  "ended_utc": "2026-10-23T05:33:12.835339+00:00"
+}

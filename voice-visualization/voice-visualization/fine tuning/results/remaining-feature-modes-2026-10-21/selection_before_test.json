@@ -1,0 +1,52 @@
+{
+  "D1U_va_only": {
+    "best_epoch": 1,
+    "epochs_run": 41,
+    "dev_balanced_soft_ce": 1.961604118347168
+  },
+  "D1U_embedding_va": {
+    "best_epoch": 150,
+    "epochs_run": 150,
+    "dev_balanced_soft_ce": 0.9722797274589539
+  },
+  "D1B_va_only": {
+    "best_epoch": 108,
+    "epochs_run": 148,
+    "dev_balanced_soft_ce": 1.8446260690689087
+  },
+  "D1B_embedding_va": {
+    "best_epoch": 101,
+    "epochs_run": 121,
+    "dev_balanced_soft_ce": 0.6672922968864441
+  },
+  "D2_va_only": {
+    "best_epoch": 46,
+    "epochs_run": 86,
+    "dev_balanced_soft_ce": 1.8954784870147705
+  },
+  "D2_embedding_va": {
+    "best_epoch": 84,
+    "epochs_run": 104,
+    "dev_balanced_soft_ce": 1.0997397899627686
+  },
+  "D3_va_only": {
+    "best_epoch": 89,
+    "epochs_run": 129,
+    "dev_balanced_soft_ce": 1.8905669450759888
+  },
+  "D3_embedding_va": {
+    "best_epoch": 116,
+    "epochs_run": 136,
+    "dev_balanced_soft_ce": 0.9777335524559021
+  },
+  "D4_va_only": {
+    "best_epoch": 8,
+    "epochs_run": 48,
+    "dev_balanced_soft_ce": 1.9028254747390747
+  },
+  "D4_embedding_va": {
+    "best_epoch": 79,
+    "epochs_run": 99,
+    "dev_balanced_soft_ce": 1.1361589431762695
+  }
+}

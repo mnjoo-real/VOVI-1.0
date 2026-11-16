@@ -1,0 +1,72 @@
+{
+  "evidence": "SYNTHETIC ENGINEERING CHECK ONLY; not temporal emotion accuracy",
+  "config": {
+    "smoothing_seconds": 0.3,
+    "movement_ratio": 0.2,
+    "margin_ratio": 0.15,
+    "persistence_seconds": 0.4,
+    "minimum_observations": 2,
+    "minimum_hold_seconds": 0.8,
+    "maximum_gap_seconds": 5.0,
+    "maximum_radius_ratio": 1.25
+  },
+  "coordinate_space": "vovi-survey-neutral-relative-v1",
+  "survey_sha256": "147a6ebcb4e1fac08138fbc523b271d9b602cfd445671fd064a2b54f922f00d6",
+  "scenarios": {
+    "boundary_jitter": {
+      "observations": 100,
+      "nearest_switches_excluding_initial": 80,
+      "adjacent_delta_switches": 1,
+      "adjacent_delta_final": "heart_eyes",
+      "hybrid_switches_excluding_initialization": 0,
+      "hybrid_final": "grinning_smiling_eyes",
+      "hybrid_change_times": [],
+      "synthetic_expectation_passed": true
+    },
+    "gradual_change": {
+      "observations": 140,
+      "nearest_switches_excluding_initial": 1,
+      "adjacent_delta_switches": 0,
+      "adjacent_delta_final": "grinning_smiling_eyes",
+      "hybrid_switches_excluding_initialization": 1,
+      "hybrid_final": "heart_eyes",
+      "hybrid_change_times": [
+        8.4
+      ],
+      "synthetic_expectation_passed": true
+    },
+    "single_spike": {
+      "observations": 51,
+      "nearest_switches_excluding_initial": 2,
+      "adjacent_delta_switches": 2,
+      "adjacent_delta_final": "neutral",
+      "hybrid_switches_excluding_initialization": 0,
+      "hybrid_final": "neutral",
+      "hybrid_change_times": [],
+      "synthetic_expectation_passed": true
+    },
+    "sustained_step_and_return": {
+      "observations": 80,
+      "nearest_switches_excluding_initial": 2,
+      "adjacent_delta_switches": 2,
+      "adjacent_delta_final": "neutral",
+      "hybrid_switches_excluding_initialization": 2,
+      "hybrid_final": "neutral",
+      "hybrid_change_times": [
+        2.7,
+        5.9
+      ],
+      "synthetic_expectation_passed": true
+    },
+    "already_angry_at_start": {
+      "observations": 40,
+      "nearest_switches_excluding_initial": 0,
+      "adjacent_delta_switches": 0,
+      "adjacent_delta_final": "angry",
+      "hybrid_switches_excluding_initialization": 0,
+      "hybrid_final": "angry",
+      "hybrid_change_times": [],
+      "synthetic_expectation_passed": true
+    }
+  }
+}

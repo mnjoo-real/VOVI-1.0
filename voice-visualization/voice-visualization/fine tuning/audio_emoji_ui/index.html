@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>음성과 이모지 적합도 평가</title><link rel="stylesheet" href="study.css"></head>
+<body><main><header><p class="eyebrow">VoVi 연구 · 음성만 제시</p><h1>이 목소리에 어떤 얼굴이 어울리나요?</h1><p>목소리에서 느껴지는 표현과 각 얼굴이 얼마나 어울리는지 평가해 주세요. 정해진 정답은 없습니다.</p></header>
+<section id="setup"><h2>평가 시작</h2><p>평소 사용하는 청각 보조기기를 사용해도 됩니다. 소리를 듣기 어렵거나 판단할 수 없다면 별도로 표시해 주세요. 자막은 제공하지 않습니다.</p>
+<label>참여자 코드 <input id="code" maxlength="32" autocomplete="off" placeholder="연구자가 배정한 코드"></label>
+<label>참여 집단 <select id="group"><option value="">선택해 주세요</option><option value="general">일반 청취 집단</option><option value="dhh">DHH 집단</option></select></label>
+<label>배정받은 묶음 <select id="batch"></select></label>
+<label>이번 평가에서 사용하는 청각 보조기기 <select id="device"><option value="">선택해 주세요</option><option value="none">사용하지 않음</option><option value="hearing_aid">보청기</option><option value="cochlear_implant">인공와우</option><option value="both">보청기와 인공와우</option><option value="other">기타 보조기기</option><option value="prefer_not_to_say">응답하지 않음</option></select></label>
+<p>연구용으로 코드·응답·재생 및 응답 시간·집단·보조기기 사용 여부를 기록합니다. 이름이나 연락처는 입력하지 마세요. 종료 시 응답 파일을 내려받아 연구자에게 전달합니다.</p>
+<label class="check"><input id="consent" type="checkbox">위 내용을 확인했고 자발적으로 평가에 참여합니다.</label><button id="start">시작 / 이어서 하기</button></section>
+<section id="task" hidden><div class="bar"><h2 id="progress"></h2><button id="export" class="secondary">현재 응답 내려받기</button></div><p>음성을 끝까지 들은 뒤 각 얼굴의 적합도를 평가해 주세요. 재생이 어렵다면 아래의 ‘평가하기 어려움’을 사용하세요.</p><audio id="audio" controls preload="metadata"></audio><p id="listen-status" aria-live="polite"></p>
+<fieldset><legend>이 음성을 평가할 수 있나요?</legend><label><input type="radio" name="status" value="rated" checked>평가할 수 있음</label><label><input type="radio" name="status" value="unevaluable">평가하기 어려움</label></fieldset>
+<div id="rating-area"><p><strong>각 얼굴의 적합도:</strong> 0 전혀 맞지 않음 · 1 조금 어울림 · 2 잘 어울림 · 3 매우 잘 어울림</p><div id="cards"></div><fieldset><legend>가장 잘 어울리는 얼굴 하나</legend><div id="choices"></div><label><input type="radio" name="choice" value="none">8개 모두 적합하지 않음 (모든 적합도가 0일 때)</label></fieldset></div>
+<div id="skip-area" hidden><label>어려운 이유 <select id="skip"><option value="">선택해 주세요</option><option value="cannot_hear">소리를 충분히 듣기 어려움</option><option value="audio_problem">재생 오류·음질 문제</option><option value="cannot_judge">들을 수 있지만 표현을 판단하기 어려움</option></select></label><p>이 응답은 ‘어울리는 얼굴 없음’이나 ‘중립’과 구분해서 기록합니다.</p></div>
+<button id="next">응답 저장 · 다음 음성</button></section>
+<section id="done" hidden><h2>평가가 끝났습니다</h2><p>응답 파일을 내려받아 연구자에게 전달해 주세요. 브라우저 안의 저장만으로 연구자에게 전송되지는 않습니다.</p><button id="download-final">응답 파일 내려받기</button></section><p id="message" role="status"></p></main><script src="study.js"></script></body></html>

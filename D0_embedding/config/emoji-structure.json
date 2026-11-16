@@ -1,0 +1,262 @@
+{
+  "status": "confirmed",
+  "confirmed_date": "2026-10-15",
+  "confirmation": "User confirmed baseline: crying/neutral/relieved; middle: anxious_sweat/grinning_smiling_eyes; high: angry/open_mouth/heart_eyes.",
+  "n_complete_sessions": 40,
+  "analysis_rows": 2400,
+  "reference_emoji_id": "neutral",
+  "asset_version": "Twemoji 14.0.2",
+  "coordinates": "Observed participant-paired survey coordinates relative to neutral; no arousal snapping or rescaling.",
+  "difference_range": [
+    -2,
+    2
+  ],
+  "reference_uncertainty": "Neutral relative zero is defined algebraically; its CI is not evidence of universal neutrality.",
+  "classification_thresholds": null,
+  "missing_or_uncertain_state_policy": "Not specified; do not equate unavailable evidence with neutral.",
+  "items": [
+    {
+      "id": "crying",
+      "glyph": "😢",
+      "role": "baseline arousal / crying",
+      "asset_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f622.svg",
+      "raw_valence": -0.3687583333333334,
+      "raw_arousal": -0.13710833333333336,
+      "repeat_distance": 0.3575630194949969,
+      "neutral_relative": {
+        "emoji_id": "crying",
+        "glyph": "😢",
+        "n": 40,
+        "delta_v": -0.2683916666666666,
+        "delta_a": 0.016933333333333345,
+        "sd_delta_v": 0.2382047514901385,
+        "sd_delta_a": 0.24074457389014997,
+        "ci_delta_v_low": -0.34457324205733947,
+        "ci_delta_v_high": -0.1922100912759937,
+        "ci_delta_a_low": -0.06006051666745958,
+        "ci_delta_a_high": 0.09392718333412627,
+        "positive_high_count": 3,
+        "positive_low_count": 0,
+        "negative_low_count": 19,
+        "negative_high_count": 18
+      },
+      "arousal_tier": "baseline"
+    },
+    {
+      "id": "neutral",
+      "glyph": "😐",
+      "role": "baseline arousal / neutral",
+      "asset_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f610.svg",
+      "raw_valence": -0.10036666666666665,
+      "raw_arousal": -0.1540416666666667,
+      "repeat_distance": 0.16498051864723745,
+      "neutral_relative": {
+        "emoji_id": "neutral",
+        "glyph": "😐",
+        "n": 40,
+        "delta_v": 0.0,
+        "delta_a": 0.0,
+        "sd_delta_v": 0.0,
+        "sd_delta_a": 0.0,
+        "ci_delta_v_low": null,
+        "ci_delta_v_high": null,
+        "ci_delta_a_low": null,
+        "ci_delta_a_high": null,
+        "positive_high_count": 0,
+        "positive_low_count": 0,
+        "negative_low_count": 0,
+        "negative_high_count": 0
+      },
+      "arousal_tier": "baseline"
+    },
+    {
+      "id": "relieved",
+      "glyph": "😌",
+      "role": "baseline arousal / relieved",
+      "asset_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f60c.svg",
+      "raw_valence": 0.23940833333333336,
+      "raw_arousal": -0.16995000000000002,
+      "repeat_distance": 0.3100287468301127,
+      "neutral_relative": {
+        "emoji_id": "relieved",
+        "glyph": "😌",
+        "n": 40,
+        "delta_v": 0.33977500000000005,
+        "delta_a": -0.015908333333333326,
+        "sd_delta_v": 0.283719850865125,
+        "sd_delta_a": 0.25821124755096037,
+        "ci_delta_v_low": 0.24903698964000603,
+        "ci_delta_v_high": 0.43051301035999406,
+        "ci_delta_a_low": -0.09848829657490431,
+        "ci_delta_a_high": 0.06667162990823765,
+        "positive_high_count": 20,
+        "positive_low_count": 15,
+        "negative_low_count": 1,
+        "negative_high_count": 0
+      },
+      "arousal_tier": "baseline"
+    },
+    {
+      "id": "anxious_sweat",
+      "glyph": "😰",
+      "role": "middle arousal / anxious_sweat",
+      "asset_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f630.svg",
+      "raw_valence": -0.4644166666666666,
+      "raw_arousal": 0.030183333333333374,
+      "repeat_distance": 0.3428742896560321,
+      "neutral_relative": {
+        "emoji_id": "anxious_sweat",
+        "glyph": "😰",
+        "n": 40,
+        "delta_v": -0.36405,
+        "delta_a": 0.18422500000000003,
+        "sd_delta_v": 0.2190937765112987,
+        "sd_delta_a": 0.43003684588377283,
+        "ci_delta_v_low": -0.4341195890762436,
+        "ci_delta_v_high": -0.2939804109237564,
+        "ci_delta_a_low": 0.04669254445274745,
+        "ci_delta_a_high": 0.3217574555472526,
+        "positive_high_count": 3,
+        "positive_low_count": 0,
+        "negative_low_count": 13,
+        "negative_high_count": 24
+      },
+      "arousal_tier": "middle"
+    },
+    {
+      "id": "grinning_smiling_eyes",
+      "glyph": "😄",
+      "role": "middle arousal / grinning_smiling_eyes",
+      "asset_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f604.svg",
+      "raw_valence": 0.44390833333333346,
+      "raw_arousal": 0.24384999999999998,
+      "repeat_distance": 0.307561517968029,
+      "neutral_relative": {
+        "emoji_id": "grinning_smiling_eyes",
+        "glyph": "😄",
+        "n": 40,
+        "delta_v": 0.5442750000000001,
+        "delta_a": 0.39789166666666664,
+        "sd_delta_v": 0.312553784659286,
+        "sd_delta_a": 0.32921790588970784,
+        "ci_delta_v_low": 0.44431545023993874,
+        "ci_delta_v_high": 0.6442345497600613,
+        "ci_delta_a_low": 0.2926026723850621,
+        "ci_delta_a_high": 0.5031806609482712,
+        "positive_high_count": 36,
+        "positive_low_count": 2,
+        "negative_low_count": 0,
+        "negative_high_count": 0
+      },
+      "arousal_tier": "middle"
+    },
+    {
+      "id": "angry",
+      "glyph": "😡",
+      "role": "high arousal / angry",
+      "asset_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f621.svg",
+      "raw_valence": -0.8662833333333332,
+      "raw_arousal": 0.7427166666666667,
+      "repeat_distance": 0.1830047245052488,
+      "neutral_relative": {
+        "emoji_id": "angry",
+        "glyph": "😡",
+        "n": 40,
+        "delta_v": -0.7659166666666668,
+        "delta_a": 0.8967583333333332,
+        "sd_delta_v": 0.2831453750616517,
+        "sd_delta_a": 0.4586552310956412,
+        "ci_delta_v_low": -0.8564709507514349,
+        "ci_delta_v_high": -0.6753623825818987,
+        "ci_delta_a_low": 0.750073274166973,
+        "ci_delta_a_high": 1.0434433924996933,
+        "positive_high_count": 0,
+        "positive_low_count": 0,
+        "negative_low_count": 2,
+        "negative_high_count": 38
+      },
+      "arousal_tier": "high"
+    },
+    {
+      "id": "open_mouth",
+      "glyph": "😮",
+      "role": "high arousal / open_mouth",
+      "asset_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f62e.svg",
+      "raw_valence": 0.08629999999999999,
+      "raw_arousal": 0.23470000000000005,
+      "repeat_distance": 0.2947936379665001,
+      "neutral_relative": {
+        "emoji_id": "open_mouth",
+        "glyph": "😮",
+        "n": 40,
+        "delta_v": 0.18666666666666668,
+        "delta_a": 0.38874166666666665,
+        "sd_delta_v": 0.3016518908408553,
+        "sd_delta_a": 0.40179739680207366,
+        "ci_delta_v_low": 0.09019371169799546,
+        "ci_delta_v_high": 0.2831396216353379,
+        "ci_delta_a_low": 0.26024062508471274,
+        "ci_delta_a_high": 0.5172427082486206,
+        "positive_high_count": 27,
+        "positive_low_count": 0,
+        "negative_low_count": 3,
+        "negative_high_count": 4
+      },
+      "arousal_tier": "high"
+    },
+    {
+      "id": "heart_eyes",
+      "glyph": "😍",
+      "role": "high arousal / heart_eyes",
+      "asset_url": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f60d.svg",
+      "raw_valence": 0.8043250000000001,
+      "raw_arousal": 0.696,
+      "repeat_distance": 0.2026047963624477,
+      "neutral_relative": {
+        "emoji_id": "heart_eyes",
+        "glyph": "😍",
+        "n": 40,
+        "delta_v": 0.9046916666666667,
+        "delta_a": 0.8500416666666666,
+        "sd_delta_v": 0.2737030685420694,
+        "sd_delta_a": 0.35732824804631924,
+        "ci_delta_v_low": 0.8171571787089007,
+        "ci_delta_v_high": 0.9922261546244326,
+        "ci_delta_a_low": 0.735762548817564,
+        "ci_delta_a_high": 0.9643207845157692,
+        "positive_high_count": 40,
+        "positive_low_count": 0,
+        "negative_low_count": 0,
+        "negative_high_count": 0
+      },
+      "arousal_tier": "high"
+    }
+  ],
+  "supersedes": "final-emoji-structure-2026-10-14.json",
+  "arousal_grouping_semantics": "Qualitative user-selected 3-2-3 grouping only. Groups do not assign shared A values, ordered measured bands, or classification thresholds.",
+  "arousal_tiers": [
+    {
+      "id": "baseline",
+      "emoji_ids": [
+        "crying",
+        "neutral",
+        "relieved"
+      ]
+    },
+    {
+      "id": "middle",
+      "emoji_ids": [
+        "anxious_sweat",
+        "grinning_smiling_eyes"
+      ]
+    },
+    {
+      "id": "high",
+      "emoji_ids": [
+        "angry",
+        "open_mouth",
+        "heart_eyes"
+      ]
+    }
+  ]
+}

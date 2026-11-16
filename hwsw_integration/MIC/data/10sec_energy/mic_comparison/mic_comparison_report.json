@@ -1,0 +1,311 @@
+{
+  "direction_frame": "wearer_mic12_right_mic34_left_v1",
+  "trial_ids": [
+    "20261023T054313Z_center_988297",
+    "20261023T054351Z_left_a7372b",
+    "20261023T054458Z_center_1690c9",
+    "20261023T054522Z_left_5ddce0",
+    "20261023T054544Z_right_6e4184",
+    "20261023T054607Z_center_8bbf1f",
+    "20261023T054628Z_left_43ec8d",
+    "20261023T054647Z_right_cf31c7"
+  ],
+  "floor": 0.0005149142389807639,
+  "modes": {
+    "ALL": {
+      "left_mics": [
+        3,
+        4
+      ],
+      "right_mics": [
+        1,
+        2
+      ],
+      "baseline_3db": {
+        "threshold_db": 3,
+        "offset_db": 0.0,
+        "macro_f1": 0.3852110371905333,
+        "balanced_accuracy": 0.4298245614035088,
+        "accuracy": 0.4342105263157895,
+        "rows": 152,
+        "trials": 8,
+        "confusion": {
+          "LEFT": {
+            "LEFT": 0,
+            "CENTER": 49,
+            "RIGHT": 0,
+            "UNKNOWN": 8
+          },
+          "CENTER": {
+            "LEFT": 0,
+            "CENTER": 51,
+            "RIGHT": 0,
+            "UNKNOWN": 6
+          },
+          "RIGHT": {
+            "LEFT": 0,
+            "CENTER": 16,
+            "RIGHT": 15,
+            "UNKNOWN": 7
+          }
+        }
+      },
+      "candidate": {
+        "threshold_db": 0.95,
+        "offset_db": -0.19,
+        "macro_f1": 0.8556043717765376,
+        "balanced_accuracy": 0.7923976608187134,
+        "accuracy": 0.7960526315789473,
+        "rows": 152,
+        "trials": 8,
+        "confusion": {
+          "LEFT": {
+            "LEFT": 41,
+            "CENTER": 8,
+            "RIGHT": 0,
+            "UNKNOWN": 8
+          },
+          "CENTER": {
+            "LEFT": 0,
+            "CENTER": 51,
+            "RIGHT": 0,
+            "UNKNOWN": 6
+          },
+          "RIGHT": {
+            "LEFT": 0,
+            "CENTER": 2,
+            "RIGHT": 29,
+            "UNKNOWN": 7
+          }
+        }
+      },
+      "without_offset": {
+        "threshold_db": 0.8,
+        "offset_db": 0.0,
+        "macro_f1": 0.8199545390343487,
+        "balanced_accuracy": 0.7690058479532164,
+        "accuracy": 0.7631578947368421,
+        "rows": 152,
+        "trials": 8,
+        "confusion": {
+          "LEFT": {
+            "LEFT": 41,
+            "CENTER": 8,
+            "RIGHT": 0,
+            "UNKNOWN": 8
+          },
+          "CENTER": {
+            "LEFT": 0,
+            "CENTER": 44,
+            "RIGHT": 7,
+            "UNKNOWN": 6
+          },
+          "RIGHT": {
+            "LEFT": 0,
+            "CENTER": 0,
+            "RIGHT": 31,
+            "UNKNOWN": 7
+          }
+        }
+      },
+      "validation": null,
+      "noise_active_fraction": null
+    },
+    "MIC1_3": {
+      "left_mics": [
+        3
+      ],
+      "right_mics": [
+        1
+      ],
+      "baseline_3db": {
+        "threshold_db": 3,
+        "offset_db": 0.0,
+        "macro_f1": 0.48636673483299253,
+        "balanced_accuracy": 0.5087719298245614,
+        "accuracy": 0.5,
+        "rows": 152,
+        "trials": 8,
+        "confusion": {
+          "LEFT": {
+            "LEFT": 3,
+            "CENTER": 46,
+            "RIGHT": 0,
+            "UNKNOWN": 8
+          },
+          "CENTER": {
+            "LEFT": 0,
+            "CENTER": 51,
+            "RIGHT": 0,
+            "UNKNOWN": 6
+          },
+          "RIGHT": {
+            "LEFT": 0,
+            "CENTER": 9,
+            "RIGHT": 22,
+            "UNKNOWN": 7
+          }
+        }
+      },
+      "candidate": {
+        "threshold_db": 1.1,
+        "offset_db": -0.67,
+        "macro_f1": 0.8996254249985594,
+        "balanced_accuracy": 0.8333333333333334,
+        "accuracy": 0.8421052631578947,
+        "rows": 152,
+        "trials": 8,
+        "confusion": {
+          "LEFT": {
+            "LEFT": 48,
+            "CENTER": 1,
+            "RIGHT": 0,
+            "UNKNOWN": 8
+          },
+          "CENTER": {
+            "LEFT": 0,
+            "CENTER": 51,
+            "RIGHT": 0,
+            "UNKNOWN": 6
+          },
+          "RIGHT": {
+            "LEFT": 0,
+            "CENTER": 2,
+            "RIGHT": 29,
+            "UNKNOWN": 7
+          }
+        }
+      },
+      "without_offset": {
+        "threshold_db": 1.1,
+        "offset_db": 0.0,
+        "macro_f1": 0.7719135802469136,
+        "balanced_accuracy": 0.7280701754385964,
+        "accuracy": 0.7171052631578947,
+        "rows": 152,
+        "trials": 8,
+        "confusion": {
+          "LEFT": {
+            "LEFT": 38,
+            "CENTER": 11,
+            "RIGHT": 0,
+            "UNKNOWN": 8
+          },
+          "CENTER": {
+            "LEFT": 0,
+            "CENTER": 40,
+            "RIGHT": 11,
+            "UNKNOWN": 6
+          },
+          "RIGHT": {
+            "LEFT": 0,
+            "CENTER": 0,
+            "RIGHT": 31,
+            "UNKNOWN": 7
+          }
+        }
+      },
+      "validation": null,
+      "noise_active_fraction": null
+    },
+    "MIC2_4": {
+      "left_mics": [
+        4
+      ],
+      "right_mics": [
+        2
+      ],
+      "baseline_3db": {
+        "threshold_db": 3,
+        "offset_db": 0.0,
+        "macro_f1": 0.3176037085462974,
+        "balanced_accuracy": 0.37719298245614036,
+        "accuracy": 0.39473684210526316,
+        "rows": 152,
+        "trials": 8,
+        "confusion": {
+          "LEFT": {
+            "LEFT": 0,
+            "CENTER": 49,
+            "RIGHT": 0,
+            "UNKNOWN": 8
+          },
+          "CENTER": {
+            "LEFT": 0,
+            "CENTER": 51,
+            "RIGHT": 0,
+            "UNKNOWN": 6
+          },
+          "RIGHT": {
+            "LEFT": 0,
+            "CENTER": 22,
+            "RIGHT": 9,
+            "UNKNOWN": 7
+          }
+        }
+      },
+      "candidate": {
+        "threshold_db": 0.7,
+        "offset_db": 0.27,
+        "macro_f1": 0.7967191707600915,
+        "balanced_accuracy": 0.7456140350877193,
+        "accuracy": 0.7368421052631579,
+        "rows": 152,
+        "trials": 8,
+        "confusion": {
+          "LEFT": {
+            "LEFT": 34,
+            "CENTER": 15,
+            "RIGHT": 0,
+            "UNKNOWN": 8
+          },
+          "CENTER": {
+            "LEFT": 1,
+            "CENTER": 47,
+            "RIGHT": 3,
+            "UNKNOWN": 6
+          },
+          "RIGHT": {
+            "LEFT": 0,
+            "CENTER": 0,
+            "RIGHT": 31,
+            "UNKNOWN": 7
+          }
+        }
+      },
+      "without_offset": {
+        "threshold_db": 0.7,
+        "offset_db": 0.0,
+        "macro_f1": 0.8393776389611892,
+        "balanced_accuracy": 0.7777777777777778,
+        "accuracy": 0.7763157894736842,
+        "rows": 152,
+        "trials": 8,
+        "confusion": {
+          "LEFT": {
+            "LEFT": 41,
+            "CENTER": 8,
+            "RIGHT": 0,
+            "UNKNOWN": 8
+          },
+          "CENTER": {
+            "LEFT": 4,
+            "CENTER": 47,
+            "RIGHT": 0,
+            "UNKNOWN": 6
+          },
+          "RIGHT": {
+            "LEFT": 0,
+            "CENTER": 1,
+            "RIGHT": 30,
+            "UNKNOWN": 7
+          }
+        }
+      },
+      "validation": null,
+      "noise_active_fraction": null
+    }
+  },
+  "validation_has_all_classes": false,
+  "caution": "Pair/threshold selection uses calibration windows from the same recordings. Independent validation is required before choosing microphones. Raw PCM is before PC gain/noise calibration; energy comparisons use calibrated powers."
+}

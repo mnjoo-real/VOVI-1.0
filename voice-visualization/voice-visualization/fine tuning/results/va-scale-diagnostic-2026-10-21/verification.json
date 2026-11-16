@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "checks": [
+    "3 analytic unit tests",
+    "soft-weighted total variance equals within plus between",
+    "neutral affine matches target mean and marginal SD",
+    "420 scenario pair scores"
+  ],
+  "n_train": 30805
+}

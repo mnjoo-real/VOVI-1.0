@@ -1,0 +1,333 @@
+{
+  "version": "0.1",
+  "audio": {
+    "src": "../audio/sample.wav",
+    "duration": 18
+  },
+  "normalization": {
+    "pitch": {
+      "min": 100,
+      "median": 180,
+      "max": 280
+    },
+    "volume": {
+      "min": 0.01,
+      "max": 0.2
+    }
+  },
+  "segments": [
+    {
+      "id": "seg_0",
+      "start": 0.8,
+      "end": 5.6,
+      "text": "그런데 정말 중요한 것은 인간관계입니다",
+      "words": [
+        {
+          "id": "word_0_0",
+          "text": "그런데",
+          "start": 0.8,
+          "end": 1.47,
+          "pause_before": 0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#83BF9A",
+            "font_weight": 300
+          },
+          "units": []
+        },
+        {
+          "id": "word_0_1",
+          "text": "정말",
+          "start": 1.76,
+          "end": 2.43,
+          "pause_before": 0.29,
+          "style": {
+            "emphasis": false,
+            "extension": true,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#C1DFCC",
+            "font_weight": 500
+          },
+          "units": []
+        },
+        {
+          "id": "word_0_2",
+          "text": "중요한",
+          "start": 2.72,
+          "end": 3.39,
+          "pause_before": 0.29,
+          "style": {
+            "emphasis": true,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700
+          },
+          "units": []
+        },
+        {
+          "id": "word_0_3",
+          "text": "것은",
+          "start": 3.68,
+          "end": 4.35,
+          "pause_before": 0.29,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#E9AB9A",
+            "font_weight": 900
+          },
+          "units": []
+        },
+        {
+          "id": "word_0_4",
+          "text": "인간관계입니다",
+          "start": 4.64,
+          "end": 5.31,
+          "pause_before": 0.29,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#D35634",
+            "font_weight": 300
+          },
+          "units": []
+        }
+      ]
+    },
+    {
+      "id": "seg_1",
+      "start": 6.2,
+      "end": 10.4,
+      "text": "이 부분은 꼭 기억해야 합니다",
+      "words": [
+        {
+          "id": "word_1_0",
+          "text": "이",
+          "start": 6.2,
+          "end": 6.79,
+          "pause_before": 0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#83BF9A",
+            "font_weight": 300
+          },
+          "units": []
+        },
+        {
+          "id": "word_1_1",
+          "text": "부분은",
+          "start": 7.04,
+          "end": 7.63,
+          "pause_before": 0.25,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#C1DFCC",
+            "font_weight": 500
+          },
+          "units": []
+        },
+        {
+          "id": "word_1_2",
+          "text": "꼭",
+          "start": 7.88,
+          "end": 8.47,
+          "pause_before": 0.25,
+          "style": {
+            "emphasis": true,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700
+          },
+          "units": []
+        },
+        {
+          "id": "word_1_3",
+          "text": "기억해야",
+          "start": 8.72,
+          "end": 9.31,
+          "pause_before": 0.25,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#E9AB9A",
+            "font_weight": 900
+          },
+          "units": []
+        },
+        {
+          "id": "word_1_4",
+          "text": "합니다",
+          "start": 9.56,
+          "end": 10.15,
+          "pause_before": 0.25,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#D35634",
+            "font_weight": 300
+          },
+          "units": []
+        }
+      ]
+    },
+    {
+      "id": "seg_2",
+      "start": 11,
+      "end": 17.2,
+      "text": "잠시 생각해 보면 답을 찾을 수 있습니다",
+      "words": [
+        {
+          "id": "word_2_0",
+          "text": "잠시",
+          "start": 11.0,
+          "end": 11.62,
+          "pause_before": 0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#83BF9A",
+            "font_weight": 300
+          },
+          "units": []
+        },
+        {
+          "id": "word_2_1",
+          "text": "생각해",
+          "start": 11.89,
+          "end": 12.51,
+          "pause_before": 0.27,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#C1DFCC",
+            "font_weight": 500
+          },
+          "units": []
+        },
+        {
+          "id": "word_2_2",
+          "text": "보면",
+          "start": 12.77,
+          "end": 13.39,
+          "pause_before": 0.27,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": true
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700
+          },
+          "units": []
+        },
+        {
+          "id": "word_2_3",
+          "text": "답을",
+          "start": 13.66,
+          "end": 14.28,
+          "pause_before": 0.27,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#E9AB9A",
+            "font_weight": 900
+          },
+          "units": []
+        },
+        {
+          "id": "word_2_4",
+          "text": "찾을",
+          "start": 14.54,
+          "end": 15.16,
+          "pause_before": 0.27,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#D35634",
+            "font_weight": 300
+          },
+          "units": []
+        },
+        {
+          "id": "word_2_5",
+          "text": "수",
+          "start": 15.43,
+          "end": 16.05,
+          "pause_before": 0.27,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#83BF9A",
+            "font_weight": 500
+          },
+          "units": []
+        },
+        {
+          "id": "word_2_6",
+          "text": "있습니다",
+          "start": 16.31,
+          "end": 16.93,
+          "pause_before": 0.27,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#C1DFCC",
+            "font_weight": 700
+          },
+          "units": []
+        }
+      ]
+    }
+  ]
+}

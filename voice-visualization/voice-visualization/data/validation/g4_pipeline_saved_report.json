@@ -1,0 +1,183 @@
+{
+  "status": "PASS",
+  "scope": "recorded PCM, virtual 0.5s arrivals, serialized backend; no local microphone transport",
+  "requested_device": "cuda",
+  "accuracy_verified": false,
+  "browser_network_latency_verified": false,
+  "environment": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "torch_cuda": true,
+    "ctranslate2_cuda_devices": 1,
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "faster_whisper": "1.2.1",
+    "ctranslate2": "4.8.3",
+    "torch_cuda_version": "12.8",
+    "cudnn_version": 91900
+  },
+  "config": {
+    "chunk_seconds": 0.5,
+    "partial_interval_seconds": 3.0,
+    "max_utterance_seconds": 8.0,
+    "silence_seconds": 0.6,
+    "silence_rms": 0.008,
+    "history_units": 2000,
+    "warmup_units": 20,
+    "extension_quantile": 0.95,
+    "emphasis_quantile": 0.9,
+    "pause_quantile": 0.9,
+    "syllable_alignment": true,
+    "stt_beam_size": 1,
+    "cpu_threads": 4,
+    "pitch_backend": "yin",
+    "stt_model": "data/models/faster-whisper-base",
+    "emotion_enabled": true,
+    "stt_device": "cuda",
+    "stt_compute_type": "float16",
+    "alignment_device": "cuda"
+  },
+  "audio": {
+    "name": "benchmark_recording.wav",
+    "seconds": 45.06,
+    "requested_seconds": 60.0,
+    "requested_duration_available": false
+  },
+  "model_load_seconds": 23.158869220999918,
+  "observed_devices": {
+    "stt": "cuda",
+    "alignment": "cuda:0",
+    "ser": "cuda:0",
+    "nlp": "cuda:0",
+    "fusion": "cuda:0"
+  },
+  "emotion_metadata": {
+    "provider": "korean_trained_early_fusion",
+    "modality": "audio+text",
+    "device": "cuda",
+    "manifest": {
+      "acoustic.pt": {
+        "repo": "furence-ai/korean-ser-wav2vec2-xlsr-4class",
+        "revision": "d5e68f251a8c14c56d90c4f60b7c017b855b3cc3",
+        "file": "korean_ser_wav2vec2_xlsr_4class.pt",
+        "sha256": "5361769c1529795bcbec1e10e94bc09b497f60e188d7eaa1f437ce7043f5659d"
+      },
+      "fusion.pt": {
+        "repo": "furence-ai/korean-ser-wav2vec2-xlsr-4class-fusion-head",
+        "revision": "bec863ef148d6c46f2c918899152c7a4442d3f8e",
+        "file": "korean_ser_wav2vec2_xlsr_4class_fusion_head.pt",
+        "sha256": "da6030ffb9aa41c07422bcc6bf3ac2f2d7e23e4a35387179484655ec50925b56"
+      },
+      "acoustic-config": {
+        "repo": "facebook/wav2vec2-large-xlsr-53",
+        "revision": "c3f9d884181a224a6ac87bf8885c84d1cff3384f"
+      },
+      "text": {
+        "repo": "klue/roberta-large",
+        "revision": "28d911204e9022eda172571ca8cc61eaffd942f7"
+      }
+    },
+    "text_model": "klue/roberta-large",
+    "labels": [
+      "happy",
+      "sad",
+      "angry",
+      "neutral"
+    ],
+    "text_pooling": "attention-mask mean including special tokens; max length 64",
+    "thresholds": {
+      "confidence": 0.65,
+      "margin": 0.15
+    },
+    "note": "text embeddings are not standalone text emotion probabilities",
+    "checkpoint_heads": {
+      "audio": "official-frame-mlp",
+      "fusion": "custom-utterance-mlp"
+    }
+  },
+  "warmup_seconds": 8.338365743000054,
+  "run_wall_seconds": 1.4827491180000152,
+  "processing_seconds": 1.4816446080000105,
+  "realtime_factor": 0.032881593608522205,
+  "simulated_queue_seconds": {
+    "count": 92,
+    "median": 0.0001771449999523611,
+    "p95": 0.09155406550004297,
+    "max": 0.22332208099999207
+  },
+  "simulated_chunk_wait_seconds": {
+    "count": 92,
+    "median": 0.0,
+    "p95": 0.0,
+    "max": 3.164999998261919e-05
+  },
+  "backend_finalization_latency_seconds": {
+    "count": 7,
+    "median": 0.41312552000001723,
+    "p95": 0.6122194019999583,
+    "max": 0.6156048209999412
+  },
+  "final_drain_seconds": 0.13075431100003243,
+  "stage_ms": {
+    "asr_ms": {
+      "count": 6,
+      "median": 67.56327049998845,
+      "p95": 102.33967324995774,
+      "max": 104.06739099994411
+    },
+    "alignment_ms": {
+      "count": 6,
+      "median": 68.41320999996015,
+      "p95": 81.58001250001234,
+      "max": 83.38315000003149
+    },
+    "acoustic_mapping_ms": {
+      "count": 6,
+      "median": 19.18045050007322,
+      "p95": 19.679197499982592,
+      "max": 19.700749999969958
+    },
+    "ser_ms": {
+      "count": 6,
+      "median": 17.46952000002011,
+      "p95": 19.71865074995094,
+      "max": 19.86425099994449
+    },
+    "nlp_ms": {
+      "count": 6,
+      "median": 12.88554499996053,
+      "p95": 12.976977499960185,
+      "max": 12.977109999951608
+    },
+    "fusion_ms": {
+      "count": 6,
+      "median": 0.3435550000290277,
+      "p95": 0.35918250003419416,
+      "max": 0.35974000002170214
+    }
+  },
+  "emotion_ms": {
+    "count": 6,
+    "median": 30.916520000062064,
+    "p95": 33.19647324994435,
+    "max": 33.33612099993388
+  },
+  "final_utterances": 6,
+  "words": 90,
+  "syllable_words": 27,
+  "backend_keeps_up_in_this_recording": true,
+  "full_realtime_acceptance": false,
+  "limitations": [
+    "Limited recorded input; not a physical microphone or network round trip",
+    "Final caption presentation adds utterance/endpoint/display delay",
+    "STT and emotion ground-truth quality have not been judged",
+    "Peak memory covers torch; CTranslate2 allocations are reported by nvidia-smi instead"
+  ],
+  "torch_peak_allocated_mb": 3908.30419921875,
+  "nvidia_smi": "NVIDIA RTX PRO 6000 Blackwell Server Edition, 5303 MiB, 97887 MiB, 45 %",
+  "evidence": {
+    "source": "user-executed saved Colab notebook outputs",
+    "notebook": "notebooks\\full_pipeline_t4.ipynb",
+    "notebook_sha256": "0be1f7e25b8e92c992c0cb791f2c01e119acbccba3c253607ec7606588453743",
+    "raw_chunk_results_available": false
+  }
+}

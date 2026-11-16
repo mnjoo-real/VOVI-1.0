@@ -1,0 +1,12 @@
+# Diagnostic grouping/sampling parameters only. Never used by production detection.
+context_seconds: 1.5
+examples_per_group: 5
+extension_examples: 20
+duration_edges_seconds: [0.10, 0.20, 0.30, 0.50, 1.00]
+very_short_seconds: 0.10
+low_rms_quantile: 0.25
+moderate_rms_quantile: 0.50
+low_voiced_fraction: 0.10
+near_zero_voiced_fraction: 0.01
+near_one_voiced_fraction: 0.99
+gap_tolerance_seconds: 0.000001

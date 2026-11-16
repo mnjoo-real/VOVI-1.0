@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VOVI video · live GPU captions</title>
+<style>
+body{margin:20px auto;max-width:1100px;padding:0 16px;background:#15171c;color:#eee;font-family:Arial,sans-serif}
+button,select{padding:10px;margin:6px}#stage{position:relative;background:black}video{display:block;width:100%;max-height:70vh}
+#overlay{position:absolute;bottom:8%;left:5%;right:5%;text-align:center;pointer-events:none}
+#caption{display:inline;background:#000000bf;padding:8px 14px;border-radius:8px;font-family:'Noto Sans KR',sans-serif;font-size:clamp(18px,2.5vw,30px);line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+#emoji img{width:32px;height:32px;vertical-align:middle}#partial{color:#ddd;text-shadow:0 1px 3px black;margin:8px}
+#status{white-space:pre-wrap}pre{white-space:pre-wrap;color:#a9bfd6}a{color:#9ccaff}
+</style></head><body>
+<h2>VOVI · video + live GPU captions</h2>
+<p>Audio is sent only after its video timestamp is reached. Final captions and emotion appear after inference, with delay. English uses word-level fallback; Korean syllable styling requires Korean speech.</p>
+<select id="videos" aria-label="Video"></select><button id="start" disabled>Start from beginning</button>
+<button id="pause" disabled>Pause / Resume</button><button id="stop" disabled>Stop &amp; flush</button>
+<button id="export" disabled>Save session JSON</button><button id="fullscreen">Fullscreen</button>
+<div id="stage"><video id="video" playsinline preload="metadata"></video>
+<div id="overlay"><div id="partial"></div><div id="caption" hidden></div><span id="emoji" hidden></span></div></div>
+<p id="status" role="status">Loading video list...</p><pre id="metrics"></pre>
+<p>Playback stays at 1× without seeking during live analysis. Stop before switching video. No microphone permission is needed.</p>
+<script src="live-core.js"></script><script src="emoji-catalog.js"></script><script src="emotion.js"></script><script src="video-live.js"></script>
+</body></html>

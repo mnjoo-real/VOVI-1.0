@@ -1,0 +1,4 @@
+.emotion-emoji img { width:1.2em; height:1.2em; vertical-align:-0.2em; display:inline-block; }
+.emotion-indicator { position:absolute; left:50%; bottom:120px; transform:translateX(-50%); line-height:1; }
+.emotion-indicator[hidden] { display:none; }
+.emotion-indicator .emotion-emoji img { width:48px; height:48px; vertical-align:middle; }

@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "scope": "real Korean PCM and shared canonical transcript; no human emotion ground truth",
+  "source_audio": "korean_sample.wav",
+  "segment_id": "seg_0001",
+  "transcript": "자기발전에 대해서 또 질문해요. 그것에 대해서 설명을 하겠죠.",
+  "load_seconds": 26.937520100036636,
+  "audio_seconds": 2.9,
+  "metadata": {
+    "provider": "korean_trained_early_fusion",
+    "modality": "audio+text",
+    "device": "cpu",
+    "manifest": {
+      "acoustic.pt": {
+        "repo": "furence-ai/korean-ser-wav2vec2-xlsr-4class",
+        "revision": "d5e68f251a8c14c56d90c4f60b7c017b855b3cc3",
+        "file": "korean_ser_wav2vec2_xlsr_4class.pt",
+        "sha256": "5361769c1529795bcbec1e10e94bc09b497f60e188d7eaa1f437ce7043f5659d"
+      },
+      "fusion.pt": {
+        "repo": "furence-ai/korean-ser-wav2vec2-xlsr-4class-fusion-head",
+        "revision": "bec863ef148d6c46f2c918899152c7a4442d3f8e",
+        "file": "korean_ser_wav2vec2_xlsr_4class_fusion_head.pt",
+        "sha256": "da6030ffb9aa41c07422bcc6bf3ac2f2d7e23e4a35387179484655ec50925b56"
+      },
+      "acoustic-config": {
+        "repo": "facebook/wav2vec2-large-xlsr-53",
+        "revision": "c3f9d884181a224a6ac87bf8885c84d1cff3384f"
+      },
+      "text": {
+        "repo": "klue/roberta-large",
+        "revision": "28d911204e9022eda172571ca8cc61eaffd942f7"
+      }
+    },
+    "text_model": "klue/roberta-large",
+    "labels": [
+      "happy",
+      "sad",
+      "angry",
+      "neutral"
+    ],
+    "text_pooling": "attention-mask mean including special tokens; max length 64",
+    "thresholds": {
+      "confidence": 0.65,
+      "margin": 0.15
+    },
+    "note": "text embeddings are not standalone text emotion probabilities"
+  },
+  "prediction": {
+    "status": "accepted",
+    "label": "angry",
+    "candidate_label": "angry",
+    "confidence": 0.9791040420532227,
+    "margin": 0.9701399179175496,
+    "emoji": "😠",
+    "scores": {
+      "happy": 0.0069139264523983,
+      "sad": 0.008964124135673046,
+      "angry": 0.9791040420532227,
+      "neutral": 0.005017947871237993
+    },
+    "confidence_semantics": "uncalibrated model softmax",
+    "audio_scores": {
+      "happy": 0.008260934613645077,
+      "sad": 0.003395066363736987,
+      "angry": 0.9863237738609314,
+      "neutral": 0.002020270098000765
+    },
+    "modality": "audio+text",
+    "processing_ms": 2972.4937999853864,
+    "audio_truncated": false,
+    "text_token_limit": 64,
+    "provider": "korean_trained_early_fusion"
+  },
+  "contrast_text_prediction": {
+    "status": "accepted",
+    "label": "angry",
+    "candidate_label": "angry",
+    "confidence": 0.8653103709220886,
+    "margin": 0.7732160463929176,
+    "emoji": "😠",
+    "scores": {
+      "happy": 0.09209432452917099,
+      "sad": 0.022001612931489944,
+      "angry": 0.8653103709220886,
+      "neutral": 0.020593678578734398
+    },
+    "confidence_semantics": "uncalibrated model softmax",
+    "audio_scores": {
+      "happy": 0.008260934613645077,
+      "sad": 0.003395066363736987,
+      "angry": 0.9863237738609314,
+      "neutral": 0.002020270098000765
+    },
+    "modality": "audio+text",
+    "processing_ms": 2016.323299962096,
+    "audio_truncated": false,
+    "text_token_limit": 64,
+    "provider": "korean_trained_early_fusion"
+  },
+  "accuracy_accepted": false
+}

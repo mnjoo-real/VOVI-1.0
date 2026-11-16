@@ -1,0 +1,112 @@
+{
+  "browser": "Chrome headless",
+  "audio_duration": 45.06,
+  "ahn": {
+    "time": 23.6,
+    "text": "제~ 꿈을 거기다가 적어 놓습니다",
+    "spans": [
+      {
+        "text": "제",
+        "kind": "word-text",
+        "color": "rgb(255, 255, 255)",
+        "weight": "300"
+      },
+      {
+        "text": "~",
+        "kind": "extension-marker",
+        "color": "rgb(255, 255, 255)",
+        "weight": "300"
+      },
+      {
+        "text": " ",
+        "kind": "",
+        "color": "rgb(255, 255, 255)",
+        "weight": "500"
+      },
+      {
+        "text": "꿈을",
+        "kind": "word-text",
+        "color": "rgb(236, 245, 240)",
+        "weight": "500"
+      },
+      {
+        "text": " ",
+        "kind": "",
+        "color": "rgb(255, 255, 255)",
+        "weight": "500"
+      },
+      {
+        "text": "거기다가",
+        "kind": "word-text",
+        "color": "rgb(255, 255, 255)",
+        "weight": "500"
+      },
+      {
+        "text": " ",
+        "kind": "",
+        "color": "rgb(255, 255, 255)",
+        "weight": "500"
+      },
+      {
+        "text": "적어",
+        "kind": "word-text",
+        "color": "rgb(255, 255, 255)",
+        "weight": "500"
+      },
+      {
+        "text": " ",
+        "kind": "",
+        "color": "rgb(255, 255, 255)",
+        "weight": "500"
+      },
+      {
+        "text": "놓습니다",
+        "kind": "word-text",
+        "color": "rgb(255, 255, 255)",
+        "weight": "300"
+      }
+    ],
+    "font": "\"Noto Sans KR\", sans-serif",
+    "size": "18px",
+    "background": "rgba(0, 0, 0, 0.75)",
+    "debugHidden": false
+  },
+  "only_stt": {
+    "time": 23.6,
+    "text": "제 꿈을 거기다가 적어 놓습니다",
+    "spans": [
+      {
+        "color": "rgb(255, 255, 255)",
+        "weight": "500"
+      }
+    ]
+  },
+  "checks": "rendering, baseline isolation, seek, play/pause/resume/restart, switching, hidden debug PASS",
+  "limitation": "automated browser check; no human perceptual listening validation",
+  "full_recording_checks": [
+    {
+      "time": 39.8,
+      "text": "여러분 이 짧은!",
+      "kinds": [
+        "word-text",
+        "",
+        "word-text",
+        "",
+        "word-text",
+        "emphasis-marker"
+      ]
+    },
+    {
+      "time": 261.3,
+      "text": "예선, 본선, … 중결승,",
+      "kinds": [
+        "word-text",
+        "",
+        "word-text",
+        "",
+        "pause-marker",
+        "word-text"
+      ]
+    }
+  ]
+}

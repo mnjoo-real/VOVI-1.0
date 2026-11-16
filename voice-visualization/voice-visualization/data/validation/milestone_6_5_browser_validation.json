@@ -1,0 +1,12 @@
+{
+  "version": "milestone_6_5",
+  "passed": true,
+  "Korean_UI": "PASS",
+  "context_word_syllable_candidate_playback": "PASS",
+  "submission_autosave_reload_export_navigation": "PASS",
+  "old_storage_isolation": "PASS",
+  "neutral_prejudgment_display": "PASS",
+  "automation_notes": "Synthetic browser responses only in isolated temporary profile, cleared after checks; not exported to disk or used as human evidence",
+  "human_annotations_written": false,
+  "manual_listening_validation_completed": false
+}

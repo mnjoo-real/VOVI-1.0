@@ -1,0 +1,12 @@
+{
+  "unanimous_unweighted": {
+    "best_epoch": 137,
+    "epochs_run": 150,
+    "dev_macro_ce": 0.9427258968353271
+  },
+  "unanimous_balanced": {
+    "best_epoch": 105,
+    "epochs_run": 125,
+    "dev_macro_ce": 0.6578311920166016
+  }
+}

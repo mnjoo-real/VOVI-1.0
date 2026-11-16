@@ -1,0 +1,23 @@
+{
+  "status": "Ready: 259 diagnostic events. No judgments are automatic.",
+  "categories": [
+    "new_pauses",
+    "f0_comparison",
+    "rms_top",
+    "emphasis",
+    "extension",
+    "pause",
+    "f0",
+    "rms",
+    "near_threshold",
+    "visual"
+  ],
+  "human_listening": false,
+  "checks": {
+    "new_pauses": "PASS: metrics, native WAV playback and seek",
+    "f0_comparison": "PASS: metrics, native WAV playback and seek",
+    "rms_top": "PASS: metrics, native WAV playback and seek",
+    "production_preview": "PASS: corrected pause marker, synchronized source clock, no second audio",
+    "annotation_export": "PASS: comparison included in actual JSON download; isolated test cache cleared"
+  }
+}

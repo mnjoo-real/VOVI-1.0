@@ -1,0 +1,54 @@
+{
+  "status": "real_recorded_pipeline_execution_verified",
+  "audio": {
+    "name": "korean_sample.wav",
+    "seconds": 15.872,
+    "requested_seconds": 15.872,
+    "requested_duration_available": true
+  },
+  "devices": {
+    "stt": "cpu",
+    "alignment": "cpu",
+    "ser": "cpu",
+    "ser_head": "cpu"
+  },
+  "provider": "vovi_frozen_encoder_trained_softlabel_head",
+  "encoder_fine_tuned": false,
+  "head_sha256": "9bbaedb64f19eb34ac071b133f270e276853ec3eb7e33151557bcebaa8d556fe",
+  "final_utterances": 2,
+  "words": 33,
+  "emotion_statuses": {
+    "uncertain": 2
+  },
+  "accepted_labels": {},
+  "selected_emojis": {},
+  "run_wall_seconds": 279.01931949998834,
+  "realtime_factor": 17.579271528482593,
+  "full_recording_local": {
+    "complete": false,
+    "stage": "not_completed_locally",
+    "source": "speech_full.wav",
+    "cached_segments": 12
+  },
+  "local_replay_preview": {
+    "scope": "diagnostic_prefix_only",
+    "seconds": 62.72,
+    "segments": 12,
+    "asr_alignment_reused": true,
+    "statuses": {
+      "uncertain": 7,
+      "accepted": 4,
+      "unavailable": 1
+    },
+    "emojis": {
+      "grinning_smiling_eyes": 1,
+      "angry": 3
+    }
+  },
+  "full_gpu_notebook": "notebooks/full_audio_embedding_ser_gpu.ipynb",
+  "full_gpu_execution_verified": false,
+  "human_evaluation": "paused_future_work",
+  "accuracy_verified": false,
+  "physical_microphone_or_network_verified": false,
+  "display_policy": "All seven scores retained; semantic mapping to six emojis; unsupported disgust suppressed; no confidence-to-intensity conversion."
+}

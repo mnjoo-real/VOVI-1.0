@@ -1,0 +1,15 @@
+# Engineering alignment parameters; no acoustic/style/visual changes.
+enabled: true
+provider: transformers_ctc_viterbi
+model: kresnik/wav2vec2-large-xlsr-korean
+revision: b4cd6581831294176816979e497b47578e23fed8
+language: ko
+device: cpu
+dtype: float32
+sample_rate: 16000
+context_padding_ms: 150
+boundary_tolerance_ms: 80
+overlap_epsilon_ms: 1
+minimum_token_posterior: 0.01
+unicode_normalization: NFC
+torch_threads: 4

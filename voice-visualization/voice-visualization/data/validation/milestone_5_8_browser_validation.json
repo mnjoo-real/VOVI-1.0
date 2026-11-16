@@ -1,0 +1,73 @@
+{
+  "milestone": "5.8",
+  "passed": true,
+  "Only_STT": "PASS: unchanged plain white/500 pop-on; no Ahn cues",
+  "Ahn": "PASS: production continuous colors, recomputed emphasis and unchanged independent cues/weights",
+  "playback": "PASS: native debug audio, play/pause, seeking, condition switch without restart and restart",
+  "spot_checks": [
+    {
+      "case": "debug continuous color",
+      "id": "word_0253_0001",
+      "source_time": 1.9500000000000546,
+      "text": "나를",
+      "color": "#EEBFB2",
+      "font_weight": 700,
+      "passed": true
+    },
+    {
+      "case": "continuous-only colored",
+      "id": "word_0005_0002",
+      "source_time": 28.85,
+      "text": "영어로",
+      "color": "#B5D9C3",
+      "font_weight": 300,
+      "passed": true
+    },
+    {
+      "case": "new emphasis",
+      "id": "word_0054_0004",
+      "source_time": 180.47,
+      "text": "하는",
+      "color": "#F0C4B8",
+      "font_weight": 700,
+      "passed": true
+    },
+    {
+      "case": "isolated-only now white",
+      "id": "word_0039_0002",
+      "source_time": 143.48999999999998,
+      "text": "됩니다",
+      "color": "#FFFFFF",
+      "font_weight": 300,
+      "passed": true
+    },
+    {
+      "case": "pause",
+      "id": "word_0004_0001",
+      "source_time": 24.61,
+      "text": "We",
+      "color": "#FFFFFF",
+      "font_weight": 300,
+      "passed": true
+    },
+    {
+      "case": "extension",
+      "id": "word_0001_0001",
+      "source_time": 13.75,
+      "text": "네",
+      "color": "#FFFFFF",
+      "font_weight": 500,
+      "passed": true
+    },
+    {
+      "case": "weight 900",
+      "id": "word_0004_0002",
+      "source_time": 25.490000000000002,
+      "text": "are",
+      "color": "#F6DED7",
+      "font_weight": 900,
+      "passed": true
+    }
+  ],
+  "human_perception_claimed": false
+}

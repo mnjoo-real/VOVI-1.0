@@ -1,0 +1,87 @@
+{
+  "status": "passed",
+  "sqlite_integrity": "ok",
+  "n_vectors": 43975,
+  "dimension": 1024,
+  "vectors_all_finite": true,
+  "full_baseline_manifest_byte_identical": true,
+  "audio_sha_cross_split_overlap": 0,
+  "extraction_errors": 0,
+  "models": {
+    "embedding": {
+      "saved_checkpoint_reproduces_predictions": true,
+      "cpu_vs_gpu_max_probability_delta": 4.172325134277344e-07,
+      "targets_and_test_ids_match": true,
+      "train_only_scaler_verified": true,
+      "dev_selection_verified": true,
+      "metrics_and_confusion_recomputed": true,
+      "best_epoch": 150
+    },
+    "embedding_va": {
+      "saved_checkpoint_reproduces_predictions": true,
+      "cpu_vs_gpu_max_probability_delta": 4.76837158203125e-07,
+      "targets_and_test_ids_match": true,
+      "train_only_scaler_verified": true,
+      "dev_selection_verified": true,
+      "metrics_and_confusion_recomputed": true,
+      "best_epoch": 150
+    }
+  },
+  "notebook_code_cells": [
+    {
+      "cell": 1,
+      "execution_count": 1
+    },
+    {
+      "cell": 3,
+      "execution_count": 2
+    },
+    {
+      "cell": 5,
+      "execution_count": 3
+    },
+    {
+      "cell": 7,
+      "execution_count": 4
+    },
+    {
+      "cell": 9,
+      "execution_count": 5
+    },
+    {
+      "cell": 11,
+      "execution_count": 6
+    }
+  ],
+  "notebook_errors": [],
+  "notebook_final_json_complete_and_matches_download": true,
+  "truncation_marker_in_saved_output": false,
+  "truncation_interpretation": "Final saved notebook JSON, all vectors and all prediction rows are intact. A front-end truncated notice does not establish file/data truncation; intermediate subprocess logs may be omitted by the UI.",
+  "extraction_wall_seconds": 8048.030085217,
+  "validation_scope": "Integrity and reproduction of existing results only; no training, tuning or new test-based selection.",
+  "artifacts_sha256": {
+    "baseline_protocol.json": "2adb928399db548d0abc2ea2af90fc60a1bb766b796fb53478df464b0c880be4",
+    "baseline_split_manifest.jsonl": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+    "baseline_summary.json": "807106ae4444a308c3d2fb246a54d269db97c6b077958db4043765571f46f1c9",
+    "predeclared_plan.json": "0917248b5528721ec8d7257c08a7980b568b4b8bece8d6ec8321c8ca229402eb",
+    "cache\\embeddings.sqlite": "2feada10c17acdc362a8664143ff9b9aeb78039c444069034ba87e3910cc9aa9",
+    "cache\\extraction_summary.json": "8b1c0b5698f4f1f90d27b00b4bf73ca64b15ecede93c60f23a8669c78582a603",
+    "cache\\identity.json": "0ee4703da5a096683520f808aeb590a4c4b02ca11fb73392ab6c3129a9d50472",
+    "cache\\pilot_summary.json": "17ef887a13e548ef6f5a20ae1b1e437cd036c44f2473aefae29d596a4fcf5c92",
+    "cache\\progress.json": "413d7adda21af92687e66e6b59cbc6bb1da8be9b1a5693d4ea89ff07ec5c446c",
+    "heads\\embedding_linear.pt": "a6a8d9ecea142e53eb6838c7f52cf449180f1dcf3dbe1cacd18b5876f66dbe92",
+    "heads\\embedding_majority_confusion.csv": "af89d9a334d2769df7ed160ed0b8735727b15415b76e32512cf2ca8cf1f19c4e",
+    "heads\\embedding_mlp64.pt": "9bbaedb64f19eb34ac071b133f270e276853ec3eb7e33151557bcebaa8d556fe",
+    "heads\\embedding_test_predictions.csv": "47f99d7033b4a9f811808e2f9b70a12d87c28368a15139903633e0c95b78d18e",
+    "heads\\embedding_va_linear.pt": "d41445228d079dec1388e166e7611f70f1742839950b1fa23649c57286cd4589",
+    "heads\\embedding_va_majority_confusion.csv": "5b957f9ece2830ee184d9f95f89deaa6c9178908209dbd2b5bb7cf62051b2507",
+    "heads\\embedding_va_mlp64.pt": "087943b647a9ad10db41db78c314a4245153767122b0bcbee875964462cd6574",
+    "heads\\embedding_va_test_predictions.csv": "bcdae655b8c24b2977a932a487b70203e36a31b3df3271b98f404be0c713b3c7",
+    "heads\\learning_curves.csv": "aa28ef7236cc6f2e1e391f44ae46a64b0f3926e8ee98ea6e1acdddc3be0cdd04",
+    "heads\\protocol.json": "9f4e39a2743d5b3bcf3be41d0f2db3e6974f0343fae9892e1c95741e61fa1b63",
+    "heads\\README.md": "8d1d4d2d57746a580d3685a4f9b3961d795b12f0cb5d917539b993071edd14f7",
+    "heads\\selection_before_test.json": "ec84a6982e5f0d70942c5361d0516c0d63d7dce3a188a0a38ca9826c21a55726",
+    "heads\\summary.json": "bedae4ef30253183ca0e2d88b71e5c2eb631575551603dd8fcc8592c4cbe22df",
+    "heads\\test_stratified_metrics.csv": "14283855d71a1ffbed7b5a30aab9f49d1db51dfa638749bccc41ce297b59b689"
+  }
+}

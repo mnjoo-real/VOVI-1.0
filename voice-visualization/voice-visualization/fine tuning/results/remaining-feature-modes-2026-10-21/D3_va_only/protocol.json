@@ -1,0 +1,55 @@
+{
+  "dataset": "D3",
+  "mode": "va_only",
+  "counts": {
+    "train": {
+      "sadness": 8451,
+      "neutral": 1537,
+      "angry": 3404,
+      "disgust": 1014,
+      "fear": 1176,
+      "surprise": 203,
+      "happiness": 1730
+    },
+    "dev": {
+      "sadness": 1827,
+      "angry": 736,
+      "neutral": 322,
+      "disgust": 205,
+      "fear": 252,
+      "surprise": 42,
+      "happiness": 369
+    },
+    "test": {
+      "angry": 728,
+      "sadness": 1763,
+      "neutral": 314,
+      "disgust": 212,
+      "fear": 242,
+      "happiness": 368,
+      "surprise": 34
+    }
+  },
+  "n_train": 17515,
+  "n_dev": 3753,
+  "class_weights": {
+    "happiness": 1.4463253509496283,
+    "angry": 0.7350595937552459,
+    "disgust": 2.4675965060580447,
+    "fear": 2.127672497570457,
+    "neutral": 1.627939399572451,
+    "sadness": 0.2960765420829319,
+    "surprise": 12.325826882477129
+  },
+  "source_subset_sha256": "eb5dec065bb0be9da7ef4ff903a78ad92bde2b4ce9ffcd2950c8c72c26ef11c8",
+  "split_manifest_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+  "settings": {
+    "width": 2,
+    "hidden": 16,
+    "activation": "Tanh",
+    "lr": 0.01,
+    "max_epochs": 300,
+    "patience": 40
+  },
+  "selection": "All runs use majority-class balanced dev soft CE; D1 uses unanimous dev; D2-D4 use common inclusive >=4 dev, matching existing embedding runs."
+}

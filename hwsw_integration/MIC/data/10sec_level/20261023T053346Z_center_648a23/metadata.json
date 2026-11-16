@@ -1,0 +1,87 @@
+{
+  "label": "CENTER",
+  "split": "calibration",
+  "source": "hardware",
+  "distance_m": 0.5,
+  "angle_deg": null,
+  "note": "d0.5 t3 mic-height",
+  "gains": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "noise_power": [
+    3.4734297645261617e-07,
+    3.719318483054832e-07,
+    4.827491568896858e-07,
+    1.5426073375196476e-06
+  ],
+  "floor": 0.004887376190863635,
+  "threshold_db": 3,
+  "seconds": 10.0,
+  "warmup_s": 1,
+  "interval_s": 0.5,
+  "window_packets": 32,
+  "sample_rate": 16000,
+  "oled_updates": false,
+  "save_raw": true,
+  "highpass_hz": 150.0,
+  "offset_db": 0.0,
+  "noise_profile": {
+    "path": "MIC\\data\\10sec_level\\noise_profile.json",
+    "source_trial": "20261023T053209Z_noise_a63462",
+    "floor": 0.004887376190863635,
+    "noise_power": [
+      3.4734297645261617e-07,
+      3.719318483054832e-07,
+      4.827491568896858e-07,
+      1.5426073375196476e-06
+    ]
+  },
+  "direction_frame": "wearer_mic12_right_mic34_left_v1",
+  "left_mics": [
+    3,
+    4
+  ],
+  "right_mics": [
+    1,
+    2
+  ],
+  "trial_id": "20261023T053346Z_center_648a23",
+  "status": "complete",
+  "rows": 19,
+  "started_utc": "2026-10-23T05:33:46.597989+00:00",
+  "gaps": [],
+  "raw_files": [
+    "MIC1_raw.csv",
+    "MIC1.wav",
+    "MIC2_raw.csv",
+    "MIC2.wav",
+    "MIC3_raw.csv",
+    "MIC3.wav",
+    "MIC4_raw.csv",
+    "MIC4.wav"
+  ],
+  "raw_samples_per_mic": [
+    176000,
+    176000,
+    176000,
+    176000
+  ],
+  "raw_group_start_indices": [
+    4128000,
+    4128000
+  ],
+  "raw_capture_complete": true,
+  "raw_gap_frames": [
+    0,
+    0
+  ],
+  "raw_format": "ESP32 transmitted PCM16 before PC gain/noise calibration; not I2S signed32",
+  "raw_time_reference": "time_s starts at each bus's first packet; buses are not sample synchronized",
+  "raw_gap_fill": "audio dropped by the device is zero-filled and marked phase=gap",
+  "wav_warmup_excluded": true,
+  "gap_total_s": 0,
+  "ended_utc": "2026-10-23T05:34:01.108887+00:00"
+}

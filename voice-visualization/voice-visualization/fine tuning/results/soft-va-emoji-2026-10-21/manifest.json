@@ -1,0 +1,63 @@
+{
+  "n_audio": 43975,
+  "source_audits": [
+    {
+      "dataset": "4차년도",
+      "statuses": {
+        "ok": 14590,
+        "missing_audio": 16
+      }
+    },
+    {
+      "dataset": "5차년도",
+      "statuses": {
+        "ok": 10011
+      }
+    },
+    {
+      "dataset": "5차년도_2차",
+      "statuses": {
+        "ok": 19374
+      }
+    }
+  ],
+  "sources": [
+    {
+      "dataset": "4차년도",
+      "path": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\va-g4\\4차년도\\va_records.jsonl",
+      "sha256": "ed43e6eef8fa21963956b5464e281818e7195a479311057381d3e341de2fa38c"
+    },
+    {
+      "dataset": "5차년도",
+      "path": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\va-g4\\5차년도\\va_records.jsonl",
+      "sha256": "febc468b475aa2437e1fd58d78a7416cb17416a67b56d149239a377970c24e0d"
+    },
+    {
+      "dataset": "5차년도_2차",
+      "path": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\va-g4\\5차년도_2차\\va_records.jsonl",
+      "sha256": "913938061cfc45156f751c791950cf36f053ce3b7a1a43fd420fd1be5095d432"
+    }
+  ],
+  "survey_audit": {
+    "total_rows": 3414,
+    "complete_sessions": 40,
+    "analysis_trials": 2400,
+    "participants": 40
+  },
+  "survey_sha256": "6601778336071ee20089e1f20487a6440e8dedd0c3a86a9fa0065eca0a3a697b",
+  "fixed_manifest_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+  "audio_sha_cross_dataset_duplicates": 0,
+  "audio_outside_nominal": 81,
+  "covariance": "Empirical weighted covariance: sum(w * centered outer product) / sum(w); ddof=0, not unbiased sample covariance.",
+  "quantile": "Inverse weighted empirical CDF; positive weights only.",
+  "normalization": "Survey (VA+1)/2; audio VA identity, out-of-range predictions retained; SD rectangles alone clipped to [0,1].",
+  "interpretation": "All-data descriptive analysis, including existing test. train_only is a sensitivity check, not a validation result.",
+  "weighting": "One recording contributes vote_count/5 to each emotion; no majority filtering or extra agreement/intensity weighting.",
+  "limitations": [
+    "No survey/audio semantic calibration; no emoji ground truth or accuracy evaluation.",
+    "Kish effective n is a weight-concentration diagnostic, not independent speaker count or confidence interval.",
+    "Gaussian W2 uses means/covariances, not full empirical or multimodal distributions.",
+    "Annual pooled statistics follow recording frequency; no year balancing.",
+    "No embedding transformation, model training, or production policy changes."
+  ]
+}

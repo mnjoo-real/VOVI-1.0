@@ -1,0 +1,17 @@
+{
+  "expected_windows": 1026,
+  "processed_windows": 1026,
+  "complete": true,
+  "status_counts": {
+    "exact_silence": 13,
+    "ok": 1013
+  },
+  "observed_until_seconds": 1027.0883125,
+  "audio_duration_seconds": 1027.0882539682539,
+  "plotted_at": "window END on source-audio clock; not inference arrival time",
+  "coordinate_space": "raw-audeering-regression; NOT survey-relative",
+  "calibration_applied": false,
+  "human_va_evaluation": false,
+  "overlapping_windows_are_not_independent": true,
+  "png_rendered": true
+}

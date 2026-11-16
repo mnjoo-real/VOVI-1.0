@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "models": 18,
+  "policy_confusion_matrices": 90,
+  "dev_fold_sizes": {
+    "calibration": 3285,
+    "policy_selection": 3300
+  },
+  "checks": [
+    "Five analytic calibration/selective-classification tests",
+    "Disjoint calibration/policy dev folds and no test IDs in either fold",
+    "Calibration objective reproduced from calibration fold only",
+    "Selected dev policies meet declared accuracy/count target",
+    "All probabilities and argmax invariance checked",
+    "90 abstention matrices and conditional/effective WA/UA/F1 independently reproduced",
+    "Summary first, 18 individual sections, all figures and links present"
+  ]
+}

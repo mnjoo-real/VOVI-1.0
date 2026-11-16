@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "new_models": 10,
+  "total_models": 18,
+  "n_metric_rows": 144,
+  "n_confusion_matrices": 144,
+  "checks": [
+    "New checkpoint hashes and original fixed test targets",
+    "Normalized probabilities on 6585 unique test IDs",
+    "Each selected epoch achieves minimum dev loss",
+    "No missing modality cells",
+    "All WA/UA/F1 independently recomputed from confusion matrices",
+    "All document artifact links exist"
+  ]
+}

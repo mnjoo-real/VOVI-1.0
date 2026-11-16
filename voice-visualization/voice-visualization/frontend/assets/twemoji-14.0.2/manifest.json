@@ -1,0 +1,50 @@
+{
+  "1f622.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f622.svg",
+    "sha256": "5527ea193cb91de1cea4f3e273eb53b029afc536f1bc79c7ce38e95e658e006e"
+  },
+  "1f610.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/twitter/twemoji@v14.0.2/assets/svg/1f610.svg",
+    "sha256": "0814064e227c96db27c5428d3a4922425b4ba68661d6a590c34fb0b79b8f59b3"
+  },
+  "1f60c.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f60c.svg",
+    "sha256": "957a957def203e442cfc1db84436fb025626da93b24a53bfac0139cba5379526"
+  },
+  "1f630.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f630.svg",
+    "sha256": "c5f5535f429ac5a4a500bacef0bf5ca414d2ed0fdd43957003bbe74e1e2719c4"
+  },
+  "1f604.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f604.svg",
+    "sha256": "aa02ba3edc78a206b1d9851b16f2d97eb5943c6405fbec0893d52f3d5144aa2b"
+  },
+  "1f621.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/twitter/twemoji@v14.0.2/assets/svg/1f621.svg",
+    "sha256": "26ff86c1655b7c86feda5a7ce77d55cbebfd346fcc341e8184f702e49eb36314"
+  },
+  "1f62e.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/twitter/twemoji@v14.0.2/assets/svg/1f62e.svg",
+    "sha256": "4050b8f2a75f5e63a120d6337befbf184490bb39498d3fb66f70f15d4a921691"
+  },
+  "1f60d.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/twitter/twemoji@14.0.2/assets/svg/1f60d.svg",
+    "sha256": "e17d4d0339ce34ba1ee3274fdc98a1bd5ca4a8f309861b63b746970a609d7d63"
+  },
+  "1f60a.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/twitter/twemoji@v14.0.2/assets/svg/1f60a.svg",
+    "sha256": "bda4e6d76f6b82b87f43755d551b36dd7cfb0d0117fb798435270e7c1127a87e"
+  },
+  "1f624.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/twitter/twemoji@v14.0.2/assets/svg/1f624.svg",
+    "sha256": "cb7afd3340f443e389fe3e11f0deacd2e60e79506c8e70aa5b7d03485b187fd2"
+  },
+  "1f631.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/twitter/twemoji@v14.0.2/assets/svg/1f631.svg",
+    "sha256": "c050671286ff22d29215d2ecf081a85337b164bdc007e6d342b47f39ef11a339"
+  },
+  "1f614.svg": {
+    "source": "https://cdn.jsdelivr.net/gh/twitter/twemoji@v14.0.2/assets/svg/1f614.svg",
+    "sha256": "fa01d001fa44498bc5809fa7431b6142207c5c2fd8737c24a5b27c2c628da270"
+  }
+}

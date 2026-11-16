@@ -1,0 +1,229 @@
+{
+  "status": "PASS",
+  "scope": "Actual cached Korean audio+text model with canonical transcript; original segments preserved",
+  "accuracy_verified": false,
+  "full_six_role_recognition": false,
+  "metadata": {
+    "provider": "korean_trained_early_fusion",
+    "modality": "audio+text",
+    "device": "cpu",
+    "manifest": {
+      "acoustic.pt": {
+        "repo": "furence-ai/korean-ser-wav2vec2-xlsr-4class",
+        "revision": "d5e68f251a8c14c56d90c4f60b7c017b855b3cc3",
+        "file": "korean_ser_wav2vec2_xlsr_4class.pt",
+        "sha256": "5361769c1529795bcbec1e10e94bc09b497f60e188d7eaa1f437ce7043f5659d"
+      },
+      "fusion.pt": {
+        "repo": "furence-ai/korean-ser-wav2vec2-xlsr-4class-fusion-head",
+        "revision": "bec863ef148d6c46f2c918899152c7a4442d3f8e",
+        "file": "korean_ser_wav2vec2_xlsr_4class_fusion_head.pt",
+        "sha256": "da6030ffb9aa41c07422bcc6bf3ac2f2d7e23e4a35387179484655ec50925b56"
+      },
+      "acoustic-config": {
+        "repo": "facebook/wav2vec2-large-xlsr-53",
+        "revision": "c3f9d884181a224a6ac87bf8885c84d1cff3384f"
+      },
+      "text": {
+        "repo": "klue/roberta-large",
+        "revision": "28d911204e9022eda172571ca8cc61eaffd942f7"
+      }
+    },
+    "text_model": "klue/roberta-large",
+    "labels": [
+      "happy",
+      "sad",
+      "angry",
+      "neutral"
+    ],
+    "text_pooling": "attention-mask mean including special tokens; max length 64",
+    "thresholds": {
+      "confidence": 0.65,
+      "margin": 0.15
+    },
+    "note": "text embeddings are not standalone text emotion probabilities",
+    "checkpoint_heads": {
+      "audio": "official-frame-mlp",
+      "fusion": "custom-utterance-mlp"
+    },
+    "emoji_structure": {
+      "version": "2026-10-14",
+      "asset_version": "Twemoji 14.0.2",
+      "supported_roles": [
+        "beaming",
+        "pensive",
+        "angry",
+        "neutral"
+      ],
+      "unsupported_roles": [
+        "heart_eyes",
+        "relieved"
+      ],
+      "full_six_role_recognition": false,
+      "mapping_policy": "provisional_four_class_display_mapping"
+    },
+    "segments": {
+      "seg_0001": {
+        "status": "accepted",
+        "label": "angry",
+        "candidate_label": "angry",
+        "confidence": 0.9791040420532227,
+        "margin": 0.9701399179175496,
+        "label_space": "korean-four-class",
+        "scores": {
+          "happy": 0.0069139264523983,
+          "sad": 0.008964124135673046,
+          "angry": 0.9791040420532227,
+          "neutral": 0.005017947871237993
+        },
+        "confidence_semantics": "uncalibrated model softmax",
+        "emoji": "😡",
+        "emoji_id": "angry",
+        "emoji_selection": {
+          "status": "selected",
+          "id": "angry",
+          "glyph": "😡",
+          "role": "강한 부정·높은 각성",
+          "asset": "assets/twemoji-14.0.2/1f621.svg",
+          "structure_version": "2026-10-14",
+          "asset_version": "Twemoji 14.0.2",
+          "mapping_policy": "provisional_four_class_display_mapping",
+          "survey_coordinates_used_for_classification": false
+        },
+        "audio_scores": {
+          "happy": 0.008260934613645077,
+          "sad": 0.003395066363736987,
+          "angry": 0.9863237738609314,
+          "neutral": 0.002020270098000765
+        },
+        "modality": "audio+text",
+        "processing_ms": 7843.709599997965,
+        "audio_truncated": false,
+        "text_token_limit": 64,
+        "provider": "korean_trained_early_fusion"
+      },
+      "seg_0002": {
+        "status": "accepted",
+        "label": "angry",
+        "candidate_label": "angry",
+        "confidence": 0.9675118327140808,
+        "margin": 0.9556907759979367,
+        "label_space": "korean-four-class",
+        "scores": {
+          "happy": 0.008995592594146729,
+          "sad": 0.011821056716144085,
+          "angry": 0.9675118327140808,
+          "neutral": 0.011671632528305054
+        },
+        "confidence_semantics": "uncalibrated model softmax",
+        "emoji": "😡",
+        "emoji_id": "angry",
+        "emoji_selection": {
+          "status": "selected",
+          "id": "angry",
+          "glyph": "😡",
+          "role": "강한 부정·높은 각성",
+          "asset": "assets/twemoji-14.0.2/1f621.svg",
+          "structure_version": "2026-10-14",
+          "asset_version": "Twemoji 14.0.2",
+          "mapping_policy": "provisional_four_class_display_mapping",
+          "survey_coordinates_used_for_classification": false
+        },
+        "audio_scores": {
+          "happy": 0.004568441770970821,
+          "sad": 0.0030816460493952036,
+          "angry": 0.9897937774658203,
+          "neutral": 0.0025561365764588118
+        },
+        "modality": "audio+text",
+        "processing_ms": 6487.2175000054995,
+        "audio_truncated": false,
+        "text_token_limit": 64,
+        "provider": "korean_trained_early_fusion"
+      },
+      "seg_0003": {
+        "status": "accepted",
+        "label": "angry",
+        "candidate_label": "angry",
+        "confidence": 0.9458500742912292,
+        "margin": 0.910874966531992,
+        "label_space": "korean-four-class",
+        "scores": {
+          "happy": 0.009658647701144218,
+          "sad": 0.009516216814517975,
+          "angry": 0.9458500742912292,
+          "neutral": 0.03497510775923729
+        },
+        "confidence_semantics": "uncalibrated model softmax",
+        "emoji": "😡",
+        "emoji_id": "angry",
+        "emoji_selection": {
+          "status": "selected",
+          "id": "angry",
+          "glyph": "😡",
+          "role": "강한 부정·높은 각성",
+          "asset": "assets/twemoji-14.0.2/1f621.svg",
+          "structure_version": "2026-10-14",
+          "asset_version": "Twemoji 14.0.2",
+          "mapping_policy": "provisional_four_class_display_mapping",
+          "survey_coordinates_used_for_classification": false
+        },
+        "audio_scores": {
+          "happy": 0.011344242841005325,
+          "sad": 0.003576934104785323,
+          "angry": 0.9803973436355591,
+          "neutral": 0.004681446589529514
+        },
+        "modality": "audio+text",
+        "processing_ms": 4423.484400002053,
+        "audio_truncated": false,
+        "text_token_limit": 64,
+        "provider": "korean_trained_early_fusion"
+      },
+      "seg_0004": {
+        "status": "accepted",
+        "label": "angry",
+        "candidate_label": "angry",
+        "confidence": 0.9707546234130859,
+        "margin": 0.9599436121061444,
+        "label_space": "korean-four-class",
+        "scores": {
+          "happy": 0.008757349103689194,
+          "sad": 0.01081101130694151,
+          "angry": 0.9707546234130859,
+          "neutral": 0.009677023626863956
+        },
+        "confidence_semantics": "uncalibrated model softmax",
+        "emoji": "😡",
+        "emoji_id": "angry",
+        "emoji_selection": {
+          "status": "selected",
+          "id": "angry",
+          "glyph": "😡",
+          "role": "강한 부정·높은 각성",
+          "asset": "assets/twemoji-14.0.2/1f621.svg",
+          "structure_version": "2026-10-14",
+          "asset_version": "Twemoji 14.0.2",
+          "mapping_policy": "provisional_four_class_display_mapping",
+          "survey_coordinates_used_for_classification": false
+        },
+        "audio_scores": {
+          "happy": 0.00716372998431325,
+          "sad": 0.00411637220531702,
+          "angry": 0.9864870309829712,
+          "neutral": 0.0022327927872538567
+        },
+        "modality": "audio+text",
+        "processing_ms": 4381.278100001509,
+        "audio_truncated": false,
+        "text_token_limit": 64,
+        "provider": "korean_trained_early_fusion"
+      }
+    },
+    "scope": "full_recording",
+    "analyzed_segments": 4,
+    "total_segments": 4,
+    "runtime_seconds": 252.60830649999843
+  },
+  "source_segments_unchanged": true
+}

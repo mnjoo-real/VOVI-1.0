@@ -1,0 +1,1 @@
+﻿trial_id,timestamp_utc,elapsed_s,label,split,source,direction_frame,mic,wearer_side,raw_power,gain_power,noise_adjusted_power,rms,peak,clip_fraction,window_packets,last_sequence,last_sample_exclusive

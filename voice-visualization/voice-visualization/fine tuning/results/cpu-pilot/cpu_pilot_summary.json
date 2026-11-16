@@ -1,0 +1,60 @@
+{
+  "model": {
+    "model_id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+    "revision": "6eba34a2485ea31cb03600241787c3a5edab8626",
+    "snapshot": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\cpu-pilot\\model"
+  },
+  "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "logical_cpus": 22,
+  "torch": "2.14.1+cpu",
+  "transformers": "4.57.6",
+  "device": "cpu",
+  "dtype": "float32",
+  "batch_size": 1,
+  "threads": 12,
+  "interop_threads": 1,
+  "thread_trials": {
+    "4": [
+      4.130164100000002,
+      3.555567799999153,
+      3.594745100000182
+    ],
+    "8": [
+      2.7764325000007375,
+      2.6304668000002493,
+      2.4438772000003155
+    ],
+    "12": [
+      2.46627079999962,
+      2.4792661000001317,
+      2.4006911000005857
+    ]
+  },
+  "model_load_seconds": 34.0871616000004,
+  "pilot_wall_seconds": 206.14006759999938,
+  "sample_count": 63,
+  "errors": [],
+  "audio_rows": 43975,
+  "missing_audio": 16,
+  "total_audio_hours": 73.63235555555555,
+  "per_year_estimated_hours": {
+    "4차년도": 9.422116100917098,
+    "5차년도": 7.031925215895748,
+    "5차년도_2차": 12.221768591791609
+  },
+  "estimated_total_hours": 28.675809908604453,
+  "sampling_bootstrap_95_percent_hours": [
+    27.474495729843742,
+    29.85239388390562
+  ],
+  "weighted_seconds_per_file": 2.3475364564178745,
+  "weighted_realtime_factor": 0.38944577682250814,
+  "all_full_recording": true,
+  "training": false,
+  "thresholds_fitted": false,
+  "caveats": [
+    "Stratified 4 samples per duration quintile per year; additional longest files are diagnostic only.",
+    "Bootstrap range measures sample variability only; sustained thermal throttling, other workloads and storage changes can widen runtime.",
+    "Model download, full-run startup, exports and SQLite checkpoint overhead excluded from projection."
+  ]
+}

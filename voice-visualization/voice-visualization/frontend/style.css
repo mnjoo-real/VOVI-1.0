@@ -1,0 +1,13 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;500;700;900&display=swap");
+:root { --caption-font: "Noto Sans KR", sans-serif; --caption-size: 18px; --caption-color: #FFFFFF; --caption-background: #000000BF; --caption-lines: 2; }
+body { margin: 0; background: #f4f4f4; color: #222; font-family: sans-serif; }
+main { max-width: 1000px; margin: 32px auto; padding: 0 20px; }
+h1 { font-size: 24px; }
+p { line-height: 1.5; }
+select, button { padding: 8px; margin: 8px; font: inherit; }
+.stage { position: relative; height: 440px; margin: 16px 0; background: #303030; }
+#caption { position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 48px); box-sizing: border-box; padding: 8px 16px; text-align: center; font-family: var(--caption-font); font-size: var(--caption-size); color: var(--caption-color); background: var(--caption-background); font-weight: 500; line-height: 1.5; }
+#caption .lines { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: var(--caption-lines); overflow: hidden; max-height: calc(var(--caption-lines) * 1.5em); overflow-wrap: anywhere; }
+audio { width: min(100%, 640px); vertical-align: middle; }
+output { display: block; margin-top: 12px; font-family: monospace; white-space: pre-wrap; }
+@media (max-width: 600px) { .stage { height: 320px; } }

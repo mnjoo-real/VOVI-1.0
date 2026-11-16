@@ -1,0 +1,67 @@
+{
+  "label": "RIGHT",
+  "split": "calibration",
+  "source": "hardware",
+  "distance_m": 0.5,
+  "angle_deg": null,
+  "note": "d0.5 t1",
+  "gains": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "noise_power": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "floor": 0.008,
+  "threshold_db": 3,
+  "seconds": 15.0,
+  "warmup_s": 1,
+  "interval_s": 0.5,
+  "window_packets": 32,
+  "sample_rate": 16000,
+  "oled_updates": false,
+  "save_raw": true,
+  "direction_frame": "wearer_mic12_right_mic34_left_v1",
+  "left_mics": [
+    3,
+    4
+  ],
+  "right_mics": [
+    1,
+    2
+  ],
+  "trial_id": "20261022T160235Z_right_b7d12b",
+  "status": "complete",
+  "rows": 29,
+  "started_utc": "2026-10-22T16:02:35.366872+00:00",
+  "raw_files": [
+    "MIC1_raw.csv",
+    "MIC1.wav",
+    "MIC2_raw.csv",
+    "MIC2.wav",
+    "MIC3_raw.csv",
+    "MIC3.wav",
+    "MIC4_raw.csv",
+    "MIC4.wav"
+  ],
+  "raw_samples_per_mic": [
+    256000,
+    256000,
+    256000,
+    256000
+  ],
+  "raw_group_start_indices": [
+    3683840,
+    3683840
+  ],
+  "raw_capture_complete": true,
+  "raw_format": "ESP32 transmitted PCM16 before PC gain/noise calibration; not I2S signed32",
+  "raw_time_reference": "time_s starts at each bus's first packet; buses are not sample synchronized",
+  "wav_warmup_excluded": true,
+  "ended_utc": "2026-10-22T16:02:55.548813+00:00"
+}

@@ -1,0 +1,9 @@
+# REAL-TIME path defaults. Engineering defaults, not paper-reported constants and
+# not human-validated. Do not mix with the offline settings (full-recording stats,
+# RMS 10th-percentile extension floor, fixed ~0.46 s pause threshold).
+silence_rms: 0.008
+history_units: 2000
+warmup_units: 20
+extension_quantile: 0.95
+emphasis_quantile: 0.90
+pause_quantile: 0.90

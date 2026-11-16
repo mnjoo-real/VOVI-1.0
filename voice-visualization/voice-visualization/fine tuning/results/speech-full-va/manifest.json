@@ -1,0 +1,65 @@
+{
+  "audio_path": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\data\\audio\\speech_full.wav",
+  "audio_sha256": "22813dffd18136a5c5cbd1e38f71d014a73e1c9b0a0ec475f6e0b1fc1153b4bd",
+  "source_format": "MP3",
+  "source_rate": 44100,
+  "source_channels": 2,
+  "decoded_source_frames": 45294592,
+  "duration_seconds": 1027.0882539682539,
+  "resampled_frames": 16433413,
+  "model_id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+  "model_revision": "6eba34a2485ea31cb03600241787c3a5edab8626",
+  "model_file_sha256": {
+    "config.json": "c0962c3d1f065972bbebbba0bbffb8016ef4e9aae4a9b07e5fec22f770d2cddb",
+    "preprocessor_config.json": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf",
+    "model.safetensors": "efa5ac1a13b2d2f42182738e44794b1eb4c0cdd221a8b4ae11304c3a5f5fae95"
+  },
+  "window_seconds": 3.0,
+  "hop_seconds": 1.0,
+  "sample_rate": 16000,
+  "preprocessing": "mono mean; whole-recording resample_poly; official window normalization",
+  "time_convention": "trailing-window end on source audio clock",
+  "dtype": "float32",
+  "output_order": [
+    "arousal",
+    "dominance",
+    "valence"
+  ],
+  "torch": "2.14.1+cpu",
+  "script_sha256": "923bd3fd41bbc423291b2a52a3ed32998710db9c7bf2df0da7248cb06a946fb8",
+  "extractor_sha256": "498dfa3a552e6f1c1291da3124104a217a4adacbad775d5082b9681465b85988",
+  "identity": {
+    "audio_path": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\data\\audio\\speech_full.wav",
+    "audio_sha256": "22813dffd18136a5c5cbd1e38f71d014a73e1c9b0a0ec475f6e0b1fc1153b4bd",
+    "source_format": "MP3",
+    "source_rate": 44100,
+    "source_channels": 2,
+    "decoded_source_frames": 45294592,
+    "duration_seconds": 1027.0882539682539,
+    "resampled_frames": 16433413,
+    "model_id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+    "model_revision": "6eba34a2485ea31cb03600241787c3a5edab8626",
+    "model_file_sha256": {
+      "config.json": "c0962c3d1f065972bbebbba0bbffb8016ef4e9aae4a9b07e5fec22f770d2cddb",
+      "preprocessor_config.json": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf",
+      "model.safetensors": "efa5ac1a13b2d2f42182738e44794b1eb4c0cdd221a8b4ae11304c3a5f5fae95"
+    },
+    "window_seconds": 3.0,
+    "hop_seconds": 1.0,
+    "sample_rate": 16000,
+    "preprocessing": "mono mean; whole-recording resample_poly; official window normalization",
+    "time_convention": "trailing-window end on source audio clock",
+    "dtype": "float32",
+    "output_order": [
+      "arousal",
+      "dominance",
+      "valence"
+    ],
+    "torch": "2.14.1+cpu",
+    "script_sha256": "923bd3fd41bbc423291b2a52a3ed32998710db9c7bf2df0da7248cb06a946fb8",
+    "extractor_sha256": "498dfa3a552e6f1c1291da3124104a217a4adacbad775d5082b9681465b85988"
+  },
+  "device": "cpu",
+  "training": false,
+  "calibration_applied": false
+}

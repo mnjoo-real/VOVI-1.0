@@ -1,0 +1,63 @@
+{
+  "seed": 20261015,
+  "labels": [
+    "happiness",
+    "angry",
+    "disgust",
+    "fear",
+    "neutral",
+    "sadness",
+    "surprise"
+  ],
+  "embedding_identity": {
+    "dimension": 1024,
+    "dtype": "float32",
+    "model_files_sha256": {
+      "config.json": "c0962c3d1f065972bbebbba0bbffb8016ef4e9aae4a9b07e5fec22f770d2cddb",
+      "model.safetensors": "efa5ac1a13b2d2f42182738e44794b1eb4c0cdd221a8b4ae11304c3a5f5fae95",
+      "preprocessor_config.json": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    "model_id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+    "pooling": "last_hidden_state.mean(dim=1), full recording, no padding",
+    "processing": "mono mean; scipy resample_poly; official feature extractor normalization; eager attention",
+    "revision": "6eba34a2485ea31cb03600241787c3a5edab8626",
+    "sample_rate": 16000,
+    "split_manifest_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+    "va_consistency_max_abs_tolerance": 0.005
+  },
+  "split_manifest_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+  "encoder_fine_tuned": false,
+  "device": "cpu",
+  "torch": "2.14.1+cpu",
+  "training_targets": "Original five-rater categorical fractions; no hardening.",
+  "balancing": "D1U unweighted. Other datasets: recording weight N/(7*n_majority_class), preserving soft targets.",
+  "dev_selection": "All runs use majority-class balanced dev soft CE; D1 uses unanimous dev; D2-D4 use common inclusive >=4 dev, matching existing embedding runs.",
+  "normalization": "Train-only per-dimension mean/std (ddof=0, floor 1e-6), same eligible train IDs as corresponding embedding run.",
+  "parameters": {
+    "va_only": {
+      "width": 2,
+      "hidden": 16,
+      "activation": "Tanh",
+      "lr": 0.01,
+      "max_epochs": 300,
+      "patience": 40
+    },
+    "embedding_va": {
+      "width": 1026,
+      "hidden": 64,
+      "activation": "Tanh",
+      "lr": 0.0015,
+      "max_epochs": 150,
+      "patience": 20
+    },
+    "optimizer": "Adam",
+    "weight_decay": 0.0001,
+    "batch": "full"
+  },
+  "limitations": [
+    "Existing exploratory internal test previously examined; no independent external validation.",
+    "One seed; no test-driven parameter or model changes. No deployment changes.",
+    "VA-only and embedding modes retain their established different head sizes and training schedules; not a matched-capacity ablation.",
+    "Balanced predictions are not calibrated annotator-disagreement probabilities."
+  ]
+}

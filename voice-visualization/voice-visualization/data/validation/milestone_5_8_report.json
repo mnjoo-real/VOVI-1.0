@@ -1,0 +1,788 @@
+{
+  "old_mode": "isolated",
+  "new_mode": "continuous",
+  "old_pitch": {
+    "min": 101.40847938173854,
+    "median": 226.34692241356368,
+    "max": 400.97481460606457,
+    "valid_count": 721
+  },
+  "new_pitch": {
+    "min": 101.40847938173854,
+    "median": 227.65433896553014,
+    "max": 400.97481460606457,
+    "valid_count": 835
+  },
+  "total_words": 1629,
+  "valid_added": 118,
+  "valid_lost": 4,
+  "net_valid_increase": 114,
+  "old_P": 289.3236599107488,
+  "new_P": 288.32854895444115,
+  "P_change": -0.9951109563076557,
+  "P_change_percentage": -0.34394385741374545,
+  "V": 0.06938726919145753,
+  "old_emphasis_count": 14,
+  "new_emphasis_count": 16,
+  "added_emphasis": [
+    {
+      "id": "word_0054_0004",
+      "word": "하는",
+      "start": 180.46,
+      "end": 180.62,
+      "old_F0": 288.48806273763967,
+      "new_F0": 288.48806273763967,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.07217938081239567,
+      "V": 0.06938726919145753,
+      "old_emphasis": false,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0124_0004",
+      "word": "창업을",
+      "start": 362.38,
+      "end": 362.8,
+      "old_F0": 288.48806273763967,
+      "new_F0": 288.48806273763967,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.07221408117111548,
+      "V": 0.06938726919145753,
+      "old_emphasis": false,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0205_0001",
+      "word": "계속",
+      "start": 515.44,
+      "end": 515.7,
+      "old_F0": null,
+      "new_F0": 325.6927540422733,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.0968226756453413,
+      "V": 0.06938726919145753,
+      "old_emphasis": false,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    }
+  ],
+  "removed_emphasis": [
+    {
+      "id": "word_0178_0003",
+      "word": "번째",
+      "start": 476.8,
+      "end": 477.02,
+      "old_F0": 290.159257083858,
+      "new_F0": 261.56738199048283,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.07691194406493167,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": false,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    }
+  ],
+  "unchanged_positive_emphasis": [
+    {
+      "id": "word_0007_0003",
+      "word": "짧은",
+      "start": 39.62,
+      "end": 40.06,
+      "old_F0": 310.08942077621623,
+      "new_F0": 310.08942077621623,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.07731783722014332,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0030_0003",
+      "word": "번째",
+      "start": 120.9,
+      "end": 121.06,
+      "old_F0": 347.05836208420885,
+      "new_F0": 347.05836208420885,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.08044958094585669,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0080_0004",
+      "word": "토요일",
+      "start": 245.5,
+      "end": 246.0,
+      "old_F0": 303.8820846259238,
+      "new_F0": 303.8820846259238,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.06958446829868255,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0101_0001",
+      "word": "응답하라19구사에서",
+      "start": 295.78,
+      "end": 296.9,
+      "old_F0": 295.23115155842805,
+      "new_F0": 295.23115155842805,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.0771631256720419,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0122_0002",
+      "word": "창업을",
+      "start": 355.68,
+      "end": 356.24,
+      "old_F0": 295.23115155842805,
+      "new_F0": 295.23115155842805,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.07168823526688922,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0146_0002",
+      "word": "창업을",
+      "start": 411.88,
+      "end": 412.56,
+      "old_F0": 335.23628019429054,
+      "new_F0": 335.23628019429054,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.0714215334027035,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0152_0001",
+      "word": "인정받고",
+      "start": 421.08,
+      "end": 421.76,
+      "old_F0": 295.23115155842805,
+      "new_F0": 295.23115155842805,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.08154882506027787,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0162_0002",
+      "word": "이런",
+      "start": 444.06,
+      "end": 444.28,
+      "old_F0": 295.23115155842805,
+      "new_F0": 295.23115155842805,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.1232476748436298,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0173_0001",
+      "word": "계속",
+      "start": 466.44,
+      "end": 466.84,
+      "old_F0": 400.97481460606457,
+      "new_F0": 400.97481460606457,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.08132462501254938,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0189_0002",
+      "word": "저도",
+      "start": 494.52,
+      "end": 495.06,
+      "old_F0": 306.6300177481226,
+      "new_F0": 297.80149026001493,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.06947303713093955,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0192_0001",
+      "word": "너무",
+      "start": 499.0,
+      "end": 499.38,
+      "old_F0": 313.6924862891832,
+      "new_F0": 313.6924862891832,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.07226625478898444,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0292_0002",
+      "word": "때",
+      "start": 660.62,
+      "end": 660.76,
+      "old_F0": 302.13185260903833,
+      "new_F0": 302.13185260903833,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.10401313766242881,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    },
+    {
+      "id": "word_0428_0001",
+      "word": "끊임없이",
+      "start": 894.83,
+      "end": 895.31,
+      "old_F0": 341.0961071537367,
+      "new_F0": 341.0961071537367,
+      "old_P": 289.3236599107488,
+      "new_P": 288.32854895444115,
+      "RMS": 0.08955993627596533,
+      "V": 0.06938726919145753,
+      "old_emphasis": true,
+      "new_emphasis": true,
+      "reason": "unchanged pitch> P AND RMS>V rule with new F0 distribution and newly resolved P"
+    }
+  ],
+  "colors_identical": 850,
+  "colors_changed": 779,
+  "null_to_valid": 118,
+  "null_to_colored": 117,
+  "valid_to_null_white": 4,
+  "color_examples": {
+    "newly_colored": [
+      {
+        "id": "word_0005_0002",
+        "word": "영어로",
+        "start": 28.84,
+        "end": 29.94,
+        "old_F0": null,
+        "new_F0": 152.82122781686914,
+        "old_color": "#FFFFFF",
+        "new_color": "#B5D9C3",
+        "RGB_distance": 102.56705123966468
+      },
+      {
+        "id": "word_0005_0007",
+        "word": "상당히",
+        "start": 32.12,
+        "end": 32.44,
+        "old_F0": null,
+        "new_F0": 135.36407982952485,
+        "old_color": "#FFFFFF",
+        "new_color": "#A4D0B5",
+        "RGB_distance": 126.35663813191613
+      },
+      {
+        "id": "word_0011_0002",
+        "word": "50원?",
+        "start": 55.16,
+        "end": 55.94,
+        "old_F0": null,
+        "new_F0": 103.18106837793296,
+        "old_color": "#FFFFFF",
+        "new_color": "#85C09B",
+        "RGB_distance": 169.8617084572035
+      }
+    ],
+    "lost_to_white": [
+      {
+        "id": "word_0039_0002",
+        "word": "됩니다",
+        "start": 143.48,
+        "end": 143.78,
+        "old_F0": 102.5867891540234,
+        "new_F0": null,
+        "old_color": "#84C09B",
+        "new_color": "#FFFFFF",
+        "RGB_distance": 170.5813588877753
+      },
+      {
+        "id": "word_0173_0003",
+        "word": "얘기라거든요",
+        "start": 467.34,
+        "end": 468.06,
+        "old_F0": 242.58857779956992,
+        "new_F0": null,
+        "old_color": "#FBEFEC",
+        "new_color": "#FFFFFF",
+        "RGB_distance": 25.15949125081825
+      },
+      {
+        "id": "word_0331_0003",
+        "word": "싶었거든요",
+        "start": 731.5,
+        "end": 732.26,
+        "old_F0": 191.43371755306833,
+        "new_F0": null,
+        "old_color": "#DCEDE3",
+        "new_color": "#FFFFFF",
+        "RGB_distance": 48.30113870293329
+      },
+      {
+        "id": "word_0377_0003",
+        "word": "조금씩",
+        "start": 798.6,
+        "end": 799.02,
+        "old_F0": 135.75615789810317,
+        "new_F0": null,
+        "old_color": "#A5D1B6",
+        "new_color": "#FFFFFF",
+        "RGB_distance": 124.67958934805648
+      }
+    ],
+    "largest_change": [
+      {
+        "id": "word_0039_0002",
+        "word": "됩니다",
+        "start": 143.48,
+        "end": 143.78,
+        "old_F0": 102.5867891540234,
+        "new_F0": null,
+        "old_color": "#84C09B",
+        "new_color": "#FFFFFF",
+        "RGB_distance": 170.5813588877753
+      },
+      {
+        "id": "word_0011_0002",
+        "word": "50원?",
+        "start": 55.16,
+        "end": 55.94,
+        "old_F0": null,
+        "new_F0": 103.18106837793296,
+        "old_color": "#FFFFFF",
+        "new_color": "#85C09B",
+        "RGB_distance": 169.8617084572035
+      },
+      {
+        "id": "word_0444_0003",
+        "word": "생각을",
+        "start": 925.91,
+        "end": 926.11,
+        "old_F0": null,
+        "new_F0": 106.81974089615274,
+        "old_color": "#FFFFFF",
+        "new_color": "#88C29E",
+        "RGB_distance": 165.19987893458034
+      }
+    ],
+    "near_median": [
+      {
+        "id": "word_0068_0003",
+        "word": "400문장을",
+        "start": 213.68,
+        "end": 214.44,
+        "old_F0": 228.31373305026437,
+        "new_F0": 227.65433896553014,
+        "old_color": "#FFFDFD",
+        "new_color": "#FFFFFF",
+        "RGB_distance": 2.8284271247461903
+      },
+      {
+        "id": "word_0078_0004",
+        "word": "공중파에서",
+        "start": 238.54,
+        "end": 239.42,
+        "old_F0": 227.65433896553014,
+        "new_F0": 227.65433896553014,
+        "old_color": "#FFFEFD",
+        "new_color": "#FFFFFF",
+        "RGB_distance": 2.23606797749979
+      },
+      {
+        "id": "word_0123_0005",
+        "word": "되는",
+        "start": 360.28,
+        "end": 360.5,
+        "old_F0": 226.34692241356368,
+        "new_F0": 227.65433896553014,
+        "old_color": "#FFFFFF",
+        "new_color": "#FFFFFF",
+        "RGB_distance": 0.0
+      }
+    ],
+    "low": {
+      "id": "word_0135_0005",
+      "word": "믿게",
+      "start": 389.04,
+      "end": 389.36,
+      "old_F0": 101.40847938173854,
+      "new_F0": 101.40847938173854,
+      "old_color": "#83BF9A",
+      "new_color": "#83BF9A",
+      "RGB_distance": 0.0
+    },
+    "high": {
+      "id": "word_0173_0001",
+      "word": "계속",
+      "start": 466.44,
+      "end": 466.84,
+      "old_F0": 400.97481460606457,
+      "new_F0": 400.97481460606457,
+      "old_color": "#D35634",
+      "new_color": "#D35634",
+      "RGB_distance": 0.0
+    }
+  },
+  "invariance": {
+    "transcript": true,
+    "STT": true,
+    "timestamps": true,
+    "duration": true,
+    "derived": true,
+    "RMS": true,
+    "RMS_normalization": true,
+    "font_weights": true,
+    "extension_labels_markers": true,
+    "global_gaps_overlap": true,
+    "pause_labels_markers": true
+  },
+  "debug_consistency": {
+    "shared_events": 91,
+    "passed": true,
+    "threshold_scope": "full_recording"
+  },
+  "authorization": {
+    "recommendation": "RECOMMEND_MIGRATION_TO_CONTINUOUS",
+    "completed": 56,
+    "selected": 56,
+    "completion_percentage": 100.0,
+    "dataset_id": "aa55c3340b2a883efc9b376be6ec4848b57e0108a4d490dacccdf3a77e2befa8",
+    "source_artifact": "milestone_5_7r_results.json",
+    "cache": "speech_full_f0_track.npz",
+    "cache_sha256": "1c97b95c1a4199d7d8fec2c8031805221d92a72d48571a8f6a0ce100ad2b63c8",
+    "source_audio_sha256": "22813dffd18136a5c5cbd1e38f71d014a73e1c9b0a0ec475f6e0b1fc1153b4bd",
+    "human_result": "milestone_5_7r_results.json",
+    "human_result_sha256": "4a590cfe8d0f9780845697759e6758cd5e82be812ee23eb922eb17c64dc59a34",
+    "human_annotations_sha256": "b9ff81fffbaefea5cb906e60512511451f32b149b16b970b7211799c5480c787",
+    "review_set_sha256": "3d51876e83aba3db5e3b7a2b03a351f005ea517838b2a32cc6dfd269fdcaaa80"
+  },
+  "archive": "data/validation/milestone_5_8_isolated_archive",
+  "cache_reused": true,
+  "production_hashes_before": {
+    "data/processed/speech_full_timeline.json": "4218025a4d8ab65b2d1217b4073d5a65708abcd392e2810822587488568cf42b",
+    "data/processed/speech_debug_timeline.json": "b627f0a4d6dc5b04919f3e667c7979119b19f8a6e97ec77402e3f177637ee101",
+    "data/processed/speech_full_detection_report.json": "7e1d1a07c0e6658b3eed452dcfd03877f13f67a677de4409ed6cf5708096c891",
+    "data/processed/speech_full_detected_events.json": "e9bbbf340bdf6e0ddd4b9eeed52d748b9ade9200d7b1b784d21ab16e29538915",
+    "data/processed/speech_full_visualization_report.json": "9ca739cb63a798c88bcdc9683c111535304149b29aa62bce2ce170138ac35db7",
+    "data/processed/speech_debug_visualization_report.json": "46ca4fc46371c27233a4c04f4ffb18522f3daa25164c3cd74c9f12c38bd589ef",
+    "data/processed/speech_debug_metadata.json": "2a295720a16f044f0ec21161f367c1f4ed6fa3d9ce489f9591c7627ef0b6f8da",
+    "config/audio_features.yaml": "a7ffbaa8e436d924cc7a00675c396bac6673c0efff509ad911a7a317aeb17c48"
+  },
+  "production_hashes_after": {
+    "data/processed/speech_full_timeline.json": "f9d3d100793fc681ae15e54b10c56457b2261015aa8985ef56cfe97aa336c391",
+    "data/processed/speech_debug_timeline.json": "f3cedbf3929b5f483f789d909fe5141a4da818f782586d13a01f8f6dd3354b71",
+    "data/processed/speech_full_detection_report.json": "820205bd14079cca2a6e61ff7e844d26228c30964b78da0c788813f900c53845",
+    "data/processed/speech_full_detected_events.json": "870a59c37561ce54487cbb35e4b4de1429fc8463fc785897b0e48d39256657a0",
+    "data/processed/speech_full_visualization_report.json": "789220318f71dec147b60897476f0a0be29f61c60bfc28f9060d314270efb526",
+    "data/processed/speech_debug_visualization_report.json": "20c6bae4d14a0ba7beb298a4cf5df33a201d739653de9cd87e9914e025f72c2a",
+    "data/processed/speech_debug_metadata.json": "ebe9cd371127a37139cef18262b8981d63d36b07be0a65f1bbe9d1546e9004fc",
+    "config/audio_features.yaml": "f2ac59eb1b0342b1faabed24b64cb2fc4ad7a9c05fab3ab944eb4f01a38a4489"
+  },
+  "unchanged_source_hashes": {
+    "data/processed/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/processed/sample_timeline.json": "e130f7342a81c7be5bd169cfe7e707450763ef740d6d1dd5781998b3b0b3183d",
+    "data/processed/speech_debug_ahn_preview.png": "351c38dcfdced3ad5fef2807828ede0f63a7e37d3b99d2df05f0b8cdd72eddfe",
+    "data/processed/speech_debug_browser_validation.json": "c3784eee58fbe1a3e9d52f7db47bc14afb542ead280ceb635dbe53d4f1f37267",
+    "data/processed/speech_debug_stt_preview.png": "63ee051303a414680e0765ae49fd7745e5c253a2d7ea862ce5f959532ba56601",
+    "data/processed/speech_full_f0_track.npz": "1c97b95c1a4199d7d8fec2c8031805221d92a72d48571a8f6a0ce100ad2b63c8",
+    "data/audio/korean_sample.wav": "b9d97ee6102d5bae3d404d76674b5178c2689f74d0c711e0c615190489197379",
+    "data/audio/sample.wav": "019b894e2285137bec76dc80a35d779bed1b6bbc0c0a71d0093d9a4c9dd46cb4",
+    "data/audio/speech_debug.wav": "a910651525610276cd3db1a66d9a668d74d0a047f3df9aad16fe77359d5dcb64",
+    "data/audio/speech_full.wav": "22813dffd18136a5c5cbd1e38f71d014a73e1c9b0a0ec475f6e0b1fc1153b4bd",
+    "config/ahn.yaml": "300745c3bcb6263447a8349d2103edfc904d90249688c9ea7ffb68eedfe1f8c9",
+    "config/continuous_validation.yaml": "38a96433e973dfb9081df9d79876f417b65da23a10a12c95e4d1c75161eea592",
+    "config/debug_clip.yaml": "8b87cddf9c126930c866a33720579fb4cce155308309aa38b1b50a04487206a2",
+    "config/human_validation.yaml": "4477ee3e582c3f52d3d1b6f1350b19693241735cb6a9767b03af0801a4f10f87",
+    "config/speech_style.yaml": "c71c7cbc1db87518a5844f4953fa992465dbf93d3b131b5f8627bd76d188fe90",
+    "config/stt.yaml": "32d4d03bf408b13d28266886c07771cebfdfbd609ac012ae9bfb2549706e7586",
+    "config/validation.yaml": "56cc44c61f899e65032052bf76970107eac734ca4c66859afcaa8b2ba752f1b1",
+    "frontend/app.js": "07e502c9aaf636eaa9bdaaa563da5d591871f81e30eb2382967fea23512ea932",
+    "frontend/style.css": "524c3a8104f3dd0c4dd42b7abc40a855366c21867ef57a0e715cf790146fa2d1"
+  },
+  "migration_created_at": "2026-10-06T15:05:02.169333+00:00",
+  "tests": {
+    "python_discovered": 120,
+    "python_skipped": 1,
+    "frontend_passed": 28,
+    "browser": {
+      "milestone": "5.8",
+      "passed": true,
+      "Only_STT": "PASS: unchanged plain white/500 pop-on; no Ahn cues",
+      "Ahn": "PASS: production continuous colors, recomputed emphasis and unchanged independent cues/weights",
+      "playback": "PASS: native debug audio, play/pause, seeking, condition switch without restart and restart",
+      "spot_checks": [
+        {
+          "case": "debug continuous color",
+          "id": "word_0253_0001",
+          "source_time": 1.9500000000000546,
+          "text": "나를",
+          "color": "#EEBFB2",
+          "font_weight": 700,
+          "passed": true
+        },
+        {
+          "case": "continuous-only colored",
+          "id": "word_0005_0002",
+          "source_time": 28.85,
+          "text": "영어로",
+          "color": "#B5D9C3",
+          "font_weight": 300,
+          "passed": true
+        },
+        {
+          "case": "new emphasis",
+          "id": "word_0054_0004",
+          "source_time": 180.47,
+          "text": "하는",
+          "color": "#F0C4B8",
+          "font_weight": 700,
+          "passed": true
+        },
+        {
+          "case": "isolated-only now white",
+          "id": "word_0039_0002",
+          "source_time": 143.48999999999998,
+          "text": "됩니다",
+          "color": "#FFFFFF",
+          "font_weight": 300,
+          "passed": true
+        },
+        {
+          "case": "pause",
+          "id": "word_0004_0001",
+          "source_time": 24.61,
+          "text": "We",
+          "color": "#FFFFFF",
+          "font_weight": 300,
+          "passed": true
+        },
+        {
+          "case": "extension",
+          "id": "word_0001_0001",
+          "source_time": 13.75,
+          "text": "네",
+          "color": "#FFFFFF",
+          "font_weight": 500,
+          "passed": true
+        },
+        {
+          "case": "weight 900",
+          "id": "word_0004_0002",
+          "source_time": 25.490000000000002,
+          "text": "are",
+          "color": "#F6DED7",
+          "font_weight": 900,
+          "passed": true
+        }
+      ],
+      "human_perception_claimed": false
+    },
+    "python_log": "milestone_5_8_python_tests.txt",
+    "frontend_log": "milestone_5_8_frontend_tests.txt",
+    "idempotence": "PASS: second run unchanged production hashes"
+  },
+  "definition_of_done": [
+    {
+      "requirement": "Official 5.7R recommendation verified",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Isolated state archived/reproducible",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Production mode continuous",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Continuous track is source of truth",
+      "status": "PASS"
+    },
+    {
+      "requirement": "No per-word tracker reset",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Word F0 aggregates continuous frames",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Coverage reported",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Continuous-only values promoted",
+      "status": "PASS"
+    },
+    {
+      "requirement": "No isolated-only fallback",
+      "status": "PASS"
+    },
+    {
+      "requirement": "New pitch min/median/max",
+      "status": "PASS"
+    },
+    {
+      "requirement": "P recomputed",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Emphasis recomputed",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Emphasis diff reported",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Extension unchanged",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Global gaps unchanged",
+      "status": "PASS"
+    },
+    {
+      "requirement": "D_space unchanged",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Pause labels unchanged",
+      "status": "PASS"
+    },
+    {
+      "requirement": "RMS unchanged",
+      "status": "PASS"
+    },
+    {
+      "requirement": "RMS normalization unchanged",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Font weights unchanged",
+      "status": "PASS"
+    },
+    {
+      "requirement": "New continuous pitch normalization",
+      "status": "PASS"
+    },
+    {
+      "requirement": "All pitch colors recomputed",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Null F0 white",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Emphasis markers consistent",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Extension/pause markers unchanged",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Full/debug full-speech normalization identical",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Shared events consistent",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Standard preprocessing defaults continuous",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Isolated mode retained",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Deterministic/idempotent migration",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Main report generated",
+      "status": "PASS"
+    },
+    {
+      "requirement": "README documents production continuous",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Python regressions pass",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Frontend regressions pass",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Real-browser Only STT passes",
+      "status": "PASS"
+    },
+    {
+      "requirement": "Real-browser Ahn passes",
+      "status": "PASS"
+    },
+    {
+      "requirement": "No Milestone 6 alignment",
+      "status": "PASS"
+    }
+  ],
+  "coverage": {
+    "isolated": {
+      "valid_count": 721,
+      "missing_count": 908,
+      "valid_percentage": 44.26028238182934
+    },
+    "continuous": {
+      "valid_count": 835,
+      "missing_count": 794,
+      "valid_percentage": 51.25844076120319
+    }
+  }
+}

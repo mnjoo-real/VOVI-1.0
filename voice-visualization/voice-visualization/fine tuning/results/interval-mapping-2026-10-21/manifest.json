@@ -1,0 +1,63 @@
+{
+  "k": 1,
+  "survey_audit": {
+    "total_rows": 3414,
+    "complete_sessions": 40,
+    "analysis_trials": 2400,
+    "participants": 40
+  },
+  "n_selected": 36665,
+  "counts": {
+    "4차년도": 13534,
+    "5차년도": 8942,
+    "5차년도_2차": 14189
+  },
+  "split_counts": {
+    "test": 5481,
+    "train": 25715,
+    "dev": 5469
+  },
+  "label_counts": {
+    "neutral": 5455,
+    "angry": 6930,
+    "sadness": 15515,
+    "disgust": 2100,
+    "fear": 2464,
+    "surprise": 729,
+    "happiness": 3472
+  },
+  "feature_dimension": 1024,
+  "survey_sha256": "6601778336071ee20089e1f20487a6440e8dedd0c3a86a9fa0065eca0a3a697b",
+  "manifest_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+  "cache_identity": {
+    "dimension": 1024,
+    "dtype": "float32",
+    "model_files_sha256": {
+      "config.json": "c0962c3d1f065972bbebbba0bbffb8016ef4e9aae4a9b07e5fec22f770d2cddb",
+      "model.safetensors": "efa5ac1a13b2d2f42182738e44794b1eb4c0cdd221a8b4ae11304c3a5f5fae95",
+      "preprocessor_config.json": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    "model_id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+    "pooling": "last_hidden_state.mean(dim=1), full recording, no padding",
+    "processing": "mono mean; scipy resample_poly; official feature extractor normalization; eager attention",
+    "revision": "6eba34a2485ea31cb03600241787c3a5edab8626",
+    "sample_rate": 16000,
+    "split_manifest_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+    "va_consistency_max_abs_tolerance": 0.005
+  },
+  "normalization": {
+    "survey": "(VA+1)/2, SD/2; nominal [-1,1] to [0,1]",
+    "audio_va": "identity; frozen encoder nominal [0,1]; no empirical min-max or semantic calibration",
+    "embedding": "global per-dimension train-only z score, sample SD, floor 1e-6"
+  },
+  "audio_va_outside_nominal": 77,
+  "fitting": "pooled train-only strict-majority class prototypes across all three years",
+  "matching": "2D rectangle intersection over union; zero overlap and ties abstain; all 20 emojis",
+  "limitations": [
+    "Annotations used for class assignment: not label-free inference or emoji accuracy evaluation.",
+    "All recordings sharing a majority label share a prototype; SD is between recordings, not per-audio uncertainty.",
+    "Embedding coordinates have no survey analogue; embeddings are normalized and stored, not overlapped with VA.",
+    "Equal numerical domains do not establish survey/model calibration.",
+    "No production provider, checkpoint or genuine annotations overwritten."
+  ]
+}

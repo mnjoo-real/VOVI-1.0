@@ -1,0 +1,17 @@
+# Development heuristic only; not part of scientific detection or stimulus selection.
+duration: 45.0
+min_duration: 30.0
+max_duration: 60.0
+candidate_step_seconds: 5.0
+avoid_intro_seconds: 30.0
+avoid_outro_seconds: 30.0
+boundary_adjustment_seconds: 2.5
+weights:
+  speech_coverage: 0.30
+  word_count: 0.10
+  valid_f0_ratio: 0.15
+  rms_variation: 0.10
+  f0_variation: 0.10
+  duration_variation: 0.10
+  gap_variation: 0.05
+  representativeness: 0.10

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+papers/
+data/models/
+
+# Local embedding cache
+fine tuning/results/**/cache/

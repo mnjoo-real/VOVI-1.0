@@ -1,0 +1,10 @@
+{
+  "destination": "C:\\Users\\mnjoo\\Desktop\\VOVI\\emotion-dataset\\5차년도_2차",
+  "csv_ids": 19374,
+  "destination_wavs": 19374,
+  "missing_ids": [],
+  "unexpected_ids": [],
+  "size_mismatches": [],
+  "remaining_root_wavs": 0,
+  "passed": true
+}

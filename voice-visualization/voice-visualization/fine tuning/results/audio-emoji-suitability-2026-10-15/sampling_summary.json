@@ -1,0 +1,25 @@
+{
+  "by_year": {
+    "4차년도": 26,
+    "5차년도_2차": 32,
+    "5차년도": 26
+  },
+  "by_majority": {
+    "fear": 10,
+    "surprise": 10,
+    "disgust": 10,
+    "no_majority": 14,
+    "angry": 10,
+    "neutral": 10,
+    "happiness": 10,
+    "sadness": 10
+  },
+  "by_votes": {
+    "3": 27,
+    "5": 21,
+    "1": 6,
+    "2": 8,
+    "4": 22
+  },
+  "total_primary_audio_seconds": 466.56
+}

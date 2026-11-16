@@ -1,0 +1,154 @@
+{
+  "granularity": "word_proxy",
+  "scope": "full_recording",
+  "source_audio": "speech_full.wav",
+  "full_audio_duration": 1027.08825,
+  "analyzed_at": "2026-10-06T09:09:22.541658+00:00",
+  "thresholds": {
+    "extension_duration_per_syllable": 0.4899999999999963,
+    "extension_min_rms": 0.019491868422199507,
+    "emphasis_pitch_hz": 288.32854895444115,
+    "emphasis_rms": 0.06938726919145753,
+    "pause_gap_seconds": 0.4599999999999938
+  },
+  "strategies": {
+    "extension_duration_per_syllable": {
+      "strategy": "quantile",
+      "quantile": 0.95,
+      "value": null
+    },
+    "extension_min_rms": {
+      "strategy": "quantile",
+      "quantile": 0.1,
+      "value": null
+    },
+    "emphasis_pitch_hz": {
+      "strategy": "quantile",
+      "quantile": 0.9,
+      "value": null
+    },
+    "emphasis_rms": {
+      "strategy": "quantile",
+      "quantile": 0.9,
+      "value": null
+    },
+    "pause_gap_seconds": {
+      "strategy": "quantile",
+      "quantile": 0.9,
+      "value": null
+    }
+  },
+  "quantile_method": "linear",
+  "defaults_status": "PROVISIONAL DEVELOPMENT DEFAULTS; not paper-reported constants",
+  "total_timeline_words": 1629,
+  "total_analyzed_words": 1585,
+  "counts": {
+    "extension": {
+      "count": 61,
+      "percentage": 3.8485804416403786
+    },
+    "emphasis": {
+      "count": 16,
+      "percentage": 1.0094637223974765
+    },
+    "pause_before": {
+      "count": 89,
+      "percentage": 5.615141955835963
+    }
+  },
+  "distributions": {
+    "extension_duration_per_syllable": {
+      "valid_count": 1519,
+      "quantiles": {
+        "0.0": 0.040000000000020464,
+        "0.1": 0.0800000000000125,
+        "0.25": 0.10500000000001108,
+        "0.5": 0.1449999999999818,
+        "0.75": 0.21999999999999886,
+        "0.9": 0.35999999999998805,
+        "0.95": 0.4899999999999963,
+        "1.0": 1.5799999999999272
+      }
+    },
+    "extension_min_rms": {
+      "valid_count": 1585,
+      "quantiles": {
+        "0.0": 0.0011635940481095175,
+        "0.1": 0.019491868422199507,
+        "0.25": 0.03056025307316603,
+        "0.5": 0.04354448548556751,
+        "0.75": 0.05761100526973704,
+        "0.9": 0.06938726919145753,
+        "0.95": 0.0779284589002585,
+        "1.0": 0.12329573070605578
+      }
+    },
+    "emphasis_pitch_hz": {
+      "valid_count": 835,
+      "quantiles": {
+        "0.0": 101.40847938173854,
+        "0.1": 154.95515330055724,
+        "0.25": 195.34409429283173,
+        "0.5": 227.65433896553014,
+        "0.75": 258.50251019256234,
+        "0.9": 288.32854895444115,
+        "0.95": 303.8820846259238,
+        "1.0": 400.97481460606457
+      }
+    },
+    "emphasis_rms": {
+      "valid_count": 1585,
+      "quantiles": {
+        "0.0": 0.0011635940481095175,
+        "0.1": 0.019491868422199507,
+        "0.25": 0.03056025307316603,
+        "0.5": 0.04354448548556751,
+        "0.75": 0.05761100526973704,
+        "0.9": 0.06938726919145753,
+        "0.95": 0.0779284589002585,
+        "1.0": 0.12329573070605578
+      }
+    },
+    "pause_gap_seconds": {
+      "valid_count": 102,
+      "quantiles": {
+        "0": 0.07999999999992724,
+        "0.25": 0.6000000000000227,
+        "0.5": 0.82000000000005,
+        "0.75": 1.0949999999999918,
+        "0.9": 1.7760000000000022,
+        "0.95": 3.239999999999966,
+        "0.99": 3.879399999999999,
+        "1": 5.759999999999991
+      },
+      "used_to_resolve_threshold": false
+    }
+  },
+  "gap_population": "strictly positive eligible global chronological gaps",
+  "extension_proxy": "duration / NFC Hangul syllable blocks; mixed alphanumeric pronunciation is unavailable",
+  "legacy_gap_population": "strictly positive valid within-segment gaps",
+  "pause_threshold_provenance": {
+    "milestone": "5.6",
+    "value_retained_from": "accepted segment-local M4/M5 full analysis",
+    "retuned": false
+  },
+  "legacy_pause_distribution": {
+    "valid_count": 7,
+    "quantiles": {
+      "0.0": 0.07999999999992724,
+      "0.1": 0.09199999999998454,
+      "0.25": 0.11000000000001364,
+      "0.5": 0.22000000000002728,
+      "0.75": 0.400000000000027,
+      "0.9": 0.4599999999999938,
+      "0.95": 0.4899999999999877,
+      "1.0": 0.5199999999999818
+    }
+  },
+  "pitch_resolution_provenance": {
+    "mode": "continuous",
+    "strategy_unchanged": true,
+    "migration": "5.8",
+    "cache_sha256": "1c97b95c1a4199d7d8fec2c8031805221d92a72d48571a8f6a0ce100ad2b63c8"
+  }
+}

@@ -1,0 +1,833 @@
+{
+  "source": {
+    "csv_name": "5차년도.csv",
+    "csv_sha256": "ae1e757db7e01e9ecbe3ccbaffe4688f695c96e785f56e1d1a0bc97cdc19409f",
+    "csv_encoding": "cp949",
+    "audio_root": "C:\\Users\\mnjoo\\Desktop\\VOVI\\emotion-dataset\\5차년도",
+    "wav_files": 10011,
+    "unreferenced_audio_ids": []
+  },
+  "all_csv_rows": {
+    "rows": 10011,
+    "groups": {
+      "neutral_only": {
+        "count": 3,
+        "percent": 0.029967036260113874
+      },
+      "nonneutral_unanimous": {
+        "count": 3862,
+        "percent": 38.577564678853264
+      },
+      "one_nonneutral_plus_neutral": {
+        "count": 1131,
+        "percent": 11.29757267006293
+      },
+      "multiple_nonneutral_plus_neutral": {
+        "count": 1494,
+        "percent": 14.92358405753671
+      },
+      "multiple_nonneutral_without_neutral": {
+        "count": 3521,
+        "percent": 35.171311557286984
+      }
+    },
+    "multiple_nonneutral_total": {
+      "count": 5015,
+      "percent": 50.09489561482369
+    },
+    "multiple_nonneutral_top_ties": 702,
+    "multiple_nonneutral_top_ties_among_nonneutral": 474,
+    "multiple_nonneutral_any_nonneutral_max_ties": 587,
+    "single_nonneutral_neutral_combinations": {
+      "Neutral:1 + Sadness:4": 823,
+      "Neutral:2 + Sadness:3": 97,
+      "Angry:4 + Neutral:1": 77,
+      "Fear:4 + Neutral:1": 10,
+      "Neutral:3 + Sadness:2": 25,
+      "Fear:3 + Neutral:2": 9,
+      "Disgust:2 + Neutral:3": 1,
+      "Disgust:4 + Neutral:1": 11,
+      "Disgust:3 + Neutral:2": 3,
+      "Angry:3 + Neutral:2": 5,
+      "Neutral:1 + Surprise:4": 1,
+      "Angry:2 + Neutral:3": 2,
+      "Happiness:4 + Neutral:1": 4,
+      "Fear:1 + Neutral:4": 3,
+      "Happiness:1 + Neutral:4": 15,
+      "Happiness:2 + Neutral:3": 25,
+      "Happiness:3 + Neutral:2": 9,
+      "Neutral:4 + Sadness:1": 9,
+      "Disgust:1 + Neutral:4": 1,
+      "Fear:2 + Neutral:3": 1
+    },
+    "single_nonneutral_vote_counts_by_label": {
+      "Happiness": {
+        "4": 4,
+        "1": 15,
+        "2": 25,
+        "3": 9
+      },
+      "Angry": {
+        "5": 539,
+        "4": 77,
+        "3": 5,
+        "2": 2
+      },
+      "Disgust": {
+        "5": 111,
+        "2": 1,
+        "4": 11,
+        "3": 3,
+        "1": 1
+      },
+      "Fear": {
+        "5": 147,
+        "4": 10,
+        "3": 9,
+        "1": 3,
+        "2": 1
+      },
+      "Sadness": {
+        "5": 3065,
+        "4": 823,
+        "3": 97,
+        "2": 25,
+        "1": 9
+      },
+      "Surprise": {
+        "4": 1
+      }
+    },
+    "all_patterns": {
+      "Angry:5": 539,
+      "Disgust:3 + Neutral:1 + Sadness:1": 7,
+      "Sadness:5": 3065,
+      "Angry:4 + Sadness:1": 242,
+      "Disgust:2 + Fear:1 + Neutral:1 + Sadness:1": 11,
+      "Neutral:1 + Sadness:4": 823,
+      "Happiness:1 + Sadness:4": 37,
+      "Angry:1 + Sadness:4": 341,
+      "Fear:5": 147,
+      "Angry:1 + Disgust:4": 31,
+      "Fear:2 + Sadness:3": 159,
+      "Fear:3 + Surprise:2": 17,
+      "Disgust:5": 111,
+      "Angry:2 + Disgust:3": 7,
+      "Angry:4 + Disgust:1": 470,
+      "Happiness:1 + Neutral:1 + Sadness:3": 143,
+      "Disgust:4 + Sadness:1": 20,
+      "Fear:1 + Sadness:4": 449,
+      "Angry:4 + Fear:1": 14,
+      "Disgust:1 + Sadness:4": 32,
+      "Angry:3 + Disgust:1 + Sadness:1": 310,
+      "Angry:1 + Disgust:1 + Sadness:3": 26,
+      "Angry:1 + Neutral:1 + Sadness:3": 104,
+      "Angry:2 + Disgust:1 + Sadness:2": 65,
+      "Angry:1 + Disgust:1 + Fear:1 + Sadness:2": 38,
+      "Angry:3 + Fear:1 + Sadness:1": 37,
+      "Neutral:2 + Sadness:3": 97,
+      "Fear:4 + Sadness:1": 362,
+      "Angry:2 + Fear:1 + Sadness:1 + Surprise:1": 2,
+      "Angry:2 + Disgust:1 + Fear:1 + Sadness:1": 49,
+      "Angry:4 + Neutral:1": 77,
+      "Angry:1 + Fear:1 + Neutral:1 + Sadness:2": 104,
+      "Angry:2 + Sadness:3": 114,
+      "Angry:3 + Disgust:1 + Fear:1": 9,
+      "Angry:3 + Sadness:2": 104,
+      "Angry:3 + Disgust:2": 13,
+      "Fear:3 + Sadness:2": 45,
+      "Fear:1 + Neutral:1 + Sadness:3": 144,
+      "Fear:4 + Surprise:1": 29,
+      "Angry:1 + Fear:1 + Sadness:3": 186,
+      "Angry:2 + Neutral:1 + Sadness:2": 86,
+      "Disgust:3 + Fear:1 + Sadness:1": 8,
+      "Angry:1 + Disgust:3 + Sadness:1": 15,
+      "Disgust:4 + Fear:1": 3,
+      "Fear:3 + Neutral:1 + Sadness:1": 137,
+      "Fear:3 + Sadness:1 + Surprise:1": 20,
+      "Angry:2 + Fear:1 + Sadness:2": 70,
+      "Angry:4 + Surprise:1": 4,
+      "Angry:3 + Neutral:1 + Sadness:1": 89,
+      "Happiness:2 + Sadness:3": 23,
+      "Angry:2 + Fear:1 + Neutral:1 + Sadness:1": 56,
+      "Fear:4 + Neutral:1": 10,
+      "Fear:3 + Neutral:1 + Surprise:1": 4,
+      "Fear:2 + Neutral:2 + Sadness:1": 70,
+      "Angry:2 + Fear:2 + Sadness:1": 21,
+      "Happiness:2 + Neutral:1 + Sadness:2": 94,
+      "Angry:3 + Fear:1 + Neutral:1": 9,
+      "Happiness:1 + Neutral:2 + Sadness:2": 35,
+      "Angry:2 + Neutral:2 + Sadness:1": 9,
+      "Angry:2 + Disgust:2 + Fear:1": 1,
+      "Fear:1 + Sadness:3 + Surprise:1": 5,
+      "Angry:1 + Disgust:1 + Fear:2 + Sadness:1": 2,
+      "Neutral:3 + Sadness:2": 25,
+      "Fear:2 + Neutral:1 + Sadness:2": 47,
+      "Angry:1 + Fear:1 + Neutral:3": 1,
+      "Happiness:3 + Sadness:2": 25,
+      "Fear:1 + Neutral:3 + Sadness:1": 37,
+      "Angry:1 + Neutral:1 + Sadness:2 + Surprise:1": 1,
+      "Angry:2 + Disgust:2 + Sadness:1": 4,
+      "Disgust:2 + Fear:1 + Sadness:1 + Surprise:1": 1,
+      "Happiness:1 + Fear:2 + Neutral:1 + Sadness:1": 17,
+      "Happiness:2 + Angry:1 + Neutral:1 + Sadness:1": 5,
+      "Angry:1 + Disgust:2 + Fear:1 + Sadness:1": 6,
+      "Angry:1 + Neutral:3 + Sadness:1": 3,
+      "Fear:2 + Neutral:1 + Surprise:2": 2,
+      "Happiness:1 + Fear:1 + Neutral:2 + Sadness:1": 23,
+      "Angry:1 + Fear:2 + Sadness:2": 44,
+      "Fear:3 + Neutral:2": 9,
+      "Happiness:1 + Angry:1 + Fear:1 + Neutral:2": 2,
+      "Angry:2 + Disgust:1 + Neutral:1 + Sadness:1": 9,
+      "Happiness:2 + Fear:1 + Neutral:2": 13,
+      "Disgust:2 + Neutral:3": 1,
+      "Disgust:4 + Surprise:1": 5,
+      "Disgust:4 + Neutral:1": 11,
+      "Angry:1 + Fear:1 + Neutral:2 + Sadness:1": 7,
+      "Angry:3 + Fear:2": 2,
+      "Disgust:3 + Neutral:2": 3,
+      "Happiness:1 + Fear:3 + Neutral:1": 11,
+      "Angry:1 + Disgust:1 + Neutral:1 + Surprise:2": 1,
+      "Disgust:1 + Fear:1 + Neutral:1 + Sadness:2": 2,
+      "Disgust:2 + Neutral:2 + Sadness:1": 11,
+      "Angry:1 + Disgust:2 + Neutral:2": 4,
+      "Happiness:1 + Fear:2 + Neutral:2": 12,
+      "Angry:1 + Neutral:2 + Sadness:2": 9,
+      "Angry:1 + Fear:2 + Neutral:1 + Sadness:1": 2,
+      "Fear:2 + Sadness:2 + Surprise:1": 2,
+      "Fear:1 + Neutral:2 + Sadness:2": 22,
+      "Angry:3 + Neutral:2": 5,
+      "Angry:3 + Disgust:1 + Neutral:1": 3,
+      "Happiness:2 + Neutral:2 + Sadness:1": 36,
+      "Angry:1 + Disgust:3 + Neutral:1": 1,
+      "Disgust:1 + Neutral:1 + Sadness:3": 1,
+      "Disgust:2 + Fear:2 + Surprise:1": 1,
+      "Disgust:3 + Fear:1 + Neutral:1": 2,
+      "Disgust:2 + Fear:1 + Sadness:2": 3,
+      "Angry:1 + Fear:4": 2,
+      "Angry:1 + Disgust:1 + Neutral:2 + Sadness:1": 6,
+      "Disgust:3 + Fear:2": 2,
+      "Neutral:1 + Surprise:4": 1,
+      "Angry:1 + Disgust:2 + Fear:1 + Neutral:1": 3,
+      "Angry:1 + Disgust:2 + Fear:2": 1,
+      "Happiness:1 + Angry:1 + Neutral:1 + Sadness:2": 4,
+      "Angry:1 + Disgust:2 + Neutral:1 + Sadness:1": 3,
+      "Happiness:2 + Fear:2 + Neutral:1": 8,
+      "Happiness:1 + Fear:1 + Neutral:3": 15,
+      "Angry:2 + Disgust:2 + Neutral:1": 4,
+      "Angry:2 + Fear:1 + Neutral:2": 2,
+      "Angry:1 + Disgust:1 + Neutral:1 + Sadness:2": 2,
+      "Angry:1 + Sadness:3 + Surprise:1": 1,
+      "Angry:2 + Neutral:3": 2,
+      "Angry:2 + Sadness:2 + Surprise:1": 1,
+      "Disgust:1 + Fear:4": 1,
+      "Fear:1 + Surprise:4": 2,
+      "Disgust:1 + Neutral:1 + Surprise:3": 1,
+      "Disgust:1 + Fear:1 + Sadness:3": 6,
+      "Happiness:1 + Fear:3 + Sadness:1": 2,
+      "Fear:1 + Neutral:1 + Sadness:1 + Surprise:2": 1,
+      "Disgust:2 + Neutral:1 + Sadness:2": 2,
+      "Angry:1 + Disgust:1 + Fear:1 + Neutral:1 + Sadness:1": 6,
+      "Angry:1 + Disgust:2 + Sadness:2": 1,
+      "Disgust:1 + Neutral:3 + Sadness:1": 3,
+      "Angry:1 + Fear:1 + Sadness:2 + Surprise:1": 1,
+      "Happiness:2 + Angry:1 + Sadness:2": 1,
+      "Happiness:2 + Neutral:2 + Surprise:1": 1,
+      "Happiness:2 + Fear:1 + Neutral:1 + Sadness:1": 1,
+      "Happiness:4 + Neutral:1": 4,
+      "Fear:2 + Surprise:3": 1,
+      "Angry:2 + Fear:2 + Neutral:1": 1,
+      "Happiness:1 + Fear:2 + Sadness:2": 3,
+      "Disgust:3 + Surprise:2": 3,
+      "Disgust:3 + Sadness:1 + Surprise:1": 2,
+      "Happiness:1 + Fear:1 + Sadness:3": 1,
+      "Happiness:1 + Disgust:3 + Neutral:1": 2,
+      "Angry:2 + Disgust:2 + Surprise:1": 1,
+      "Fear:2 + Neutral:1 + Sadness:1 + Surprise:1": 3,
+      "Happiness:2 + Fear:2 + Sadness:1": 1,
+      "Angry:1 + Disgust:3 + Surprise:1": 1,
+      "Sadness:4 + Surprise:1": 4,
+      "Angry:1 + Fear:3 + Sadness:1": 3,
+      "Happiness:2 + Angry:2 + Sadness:1": 1,
+      "Angry:1 + Disgust:2 + Sadness:1 + Surprise:1": 1,
+      "Disgust:1 + Fear:1 + Surprise:3": 1,
+      "Angry:2 + Disgust:1 + Neutral:2": 2,
+      "Happiness:1 + Fear:4": 1,
+      "Disgust:1 + Fear:1 + Neutral:1 + Sadness:1 + Surprise:1": 1,
+      "Disgust:2 + Neutral:1 + Surprise:2": 1,
+      "Disgust:3 + Neutral:1 + Surprise:1": 1,
+      "Happiness:1 + Angry:1 + Sadness:3": 1,
+      "Angry:2 + Disgust:1 + Fear:1 + Neutral:1": 1,
+      "Happiness:1 + Fear:1 + Neutral:1 + Sadness:2": 1,
+      "Disgust:1 + Sadness:1 + Surprise:3": 1,
+      "Happiness:3 + Neutral:1 + Sadness:1": 12,
+      "Fear:1 + Neutral:1 + Surprise:3": 1,
+      "Happiness:1 + Neutral:3 + Sadness:1": 12,
+      "Fear:2 + Sadness:1 + Surprise:2": 1,
+      "Disgust:1 + Neutral:1 + Sadness:1 + Surprise:2": 1,
+      "Fear:1 + Neutral:4": 3,
+      "Happiness:1 + Neutral:4": 15,
+      "Happiness:2 + Neutral:3": 25,
+      "Happiness:3 + Neutral:2": 9,
+      "Happiness:1 + Neutral:3 + Surprise:1": 1,
+      "Neutral:4 + Sadness:1": 9,
+      "Happiness:1 + Disgust:1 + Neutral:3": 1,
+      "Disgust:1 + Fear:1 + Neutral:2 + Sadness:1": 1,
+      "Happiness:1 + Disgust:2 + Neutral:2": 1,
+      "Disgust:1 + Fear:1 + Neutral:3": 1,
+      "Disgust:1 + Neutral:2 + Sadness:2": 1,
+      "Neutral:5": 3,
+      "Disgust:1 + Neutral:4": 1,
+      "Fear:2 + Neutral:3": 1,
+      "Happiness:3 + Fear:1 + Neutral:1": 1
+    },
+    "eligible_for_initial_clean_analysis": 4996,
+    "annotation_intensity_by_single_emotion_votes": {
+      "Happiness": {
+        "1": {
+          "count": 15,
+          "mean_all_rater_intensity": 0.2,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "2": {
+          "count": 25,
+          "mean_all_rater_intensity": 0.4,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "3": {
+          "count": 9,
+          "mean_all_rater_intensity": 0.7111111111111111,
+          "mean_matching_rater_intensity": 1.1851851851851851
+        },
+        "4": {
+          "count": 4,
+          "mean_all_rater_intensity": 0.8500000000000001,
+          "mean_matching_rater_intensity": 1.0625
+        }
+      },
+      "Angry": {
+        "2": {
+          "count": 2,
+          "mean_all_rater_intensity": 0.4,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "3": {
+          "count": 5,
+          "mean_all_rater_intensity": 0.6,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "4": {
+          "count": 77,
+          "mean_all_rater_intensity": 1.051948051948052,
+          "mean_matching_rater_intensity": 1.3149350649350648
+        },
+        "5": {
+          "count": 539,
+          "mean_all_rater_intensity": 1.4801484230055657,
+          "mean_matching_rater_intensity": 1.4801484230055657
+        }
+      },
+      "Disgust": {
+        "1": {
+          "count": 1,
+          "mean_all_rater_intensity": 0.2,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "2": {
+          "count": 1,
+          "mean_all_rater_intensity": 0.4,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "3": {
+          "count": 3,
+          "mean_all_rater_intensity": 0.7333333333333334,
+          "mean_matching_rater_intensity": 1.222222222222222
+        },
+        "4": {
+          "count": 11,
+          "mean_all_rater_intensity": 0.9272727272727272,
+          "mean_matching_rater_intensity": 1.1590909090909092
+        },
+        "5": {
+          "count": 111,
+          "mean_all_rater_intensity": 1.545945945945946,
+          "mean_matching_rater_intensity": 1.545945945945946
+        }
+      },
+      "Fear": {
+        "1": {
+          "count": 3,
+          "mean_all_rater_intensity": 0.20000000000000004,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "2": {
+          "count": 1,
+          "mean_all_rater_intensity": 0.4,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "3": {
+          "count": 9,
+          "mean_all_rater_intensity": 0.6444444444444444,
+          "mean_matching_rater_intensity": 1.074074074074074
+        },
+        "4": {
+          "count": 10,
+          "mean_all_rater_intensity": 1.06,
+          "mean_matching_rater_intensity": 1.325
+        },
+        "5": {
+          "count": 147,
+          "mean_all_rater_intensity": 1.5047619047619047,
+          "mean_matching_rater_intensity": 1.5047619047619047
+        }
+      },
+      "Sadness": {
+        "1": {
+          "count": 9,
+          "mean_all_rater_intensity": 0.2,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "2": {
+          "count": 25,
+          "mean_all_rater_intensity": 0.43200000000000005,
+          "mean_matching_rater_intensity": 1.08
+        },
+        "3": {
+          "count": 97,
+          "mean_all_rater_intensity": 0.6536082474226804,
+          "mean_matching_rater_intensity": 1.0893470790378008
+        },
+        "4": {
+          "count": 823,
+          "mean_all_rater_intensity": 0.9654921020656136,
+          "mean_matching_rater_intensity": 1.206865127582017
+        },
+        "5": {
+          "count": 3065,
+          "mean_all_rater_intensity": 1.3946492659053835,
+          "mean_matching_rater_intensity": 1.3946492659053835
+        }
+      },
+      "Surprise": {
+        "4": {
+          "count": 1,
+          "mean_all_rater_intensity": 1.0,
+          "mean_matching_rater_intensity": 1.25
+        }
+      }
+    }
+  },
+  "audio_matched_rows": {
+    "rows": 10011,
+    "groups": {
+      "neutral_only": {
+        "count": 3,
+        "percent": 0.029967036260113874
+      },
+      "nonneutral_unanimous": {
+        "count": 3862,
+        "percent": 38.577564678853264
+      },
+      "one_nonneutral_plus_neutral": {
+        "count": 1131,
+        "percent": 11.29757267006293
+      },
+      "multiple_nonneutral_plus_neutral": {
+        "count": 1494,
+        "percent": 14.92358405753671
+      },
+      "multiple_nonneutral_without_neutral": {
+        "count": 3521,
+        "percent": 35.171311557286984
+      }
+    },
+    "multiple_nonneutral_total": {
+      "count": 5015,
+      "percent": 50.09489561482369
+    },
+    "multiple_nonneutral_top_ties": 702,
+    "multiple_nonneutral_top_ties_among_nonneutral": 474,
+    "multiple_nonneutral_any_nonneutral_max_ties": 587,
+    "single_nonneutral_neutral_combinations": {
+      "Neutral:1 + Sadness:4": 823,
+      "Neutral:2 + Sadness:3": 97,
+      "Angry:4 + Neutral:1": 77,
+      "Fear:4 + Neutral:1": 10,
+      "Neutral:3 + Sadness:2": 25,
+      "Fear:3 + Neutral:2": 9,
+      "Disgust:2 + Neutral:3": 1,
+      "Disgust:4 + Neutral:1": 11,
+      "Disgust:3 + Neutral:2": 3,
+      "Angry:3 + Neutral:2": 5,
+      "Neutral:1 + Surprise:4": 1,
+      "Angry:2 + Neutral:3": 2,
+      "Happiness:4 + Neutral:1": 4,
+      "Fear:1 + Neutral:4": 3,
+      "Happiness:1 + Neutral:4": 15,
+      "Happiness:2 + Neutral:3": 25,
+      "Happiness:3 + Neutral:2": 9,
+      "Neutral:4 + Sadness:1": 9,
+      "Disgust:1 + Neutral:4": 1,
+      "Fear:2 + Neutral:3": 1
+    },
+    "single_nonneutral_vote_counts_by_label": {
+      "Happiness": {
+        "4": 4,
+        "1": 15,
+        "2": 25,
+        "3": 9
+      },
+      "Angry": {
+        "5": 539,
+        "4": 77,
+        "3": 5,
+        "2": 2
+      },
+      "Disgust": {
+        "5": 111,
+        "2": 1,
+        "4": 11,
+        "3": 3,
+        "1": 1
+      },
+      "Fear": {
+        "5": 147,
+        "4": 10,
+        "3": 9,
+        "1": 3,
+        "2": 1
+      },
+      "Sadness": {
+        "5": 3065,
+        "4": 823,
+        "3": 97,
+        "2": 25,
+        "1": 9
+      },
+      "Surprise": {
+        "4": 1
+      }
+    },
+    "all_patterns": {
+      "Angry:5": 539,
+      "Disgust:3 + Neutral:1 + Sadness:1": 7,
+      "Sadness:5": 3065,
+      "Angry:4 + Sadness:1": 242,
+      "Disgust:2 + Fear:1 + Neutral:1 + Sadness:1": 11,
+      "Neutral:1 + Sadness:4": 823,
+      "Happiness:1 + Sadness:4": 37,
+      "Angry:1 + Sadness:4": 341,
+      "Fear:5": 147,
+      "Angry:1 + Disgust:4": 31,
+      "Fear:2 + Sadness:3": 159,
+      "Fear:3 + Surprise:2": 17,
+      "Disgust:5": 111,
+      "Angry:2 + Disgust:3": 7,
+      "Angry:4 + Disgust:1": 470,
+      "Happiness:1 + Neutral:1 + Sadness:3": 143,
+      "Disgust:4 + Sadness:1": 20,
+      "Fear:1 + Sadness:4": 449,
+      "Angry:4 + Fear:1": 14,
+      "Disgust:1 + Sadness:4": 32,
+      "Angry:3 + Disgust:1 + Sadness:1": 310,
+      "Angry:1 + Disgust:1 + Sadness:3": 26,
+      "Angry:1 + Neutral:1 + Sadness:3": 104,
+      "Angry:2 + Disgust:1 + Sadness:2": 65,
+      "Angry:1 + Disgust:1 + Fear:1 + Sadness:2": 38,
+      "Angry:3 + Fear:1 + Sadness:1": 37,
+      "Neutral:2 + Sadness:3": 97,
+      "Fear:4 + Sadness:1": 362,
+      "Angry:2 + Fear:1 + Sadness:1 + Surprise:1": 2,
+      "Angry:2 + Disgust:1 + Fear:1 + Sadness:1": 49,
+      "Angry:4 + Neutral:1": 77,
+      "Angry:1 + Fear:1 + Neutral:1 + Sadness:2": 104,
+      "Angry:2 + Sadness:3": 114,
+      "Angry:3 + Disgust:1 + Fear:1": 9,
+      "Angry:3 + Sadness:2": 104,
+      "Angry:3 + Disgust:2": 13,
+      "Fear:3 + Sadness:2": 45,
+      "Fear:1 + Neutral:1 + Sadness:3": 144,
+      "Fear:4 + Surprise:1": 29,
+      "Angry:1 + Fear:1 + Sadness:3": 186,
+      "Angry:2 + Neutral:1 + Sadness:2": 86,
+      "Disgust:3 + Fear:1 + Sadness:1": 8,
+      "Angry:1 + Disgust:3 + Sadness:1": 15,
+      "Disgust:4 + Fear:1": 3,
+      "Fear:3 + Neutral:1 + Sadness:1": 137,
+      "Fear:3 + Sadness:1 + Surprise:1": 20,
+      "Angry:2 + Fear:1 + Sadness:2": 70,
+      "Angry:4 + Surprise:1": 4,
+      "Angry:3 + Neutral:1 + Sadness:1": 89,
+      "Happiness:2 + Sadness:3": 23,
+      "Angry:2 + Fear:1 + Neutral:1 + Sadness:1": 56,
+      "Fear:4 + Neutral:1": 10,
+      "Fear:3 + Neutral:1 + Surprise:1": 4,
+      "Fear:2 + Neutral:2 + Sadness:1": 70,
+      "Angry:2 + Fear:2 + Sadness:1": 21,
+      "Happiness:2 + Neutral:1 + Sadness:2": 94,
+      "Angry:3 + Fear:1 + Neutral:1": 9,
+      "Happiness:1 + Neutral:2 + Sadness:2": 35,
+      "Angry:2 + Neutral:2 + Sadness:1": 9,
+      "Angry:2 + Disgust:2 + Fear:1": 1,
+      "Fear:1 + Sadness:3 + Surprise:1": 5,
+      "Angry:1 + Disgust:1 + Fear:2 + Sadness:1": 2,
+      "Neutral:3 + Sadness:2": 25,
+      "Fear:2 + Neutral:1 + Sadness:2": 47,
+      "Angry:1 + Fear:1 + Neutral:3": 1,
+      "Happiness:3 + Sadness:2": 25,
+      "Fear:1 + Neutral:3 + Sadness:1": 37,
+      "Angry:1 + Neutral:1 + Sadness:2 + Surprise:1": 1,
+      "Angry:2 + Disgust:2 + Sadness:1": 4,
+      "Disgust:2 + Fear:1 + Sadness:1 + Surprise:1": 1,
+      "Happiness:1 + Fear:2 + Neutral:1 + Sadness:1": 17,
+      "Happiness:2 + Angry:1 + Neutral:1 + Sadness:1": 5,
+      "Angry:1 + Disgust:2 + Fear:1 + Sadness:1": 6,
+      "Angry:1 + Neutral:3 + Sadness:1": 3,
+      "Fear:2 + Neutral:1 + Surprise:2": 2,
+      "Happiness:1 + Fear:1 + Neutral:2 + Sadness:1": 23,
+      "Angry:1 + Fear:2 + Sadness:2": 44,
+      "Fear:3 + Neutral:2": 9,
+      "Happiness:1 + Angry:1 + Fear:1 + Neutral:2": 2,
+      "Angry:2 + Disgust:1 + Neutral:1 + Sadness:1": 9,
+      "Happiness:2 + Fear:1 + Neutral:2": 13,
+      "Disgust:2 + Neutral:3": 1,
+      "Disgust:4 + Surprise:1": 5,
+      "Disgust:4 + Neutral:1": 11,
+      "Angry:1 + Fear:1 + Neutral:2 + Sadness:1": 7,
+      "Angry:3 + Fear:2": 2,
+      "Disgust:3 + Neutral:2": 3,
+      "Happiness:1 + Fear:3 + Neutral:1": 11,
+      "Angry:1 + Disgust:1 + Neutral:1 + Surprise:2": 1,
+      "Disgust:1 + Fear:1 + Neutral:1 + Sadness:2": 2,
+      "Disgust:2 + Neutral:2 + Sadness:1": 11,
+      "Angry:1 + Disgust:2 + Neutral:2": 4,
+      "Happiness:1 + Fear:2 + Neutral:2": 12,
+      "Angry:1 + Neutral:2 + Sadness:2": 9,
+      "Angry:1 + Fear:2 + Neutral:1 + Sadness:1": 2,
+      "Fear:2 + Sadness:2 + Surprise:1": 2,
+      "Fear:1 + Neutral:2 + Sadness:2": 22,
+      "Angry:3 + Neutral:2": 5,
+      "Angry:3 + Disgust:1 + Neutral:1": 3,
+      "Happiness:2 + Neutral:2 + Sadness:1": 36,
+      "Angry:1 + Disgust:3 + Neutral:1": 1,
+      "Disgust:1 + Neutral:1 + Sadness:3": 1,
+      "Disgust:2 + Fear:2 + Surprise:1": 1,
+      "Disgust:3 + Fear:1 + Neutral:1": 2,
+      "Disgust:2 + Fear:1 + Sadness:2": 3,
+      "Angry:1 + Fear:4": 2,
+      "Angry:1 + Disgust:1 + Neutral:2 + Sadness:1": 6,
+      "Disgust:3 + Fear:2": 2,
+      "Neutral:1 + Surprise:4": 1,
+      "Angry:1 + Disgust:2 + Fear:1 + Neutral:1": 3,
+      "Angry:1 + Disgust:2 + Fear:2": 1,
+      "Happiness:1 + Angry:1 + Neutral:1 + Sadness:2": 4,
+      "Angry:1 + Disgust:2 + Neutral:1 + Sadness:1": 3,
+      "Happiness:2 + Fear:2 + Neutral:1": 8,
+      "Happiness:1 + Fear:1 + Neutral:3": 15,
+      "Angry:2 + Disgust:2 + Neutral:1": 4,
+      "Angry:2 + Fear:1 + Neutral:2": 2,
+      "Angry:1 + Disgust:1 + Neutral:1 + Sadness:2": 2,
+      "Angry:1 + Sadness:3 + Surprise:1": 1,
+      "Angry:2 + Neutral:3": 2,
+      "Angry:2 + Sadness:2 + Surprise:1": 1,
+      "Disgust:1 + Fear:4": 1,
+      "Fear:1 + Surprise:4": 2,
+      "Disgust:1 + Neutral:1 + Surprise:3": 1,
+      "Disgust:1 + Fear:1 + Sadness:3": 6,
+      "Happiness:1 + Fear:3 + Sadness:1": 2,
+      "Fear:1 + Neutral:1 + Sadness:1 + Surprise:2": 1,
+      "Disgust:2 + Neutral:1 + Sadness:2": 2,
+      "Angry:1 + Disgust:1 + Fear:1 + Neutral:1 + Sadness:1": 6,
+      "Angry:1 + Disgust:2 + Sadness:2": 1,
+      "Disgust:1 + Neutral:3 + Sadness:1": 3,
+      "Angry:1 + Fear:1 + Sadness:2 + Surprise:1": 1,
+      "Happiness:2 + Angry:1 + Sadness:2": 1,
+      "Happiness:2 + Neutral:2 + Surprise:1": 1,
+      "Happiness:2 + Fear:1 + Neutral:1 + Sadness:1": 1,
+      "Happiness:4 + Neutral:1": 4,
+      "Fear:2 + Surprise:3": 1,
+      "Angry:2 + Fear:2 + Neutral:1": 1,
+      "Happiness:1 + Fear:2 + Sadness:2": 3,
+      "Disgust:3 + Surprise:2": 3,
+      "Disgust:3 + Sadness:1 + Surprise:1": 2,
+      "Happiness:1 + Fear:1 + Sadness:3": 1,
+      "Happiness:1 + Disgust:3 + Neutral:1": 2,
+      "Angry:2 + Disgust:2 + Surprise:1": 1,
+      "Fear:2 + Neutral:1 + Sadness:1 + Surprise:1": 3,
+      "Happiness:2 + Fear:2 + Sadness:1": 1,
+      "Angry:1 + Disgust:3 + Surprise:1": 1,
+      "Sadness:4 + Surprise:1": 4,
+      "Angry:1 + Fear:3 + Sadness:1": 3,
+      "Happiness:2 + Angry:2 + Sadness:1": 1,
+      "Angry:1 + Disgust:2 + Sadness:1 + Surprise:1": 1,
+      "Disgust:1 + Fear:1 + Surprise:3": 1,
+      "Angry:2 + Disgust:1 + Neutral:2": 2,
+      "Happiness:1 + Fear:4": 1,
+      "Disgust:1 + Fear:1 + Neutral:1 + Sadness:1 + Surprise:1": 1,
+      "Disgust:2 + Neutral:1 + Surprise:2": 1,
+      "Disgust:3 + Neutral:1 + Surprise:1": 1,
+      "Happiness:1 + Angry:1 + Sadness:3": 1,
+      "Angry:2 + Disgust:1 + Fear:1 + Neutral:1": 1,
+      "Happiness:1 + Fear:1 + Neutral:1 + Sadness:2": 1,
+      "Disgust:1 + Sadness:1 + Surprise:3": 1,
+      "Happiness:3 + Neutral:1 + Sadness:1": 12,
+      "Fear:1 + Neutral:1 + Surprise:3": 1,
+      "Happiness:1 + Neutral:3 + Sadness:1": 12,
+      "Fear:2 + Sadness:1 + Surprise:2": 1,
+      "Disgust:1 + Neutral:1 + Sadness:1 + Surprise:2": 1,
+      "Fear:1 + Neutral:4": 3,
+      "Happiness:1 + Neutral:4": 15,
+      "Happiness:2 + Neutral:3": 25,
+      "Happiness:3 + Neutral:2": 9,
+      "Happiness:1 + Neutral:3 + Surprise:1": 1,
+      "Neutral:4 + Sadness:1": 9,
+      "Happiness:1 + Disgust:1 + Neutral:3": 1,
+      "Disgust:1 + Fear:1 + Neutral:2 + Sadness:1": 1,
+      "Happiness:1 + Disgust:2 + Neutral:2": 1,
+      "Disgust:1 + Fear:1 + Neutral:3": 1,
+      "Disgust:1 + Neutral:2 + Sadness:2": 1,
+      "Neutral:5": 3,
+      "Disgust:1 + Neutral:4": 1,
+      "Fear:2 + Neutral:3": 1,
+      "Happiness:3 + Fear:1 + Neutral:1": 1
+    },
+    "eligible_for_initial_clean_analysis": 4996,
+    "annotation_intensity_by_single_emotion_votes": {
+      "Happiness": {
+        "1": {
+          "count": 15,
+          "mean_all_rater_intensity": 0.2,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "2": {
+          "count": 25,
+          "mean_all_rater_intensity": 0.4,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "3": {
+          "count": 9,
+          "mean_all_rater_intensity": 0.7111111111111111,
+          "mean_matching_rater_intensity": 1.1851851851851851
+        },
+        "4": {
+          "count": 4,
+          "mean_all_rater_intensity": 0.8500000000000001,
+          "mean_matching_rater_intensity": 1.0625
+        }
+      },
+      "Angry": {
+        "2": {
+          "count": 2,
+          "mean_all_rater_intensity": 0.4,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "3": {
+          "count": 5,
+          "mean_all_rater_intensity": 0.6,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "4": {
+          "count": 77,
+          "mean_all_rater_intensity": 1.051948051948052,
+          "mean_matching_rater_intensity": 1.3149350649350648
+        },
+        "5": {
+          "count": 539,
+          "mean_all_rater_intensity": 1.4801484230055657,
+          "mean_matching_rater_intensity": 1.4801484230055657
+        }
+      },
+      "Disgust": {
+        "1": {
+          "count": 1,
+          "mean_all_rater_intensity": 0.2,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "2": {
+          "count": 1,
+          "mean_all_rater_intensity": 0.4,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "3": {
+          "count": 3,
+          "mean_all_rater_intensity": 0.7333333333333334,
+          "mean_matching_rater_intensity": 1.222222222222222
+        },
+        "4": {
+          "count": 11,
+          "mean_all_rater_intensity": 0.9272727272727272,
+          "mean_matching_rater_intensity": 1.1590909090909092
+        },
+        "5": {
+          "count": 111,
+          "mean_all_rater_intensity": 1.545945945945946,
+          "mean_matching_rater_intensity": 1.545945945945946
+        }
+      },
+      "Fear": {
+        "1": {
+          "count": 3,
+          "mean_all_rater_intensity": 0.20000000000000004,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "2": {
+          "count": 1,
+          "mean_all_rater_intensity": 0.4,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "3": {
+          "count": 9,
+          "mean_all_rater_intensity": 0.6444444444444444,
+          "mean_matching_rater_intensity": 1.074074074074074
+        },
+        "4": {
+          "count": 10,
+          "mean_all_rater_intensity": 1.06,
+          "mean_matching_rater_intensity": 1.325
+        },
+        "5": {
+          "count": 147,
+          "mean_all_rater_intensity": 1.5047619047619047,
+          "mean_matching_rater_intensity": 1.5047619047619047
+        }
+      },
+      "Sadness": {
+        "1": {
+          "count": 9,
+          "mean_all_rater_intensity": 0.2,
+          "mean_matching_rater_intensity": 1.0
+        },
+        "2": {
+          "count": 25,
+          "mean_all_rater_intensity": 0.43200000000000005,
+          "mean_matching_rater_intensity": 1.08
+        },
+        "3": {
+          "count": 97,
+          "mean_all_rater_intensity": 0.6536082474226804,
+          "mean_matching_rater_intensity": 1.0893470790378008
+        },
+        "4": {
+          "count": 823,
+          "mean_all_rater_intensity": 0.9654921020656136,
+          "mean_matching_rater_intensity": 1.206865127582017
+        },
+        "5": {
+          "count": 3065,
+          "mean_all_rater_intensity": 1.3946492659053835,
+          "mean_matching_rater_intensity": 1.3946492659053835
+        }
+      },
+      "Surprise": {
+        "4": {
+          "count": 1,
+          "mean_all_rater_intensity": 1.0,
+          "mean_matching_rater_intensity": 1.25
+        }
+      }
+    }
+  },
+  "interpretation": "Votes measure agreement/support, not demonstrated emotion strength. Ordinal intensity and continuous VA remain separate.",
+  "model_inference_run": false,
+  "training_run": false
+}

@@ -1,0 +1,1411 @@
+{
+  "milestone": "5.5",
+  "scope": "diagnostic_only; no production changes",
+  "source_audio": "speech_full.wav",
+  "configuration": {
+    "context_seconds": 1.5,
+    "examples_per_group": 5,
+    "extension_examples": 20,
+    "duration_edges_seconds": [
+      0.1,
+      0.2,
+      0.3,
+      0.5,
+      1.0
+    ],
+    "very_short_seconds": 0.1,
+    "low_rms_quantile": 0.25,
+    "moderate_rms_quantile": 0.5,
+    "low_voiced_fraction": 0.1,
+    "near_zero_voiced_fraction": 0.01,
+    "near_one_voiced_fraction": 0.99,
+    "gap_tolerance_seconds": 1e-06
+  },
+  "production_thresholds": {
+    "extension_duration_per_syllable": 0.4899999999999963,
+    "extension_min_rms": 0.019491868422199507,
+    "emphasis_pitch_hz": 289.3236599107488,
+    "emphasis_rms": 0.06938726919145753,
+    "pause_gap_seconds": 0.4599999999999938
+  },
+  "production_visual_mapping": {
+    "granularity": "word",
+    "scope": "full_recording",
+    "source_audio": "speech_full.wav",
+    "full_audio_duration": 1027.08825,
+    "pitch": {
+      "min_hz": 101.40847938173854,
+      "median_hz": 226.34692241356368,
+      "max_hz": 400.97481460606457,
+      "valid_count": 721,
+      "low_color": "#83BF9A",
+      "neutral_color": "#FFFFFF",
+      "high_color": "#D35634",
+      "strategy": "piecewise_linear_rgb",
+      "missing": "neutral",
+      "rounding": "nearest_integer_ties_to_even"
+    },
+    "volume": {
+      "min_rms": 0.0011635940481095175,
+      "max_rms": 0.12329573070605578,
+      "valid_count": 1585,
+      "font_weights": [
+        300,
+        500,
+        700,
+        900
+      ],
+      "strategy": "equal_range_bins",
+      "bin_edges": [
+        0.031696628212596084,
+        0.06222966237708265,
+        0.09276269654156921
+      ],
+      "boundary_rule": "internal boundary belongs to upper bin; clamp outside range",
+      "missing_or_collapsed": 500
+    },
+    "punctuation": {
+      "extension": "~",
+      "emphasis": "!",
+      "pause_before": "…",
+      "suffix_order": [
+        "extension",
+        "emphasis"
+      ],
+      "ordering_status": "implementation convention; not paper-derived",
+      "canonical_text_modified": false
+    }
+  },
+  "A_f0": {
+    "total_entries": 1629,
+    "valid_count": 721,
+    "valid_percentage": 44.26028238182934,
+    "missing_count": 908,
+    "missing_percentage": 55.73971761817066,
+    "status_counts": {
+      "unvoiced": 861,
+      "voiced": 721,
+      "too_short": 3,
+      "segment_fallback": 43,
+      "invalid_interval": 1
+    },
+    "duration_bins": [
+      {
+        "lower_inclusive": 0,
+        "upper_exclusive": 0.1,
+        "total_words": 16,
+        "valid_f0": 2,
+        "missing_f0": 14,
+        "valid_percentage": 12.5,
+        "median_duration": 0.07999999999999119,
+        "median_voiced_fraction": 0.0,
+        "median_rms": 0.030271836629979967,
+        "status_counts": {
+          "unvoiced": 10,
+          "too_short": 3,
+          "voiced": 2,
+          "invalid_interval": 1
+        },
+        "eligible_analyzed_words": 15,
+        "eligible_valid_f0_percentage": 13.333333333333334
+      },
+      {
+        "lower_inclusive": 0.1,
+        "upper_exclusive": 0.2,
+        "total_words": 208,
+        "valid_f0": 49,
+        "missing_f0": 159,
+        "valid_percentage": 23.557692307692307,
+        "median_duration": 0.160000000000025,
+        "median_voiced_fraction": 0.0,
+        "median_rms": 0.04362825793534205,
+        "status_counts": {
+          "unvoiced": 159,
+          "voiced": 49
+        },
+        "eligible_analyzed_words": 208,
+        "eligible_valid_f0_percentage": 23.557692307692307
+      },
+      {
+        "lower_inclusive": 0.2,
+        "upper_exclusive": 0.3,
+        "total_words": 293,
+        "valid_f0": 75,
+        "missing_f0": 218,
+        "valid_percentage": 25.597269624573375,
+        "median_duration": 0.2400000000000091,
+        "median_voiced_fraction": 0.0,
+        "median_rms": 0.04535266374473227,
+        "status_counts": {
+          "unvoiced": 216,
+          "voiced": 75,
+          "segment_fallback": 2
+        },
+        "eligible_analyzed_words": 291,
+        "eligible_valid_f0_percentage": 25.773195876288657
+      },
+      {
+        "lower_inclusive": 0.3,
+        "upper_exclusive": 0.5,
+        "total_words": 457,
+        "valid_f0": 227,
+        "missing_f0": 230,
+        "valid_percentage": 49.671772428884026,
+        "median_duration": 0.37999999999999545,
+        "median_voiced_fraction": 0.0,
+        "median_rms": 0.045082737808948344,
+        "status_counts": {
+          "voiced": 227,
+          "unvoiced": 230
+        },
+        "eligible_analyzed_words": 457,
+        "eligible_valid_f0_percentage": 49.671772428884026
+      },
+      {
+        "lower_inclusive": 0.5,
+        "upper_exclusive": 1.0,
+        "total_words": 510,
+        "valid_f0": 301,
+        "missing_f0": 209,
+        "valid_percentage": 59.01960784313726,
+        "median_duration": 0.6599999999999682,
+        "median_voiced_fraction": 0.03128054740957967,
+        "median_rms": 0.04287557766023682,
+        "status_counts": {
+          "unvoiced": 202,
+          "voiced": 301,
+          "segment_fallback": 7
+        },
+        "eligible_analyzed_words": 503,
+        "eligible_valid_f0_percentage": 59.84095427435388
+      },
+      {
+        "lower_inclusive": 1.0,
+        "upper_exclusive": null,
+        "total_words": 145,
+        "valid_f0": 67,
+        "missing_f0": 78,
+        "valid_percentage": 46.206896551724135,
+        "median_duration": 1.2200000000000273,
+        "median_voiced_fraction": 0.0,
+        "median_rms": 0.0398868186723623,
+        "status_counts": {
+          "voiced": 67,
+          "unvoiced": 44,
+          "segment_fallback": 34
+        },
+        "eligible_analyzed_words": 111,
+        "eligible_valid_f0_percentage": 60.36036036036037
+      }
+    ],
+    "rms_quartile_edges": [
+      0.03056025307316603,
+      0.04354448548556751,
+      0.05761100526973704
+    ],
+    "rms_groups": [
+      {
+        "quartile_group": 1,
+        "total_words": 396,
+        "valid_f0": 95,
+        "missing_f0": 301,
+        "valid_percentage": 23.98989898989899,
+        "median_duration": 0.4199999999999591,
+        "median_voiced_fraction": 0.0,
+        "median_rms": 0.022037949664157556,
+        "status_counts": {
+          "unvoiced": 299,
+          "voiced": 95,
+          "too_short": 2
+        },
+        "eligible_analyzed_words": 396,
+        "eligible_valid_f0_percentage": 23.98989898989899
+      },
+      {
+        "quartile_group": 2,
+        "total_words": 396,
+        "valid_f0": 178,
+        "missing_f0": 218,
+        "valid_percentage": 44.94949494949495,
+        "median_duration": 0.4399999999999977,
+        "median_voiced_fraction": 0.0,
+        "median_rms": 0.03760839510195055,
+        "status_counts": {
+          "unvoiced": 218,
+          "voiced": 178
+        },
+        "eligible_analyzed_words": 396,
+        "eligible_valid_f0_percentage": 44.94949494949495
+      },
+      {
+        "quartile_group": 3,
+        "total_words": 396,
+        "valid_f0": 210,
+        "missing_f0": 186,
+        "valid_percentage": 53.03030303030303,
+        "median_duration": 0.4199999999999875,
+        "median_voiced_fraction": 0.020416666666666666,
+        "median_rms": 0.04997607066294395,
+        "status_counts": {
+          "unvoiced": 186,
+          "voiced": 210
+        },
+        "eligible_analyzed_words": 396,
+        "eligible_valid_f0_percentage": 53.03030303030303
+      },
+      {
+        "quartile_group": 4,
+        "total_words": 397,
+        "valid_f0": 238,
+        "missing_f0": 159,
+        "valid_percentage": 59.949622166246854,
+        "median_duration": 0.36000000000001364,
+        "median_voiced_fraction": 0.05172413793103448,
+        "median_rms": 0.06693070705502892,
+        "status_counts": {
+          "unvoiced": 158,
+          "voiced": 238,
+          "too_short": 1
+        },
+        "eligible_analyzed_words": 397,
+        "eligible_valid_f0_percentage": 59.949622166246854
+      },
+      {
+        "group": "missing_rms",
+        "total_words": 44,
+        "valid_f0": 0,
+        "missing_f0": 44,
+        "valid_percentage": 0.0,
+        "median_duration": 1.3500000000000227,
+        "median_voiced_fraction": 0.0,
+        "median_rms": null,
+        "status_counts": {
+          "segment_fallback": 43,
+          "invalid_interval": 1
+        },
+        "eligible_analyzed_words": 0,
+        "eligible_valid_f0_percentage": null
+      }
+    ],
+    "low_rms_diagnostic_cutoff": 0.03056025307316603,
+    "moderate_rms_diagnostic_cutoff": 0.04354448548556751,
+    "duration_binning": "exact serialized durations; left-inclusive/right-exclusive; no production values rounded or rewritten",
+    "voiced_fraction": {
+      "all_recorded": {
+        "count": 1629,
+        "method": "linear",
+        "quantiles": {
+          "0": 0.0,
+          "0.25": 0.0,
+          "0.5": 0.0,
+          "0.75": 0.0945945945945946,
+          "0.9": 0.21490683229813679,
+          "0.95": 0.3125,
+          "0.99": 0.5,
+          "1": 1.0
+        }
+      },
+      "with_complete_frames": {
+        "count": 1582,
+        "method": "linear",
+        "quantiles": {
+          "0": 0.0,
+          "0.25": 0.0,
+          "0.5": 0.0,
+          "0.75": 0.1,
+          "0.9": 0.21875,
+          "0.95": 0.3125,
+          "0.99": 0.5035185185185195,
+          "1": 1.0
+        }
+      },
+      "valid_f0_only": {
+        "count": 721,
+        "method": "linear",
+        "quantiles": {
+          "0": 0.006666666666666667,
+          "0.25": 0.05714285714285714,
+          "0.5": 0.10869565217391304,
+          "0.75": 0.2,
+          "0.9": 0.3333333333333333,
+          "0.95": 0.42857142857142855,
+          "0.99": 0.6230769230769226,
+          "1": 1.0
+        }
+      },
+      "missing_f0_only": {
+        "count": 908,
+        "method": "linear",
+        "quantiles": {
+          "0": 0.0,
+          "0.25": 0.0,
+          "0.5": 0.0,
+          "0.75": 0.0,
+          "0.9": 0.0,
+          "0.95": 0.0,
+          "0.99": 0.0,
+          "1": 0.0
+        }
+      },
+      "valid_f0_single_frame_count": 107,
+      "near_zero_count": 911,
+      "near_one_count": 1,
+      "valid_f0_low_support_count": 337,
+      "diagnostic_cutoffs": {
+        "near_zero": 0.01,
+        "near_one": 0.99,
+        "low_support": 0.1
+      },
+      "production_support_rule": "at least one reliable voiced frame; no minimum word-level voiced_fraction",
+      "frame_reliability": {
+        "voiced_probability_min": 0.5,
+        "silence_rms": 0.0,
+        "fmin_hz": 65.0,
+        "fmax_hz": 600.0,
+        "frame_size": 1024,
+        "sample_rate": 16000
+      }
+    },
+    "likely_explanations": [
+      "Recorded unvoiced status means no frames passed the reliability filter; it does not establish perceptual unvoicing.",
+      "Short-word and RMS associations are descriptive, not causal; fallbacks/invalid intervals have separate statuses.",
+      "Word-wise frame analysis and estimator reliability settings can limit coverage; no pitch re-extraction was performed."
+    ],
+    "unresolved_questions": [
+      "Listen to moderate/high-RMS missing-F0 examples to distinguish unvoiced sounds, timing contamination, and estimator limitations.",
+      "Review sparse voiced support and unusually high/low estimates before interpreting pitch or emphasis."
+    ]
+  },
+  "B_pause": {
+    "current_pause_count": 1,
+    "current_threshold_seconds": 0.4599999999999938,
+    "production_gap_behavior": "Within each segment, later words store max(0, original word start - previous corrected word end). First words store 0; fallback entries have no inferred cross-segment silence. Cross-segment gaps are excluded.",
+    "production_eligibility": "Detection excludes invalid intervals and segment-fallback entries; threshold distribution uses positive eligible stored gaps.",
+    "segment_boundary_count": 470,
+    "boundaries_with_positive_temporal_gap": 132,
+    "boundary_gaps_above_existing_threshold": 125,
+    "within_segment": {
+      "count": 1158,
+      "method": "linear",
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0,
+        "0.95": 0.0,
+        "0.99": 0.0,
+        "1": 0.5199999999999818
+      }
+    },
+    "cross_segment": {
+      "count": 470,
+      "method": "linear",
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.5400000000000205,
+        "0.9": 0.9400000000000546,
+        "0.95": 1.2019999999999793,
+        "0.99": 3.4578000000000135,
+        "1": 5.759999999999991
+      }
+    },
+    "global_consecutive": {
+      "count": 1628,
+      "method": "linear",
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0,
+        "0.95": 0.7000000000000455,
+        "0.99": 1.6345999999999916,
+        "1": 5.759999999999991
+      }
+    },
+    "stored_within_segment": {
+      "count": 1158,
+      "method": "linear",
+      "quantiles": {
+        "0": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 0.0,
+        "0.9": 0.0,
+        "0.95": 0.0,
+        "0.99": 0.0,
+        "1": 0.5199999999999818
+      }
+    },
+    "counterfactual": {
+      "label": "DIAGNOSTIC COUNTERFACTUAL; same existing threshold, no labels changed",
+      "stored_gap_candidates_all_entries": 1,
+      "global_gap_candidates_all_timed_entries": 126,
+      "global_gap_candidates_with_production_eligibility": 89
+    },
+    "evidence": "Cross-segment positive gaps are absent from stored first-word gaps. This may explain sparse pause labels; meaningfulness requires listening.",
+    "invalid_timestamps": [],
+    "adjacency_scope": "all valid timed canonical entries, including segment fallbacks; no gap before first entry"
+  },
+  "C_rms": {
+    "distribution": {
+      "count": 1585,
+      "method": "linear",
+      "quantiles": {
+        "0": 0.0011635940481095175,
+        "0.01": 0.007394421019864664,
+        "0.05": 0.015167376459589682,
+        "0.1": 0.019491868422199507,
+        "0.25": 0.03056025307316603,
+        "0.5": 0.04354448548556751,
+        "0.75": 0.05761100526973704,
+        "0.9": 0.06938726919145753,
+        "0.95": 0.0779284589002585,
+        "0.99": 0.09200198163176719,
+        "1": 0.12329573070605578
+      }
+    },
+    "population": "all finite measured canonical RMS; missing values excluded",
+    "equal_range": {
+      "normalization": {
+        "min_rms": 0.0011635940481095175,
+        "max_rms": 0.12329573070605578,
+        "valid_count": 1585,
+        "font_weights": [
+          300,
+          500,
+          700,
+          900
+        ],
+        "strategy": "equal_range_bins",
+        "bin_edges": [
+          0.031696628212596084,
+          0.06222966237708265,
+          0.09276269654156921
+        ],
+        "boundary_rule": "internal boundary belongs to upper bin; clamp outside range",
+        "missing_or_collapsed": 500
+      },
+      "exact_internal_boundaries": [
+        0.031696628212596084,
+        0.06222966237708265,
+        0.09276269654156921
+      ],
+      "bin_intervals": [
+        {
+          "weight": 300,
+          "lower_inclusive": 0.0011635940481095175,
+          "upper_exclusive": 0.031696628212596084,
+          "includes_maximum": false
+        },
+        {
+          "weight": 500,
+          "lower_inclusive": 0.031696628212596084,
+          "upper_exclusive": 0.06222966237708265,
+          "includes_maximum": false
+        },
+        {
+          "weight": 700,
+          "lower_inclusive": 0.06222966237708265,
+          "upper_exclusive": 0.09276269654156921,
+          "includes_maximum": false
+        },
+        {
+          "weight": 900,
+          "lower_inclusive": 0.09276269654156921,
+          "upper_exclusive": 0.12329573070605578,
+          "includes_maximum": true
+        }
+      ],
+      "bins": [
+        {
+          "font_weight": 300,
+          "count": 422,
+          "percentage_all_entries": 25.905463474524247,
+          "valid_rms_count": 422,
+          "missing_rms_count": 0,
+          "rms": {
+            "count": 422,
+            "method": "linear",
+            "quantiles": {
+              "0": 0.0011635940481095175,
+              "0.5": 0.02267882944544756,
+              "1": 0.03169239522666688
+            }
+          }
+        },
+        {
+          "font_weight": 500,
+          "count": 917,
+          "percentage_all_entries": 56.29220380601596,
+          "valid_rms_count": 873,
+          "missing_rms_count": 44,
+          "rms": {
+            "count": 873,
+            "method": "linear",
+            "quantiles": {
+              "0": 0.0317848766709765,
+              "0.5": 0.04553982137474531,
+              "1": 0.06222742203548272
+            }
+          }
+        },
+        {
+          "font_weight": 700,
+          "count": 275,
+          "percentage_all_entries": 16.881522406384285,
+          "valid_rms_count": 275,
+          "missing_rms_count": 0,
+          "rms": {
+            "count": 275,
+            "method": "linear",
+            "quantiles": {
+              "0": 0.06231748373293683,
+              "0.5": 0.06987875967788572,
+              "1": 0.09261574228139405
+            }
+          }
+        },
+        {
+          "font_weight": 900,
+          "count": 15,
+          "percentage_all_entries": 0.9208103130755065,
+          "valid_rms_count": 15,
+          "missing_rms_count": 0,
+          "rms": {
+            "count": 15,
+            "method": "linear",
+            "quantiles": {
+              "0": 0.09304983451287731,
+              "0.5": 0.10401313766242881,
+              "1": 0.12329573070605578
+            }
+          }
+        }
+      ]
+    },
+    "quantile_counterfactual": {
+      "label": "DIAGNOSTIC COUNTERFACTUAL; never written to production visuals",
+      "quartile_edges": [
+        0.03056025307316603,
+        0.04354448548556751,
+        0.05761100526973704
+      ],
+      "measured_population": 1585,
+      "counts": {
+        "300": 396,
+        "500": 396,
+        "700": 396,
+        "900": 397
+      },
+      "missing_rms_entries_not_assigned": 44,
+      "ties": "exact boundaries enter upper bin; quartiles need not have identical counts"
+    },
+    "outlier_observation": {
+      "tukey_upper_fence": 0.09818713356459355,
+      "above_fence_count": 10,
+      "maximum_above_fence": true,
+      "interpretation": "A distributional high outlier is not proof of erroneous measurement. Listen to extremes; no bin change made."
+    }
+  },
+  "D_detection": {
+    "counts": {
+      "extension": 61,
+      "emphasis": 14,
+      "pause_before": 1
+    },
+    "sample_counts": {
+      "f0": 30,
+      "rms": 20,
+      "extension": 20,
+      "emphasis": 14,
+      "pause": 14,
+      "near_threshold": 20,
+      "visual": 10
+    },
+    "sampling": "deterministic rankings and spaced samples; not a random or representative research sample",
+    "all_emphasis_included": true,
+    "total_sampled_events": 128
+  },
+  "E_visualization": {
+    "examples": {
+      "lowest_pitch": [
+        {
+          "event_id": "visual_lowest_pitch_word_0135_0005",
+          "canonical_word_id": "word_0135_0005",
+          "segment_id": "seg_0135",
+          "category": "visual",
+          "subgroup": "lowest_pitch",
+          "judgment_type": "f0",
+          "word": "믿게",
+          "start": 389.04,
+          "end": 389.36,
+          "duration": 0.3199999999999932,
+          "gap_before": 0.0,
+          "acoustic": {
+            "rms": 0.02377149368718412,
+            "f0_hz": 101.40847938173854,
+            "voiced_fraction": 0.07692307692307693,
+            "frame_count": 26,
+            "voiced_frame_count": 2,
+            "status": "voiced"
+          },
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.1599999999999966,
+            "extension_available": true
+          },
+          "detector_output": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#83BF9A",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "thresholds": {
+            "extension_duration_per_syllable": 0.4899999999999963,
+            "extension_min_rms": 0.019491868422199507,
+            "emphasis_pitch_hz": 289.3236599107488,
+            "emphasis_rms": 0.06938726919145753,
+            "pause_gap_seconds": 0.4599999999999938
+          },
+          "sampling_reason": "representative mapped appearance",
+          "diagnostic_gap": null,
+          "focus_start": 389.04,
+          "focus_end": 389.36,
+          "clip": {
+            "audio_path": "audio/visual/visual_lowest_pitch_word_0135_0005_389.04s.wav",
+            "source_start": 387.54,
+            "source_end": 390.86,
+            "duration": 3.32,
+            "event_offset_seconds": 1.5,
+            "sample_rate": 44100,
+            "channels": 2,
+            "sample_count": 146412,
+            "format": "WAV IEEE FLOAT32",
+            "processing": "native rate/channels; decode/float representation only; no DSP",
+            "context_seconds_requested": 1.5,
+            "experimental_stimulus": false
+          }
+        }
+      ],
+      "median_pitch": [
+        {
+          "event_id": "visual_median_pitch_word_0123_0005",
+          "canonical_word_id": "word_0123_0005",
+          "segment_id": "seg_0123",
+          "category": "visual",
+          "subgroup": "median_pitch",
+          "judgment_type": "f0",
+          "word": "되는",
+          "start": 360.28,
+          "end": 360.5,
+          "duration": 0.22000000000002728,
+          "gap_before": 0.0,
+          "acoustic": {
+            "rms": 0.030431392009204423,
+            "f0_hz": 226.34692241356368,
+            "voiced_fraction": 0.25,
+            "frame_count": 16,
+            "voiced_frame_count": 4,
+            "status": "voiced"
+          },
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.11000000000001364,
+            "extension_available": true
+          },
+          "detector_output": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "thresholds": {
+            "extension_duration_per_syllable": 0.4899999999999963,
+            "extension_min_rms": 0.019491868422199507,
+            "emphasis_pitch_hz": 289.3236599107488,
+            "emphasis_rms": 0.06938726919145753,
+            "pause_gap_seconds": 0.4599999999999938
+          },
+          "sampling_reason": "representative mapped appearance",
+          "diagnostic_gap": null,
+          "focus_start": 360.28,
+          "focus_end": 360.5,
+          "clip": {
+            "audio_path": "audio/visual/visual_median_pitch_word_0123_0005_360.28s.wav",
+            "source_start": 358.78,
+            "source_end": 362.0,
+            "duration": 3.22,
+            "event_offset_seconds": 1.5,
+            "sample_rate": 44100,
+            "channels": 2,
+            "sample_count": 142002,
+            "format": "WAV IEEE FLOAT32",
+            "processing": "native rate/channels; decode/float representation only; no DSP",
+            "context_seconds_requested": 1.5,
+            "experimental_stimulus": false
+          }
+        }
+      ],
+      "highest_pitch": [
+        {
+          "event_id": "visual_highest_pitch_word_0173_0001",
+          "canonical_word_id": "word_0173_0001",
+          "segment_id": "seg_0173",
+          "category": "visual",
+          "subgroup": "highest_pitch",
+          "judgment_type": "f0",
+          "word": "계속",
+          "start": 466.44,
+          "end": 466.84,
+          "duration": 0.39999999999997726,
+          "gap_before": 0.0,
+          "acoustic": {
+            "rms": 0.08132462501254938,
+            "f0_hz": 400.97481460606457,
+            "voiced_fraction": 0.08823529411764706,
+            "frame_count": 34,
+            "voiced_frame_count": 3,
+            "status": "voiced"
+          },
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.19999999999998863,
+            "extension_available": true
+          },
+          "detector_output": {
+            "emphasis": true,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#D35634",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": "!",
+            "pause_before_marker": null
+          },
+          "thresholds": {
+            "extension_duration_per_syllable": 0.4899999999999963,
+            "extension_min_rms": 0.019491868422199507,
+            "emphasis_pitch_hz": 289.3236599107488,
+            "emphasis_rms": 0.06938726919145753,
+            "pause_gap_seconds": 0.4599999999999938
+          },
+          "sampling_reason": "representative mapped appearance",
+          "diagnostic_gap": null,
+          "focus_start": 466.44,
+          "focus_end": 466.84,
+          "clip": {
+            "audio_path": "audio/visual/visual_highest_pitch_word_0173_0001_466.44s.wav",
+            "source_start": 464.94,
+            "source_end": 468.34,
+            "duration": 3.4,
+            "event_offset_seconds": 1.5,
+            "sample_rate": 44100,
+            "channels": 2,
+            "sample_count": 149940,
+            "format": "WAV IEEE FLOAT32",
+            "processing": "native rate/channels; decode/float representation only; no DSP",
+            "context_seconds_requested": 1.5,
+            "experimental_stimulus": false
+          }
+        }
+      ],
+      "weight_300": [
+        {
+          "event_id": "visual_weight_300_word_0129_0001",
+          "canonical_word_id": "word_0129_0001",
+          "segment_id": "seg_0129",
+          "category": "visual",
+          "subgroup": "weight_300",
+          "judgment_type": "volume",
+          "word": "일단",
+          "start": 372.38,
+          "end": 373.06,
+          "duration": 0.6800000000000068,
+          "gap_before": 0.0,
+          "acoustic": {
+            "rms": 0.0011635940481095175,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 62,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.3400000000000034,
+            "extension_available": true
+          },
+          "detector_output": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "thresholds": {
+            "extension_duration_per_syllable": 0.4899999999999963,
+            "extension_min_rms": 0.019491868422199507,
+            "emphasis_pitch_hz": 289.3236599107488,
+            "emphasis_rms": 0.06938726919145753,
+            "pause_gap_seconds": 0.4599999999999938
+          },
+          "sampling_reason": "current mapped font weight",
+          "diagnostic_gap": null,
+          "focus_start": 372.38,
+          "focus_end": 373.06,
+          "clip": {
+            "audio_path": "audio/visual/visual_weight_300_word_0129_0001_372.38s.wav",
+            "source_start": 370.88,
+            "source_end": 374.56,
+            "duration": 3.68,
+            "event_offset_seconds": 1.5,
+            "sample_rate": 44100,
+            "channels": 2,
+            "sample_count": 162288,
+            "format": "WAV IEEE FLOAT32",
+            "processing": "native rate/channels; decode/float representation only; no DSP",
+            "context_seconds_requested": 1.5,
+            "experimental_stimulus": false
+          }
+        }
+      ],
+      "weight_500": [
+        {
+          "event_id": "visual_weight_500_word_0468_0004",
+          "canonical_word_id": "word_0468_0004",
+          "segment_id": "seg_0468",
+          "category": "visual",
+          "subgroup": "weight_500",
+          "judgment_type": "volume",
+          "word": "과정",
+          "start": 977.63,
+          "end": 978.03,
+          "duration": 0.39999999999997726,
+          "gap_before": 0.0,
+          "acoustic": {
+            "rms": 0.0317848766709765,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 34,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.19999999999998863,
+            "extension_available": true
+          },
+          "detector_output": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "thresholds": {
+            "extension_duration_per_syllable": 0.4899999999999963,
+            "extension_min_rms": 0.019491868422199507,
+            "emphasis_pitch_hz": 289.3236599107488,
+            "emphasis_rms": 0.06938726919145753,
+            "pause_gap_seconds": 0.4599999999999938
+          },
+          "sampling_reason": "current mapped font weight",
+          "diagnostic_gap": null,
+          "focus_start": 977.63,
+          "focus_end": 978.03,
+          "clip": {
+            "audio_path": "audio/visual/visual_weight_500_word_0468_0004_977.63s.wav",
+            "source_start": 976.13,
+            "source_end": 979.53,
+            "duration": 3.4,
+            "event_offset_seconds": 1.5,
+            "sample_rate": 44100,
+            "channels": 2,
+            "sample_count": 149940,
+            "format": "WAV IEEE FLOAT32",
+            "processing": "native rate/channels; decode/float representation only; no DSP",
+            "context_seconds_requested": 1.5,
+            "experimental_stimulus": false
+          }
+        }
+      ],
+      "weight_700": [
+        {
+          "event_id": "visual_weight_700_word_0311_0002",
+          "canonical_word_id": "word_0311_0002",
+          "segment_id": "seg_0311",
+          "category": "visual",
+          "subgroup": "weight_700",
+          "judgment_type": "volume",
+          "word": "오래죠?",
+          "start": 695.54,
+          "end": 695.9,
+          "duration": 0.36000000000001364,
+          "gap_before": 0.07999999999992724,
+          "acoustic": {
+            "rms": 0.06231748373293683,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 30,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.12000000000000455,
+            "extension_available": true
+          },
+          "detector_output": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "thresholds": {
+            "extension_duration_per_syllable": 0.4899999999999963,
+            "extension_min_rms": 0.019491868422199507,
+            "emphasis_pitch_hz": 289.3236599107488,
+            "emphasis_rms": 0.06938726919145753,
+            "pause_gap_seconds": 0.4599999999999938
+          },
+          "sampling_reason": "current mapped font weight",
+          "diagnostic_gap": null,
+          "focus_start": 695.54,
+          "focus_end": 695.9,
+          "clip": {
+            "audio_path": "audio/visual/visual_weight_700_word_0311_0002_695.54s.wav",
+            "source_start": 694.04,
+            "source_end": 697.4,
+            "duration": 3.36,
+            "event_offset_seconds": 1.5,
+            "sample_rate": 44100,
+            "channels": 2,
+            "sample_count": 148176,
+            "format": "WAV IEEE FLOAT32",
+            "processing": "native rate/channels; decode/float representation only; no DSP",
+            "context_seconds_requested": 1.5,
+            "experimental_stimulus": false
+          }
+        }
+      ],
+      "weight_900": [
+        {
+          "event_id": "visual_weight_900_word_0099_0003",
+          "canonical_word_id": "word_0099_0003",
+          "segment_id": "seg_0099",
+          "category": "visual",
+          "subgroup": "weight_900",
+          "judgment_type": "volume",
+          "word": "나이",
+          "start": 291.3,
+          "end": 291.52,
+          "duration": 0.21999999999997044,
+          "gap_before": 0.0,
+          "acoustic": {
+            "rms": 0.09304983451287731,
+            "f0_hz": 285.17449472060275,
+            "voiced_fraction": 0.375,
+            "frame_count": 16,
+            "voiced_frame_count": 6,
+            "status": "voiced"
+          },
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.10999999999998522,
+            "extension_available": true
+          },
+          "detector_output": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F0C6BB",
+            "font_weight": 900,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "thresholds": {
+            "extension_duration_per_syllable": 0.4899999999999963,
+            "extension_min_rms": 0.019491868422199507,
+            "emphasis_pitch_hz": 289.3236599107488,
+            "emphasis_rms": 0.06938726919145753,
+            "pause_gap_seconds": 0.4599999999999938
+          },
+          "sampling_reason": "current mapped font weight",
+          "diagnostic_gap": null,
+          "focus_start": 291.3,
+          "focus_end": 291.52,
+          "clip": {
+            "audio_path": "audio/visual/visual_weight_900_word_0099_0003_291.30s.wav",
+            "source_start": 289.8,
+            "source_end": 293.02,
+            "duration": 3.22,
+            "event_offset_seconds": 1.5,
+            "sample_rate": 44100,
+            "channels": 2,
+            "sample_count": 142002,
+            "format": "WAV IEEE FLOAT32",
+            "processing": "native rate/channels; decode/float representation only; no DSP",
+            "context_seconds_requested": 1.5,
+            "experimental_stimulus": false
+          }
+        }
+      ],
+      "extension": [
+        {
+          "event_id": "visual_extension_word_0001_0001",
+          "canonical_word_id": "word_0001_0001",
+          "segment_id": "seg_0001",
+          "category": "visual",
+          "subgroup": "extension",
+          "judgment_type": "extension",
+          "word": "네",
+          "start": 13.74,
+          "end": 14.4,
+          "duration": 0.6600000000000001,
+          "gap_before": 0.0,
+          "acoustic": {
+            "rms": 0.04233876557328173,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 60,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "derived": {
+            "korean_syllable_count": 1,
+            "duration_per_syllable": 0.6600000000000001,
+            "extension_available": true
+          },
+          "detector_output": {
+            "emphasis": false,
+            "extension": true,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": "~",
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "thresholds": {
+            "extension_duration_per_syllable": 0.4899999999999963,
+            "extension_min_rms": 0.019491868422199507,
+            "emphasis_pitch_hz": 289.3236599107488,
+            "emphasis_rms": 0.06938726919145753,
+            "pause_gap_seconds": 0.4599999999999938
+          },
+          "sampling_reason": "detected visual cue",
+          "diagnostic_gap": null,
+          "focus_start": 13.74,
+          "focus_end": 14.4,
+          "clip": {
+            "audio_path": "audio/visual/visual_extension_word_0001_0001_13.74s.wav",
+            "source_start": 12.24,
+            "source_end": 15.9,
+            "duration": 3.66,
+            "event_offset_seconds": 1.5,
+            "sample_rate": 44100,
+            "channels": 2,
+            "sample_count": 161406,
+            "format": "WAV IEEE FLOAT32",
+            "processing": "native rate/channels; decode/float representation only; no DSP",
+            "context_seconds_requested": 1.5,
+            "experimental_stimulus": false
+          }
+        }
+      ],
+      "emphasis": [
+        {
+          "event_id": "visual_emphasis_word_0007_0003",
+          "canonical_word_id": "word_0007_0003",
+          "segment_id": "seg_0007",
+          "category": "visual",
+          "subgroup": "emphasis",
+          "judgment_type": "emphasis",
+          "word": "짧은",
+          "start": 39.62,
+          "end": 40.06,
+          "duration": 0.44000000000000483,
+          "gap_before": 0.0,
+          "acoustic": {
+            "rms": 0.07731783722014332,
+            "f0_hz": 310.08942077621623,
+            "voiced_fraction": 0.05263157894736842,
+            "frame_count": 38,
+            "voiced_frame_count": 2,
+            "status": "voiced"
+          },
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.22000000000000242,
+            "extension_available": true
+          },
+          "detector_output": {
+            "emphasis": true,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#EAAE9E",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": "!",
+            "pause_before_marker": null
+          },
+          "thresholds": {
+            "extension_duration_per_syllable": 0.4899999999999963,
+            "extension_min_rms": 0.019491868422199507,
+            "emphasis_pitch_hz": 289.3236599107488,
+            "emphasis_rms": 0.06938726919145753,
+            "pause_gap_seconds": 0.4599999999999938
+          },
+          "sampling_reason": "detected visual cue",
+          "diagnostic_gap": null,
+          "focus_start": 39.62,
+          "focus_end": 40.06,
+          "threshold_margins": {
+            "f0_hz": 20.765760865467428,
+            "rms": 0.007930568028685789
+          },
+          "clip": {
+            "audio_path": "audio/visual/visual_emphasis_word_0007_0003_39.62s.wav",
+            "source_start": 38.12,
+            "source_end": 41.56,
+            "duration": 3.44,
+            "event_offset_seconds": 1.5,
+            "sample_rate": 44100,
+            "channels": 2,
+            "sample_count": 151704,
+            "format": "WAV IEEE FLOAT32",
+            "processing": "native rate/channels; decode/float representation only; no DSP",
+            "context_seconds_requested": 1.5,
+            "experimental_stimulus": false
+          }
+        }
+      ],
+      "pause_before": [
+        {
+          "event_id": "visual_pause_before_word_0086_0003",
+          "canonical_word_id": "word_0086_0003",
+          "segment_id": "seg_0086",
+          "category": "visual",
+          "subgroup": "pause_before",
+          "judgment_type": "pause",
+          "word": "중결승,",
+          "start": 261.12,
+          "end": 261.56,
+          "duration": 0.4399999999999977,
+          "gap_before": 0.5199999999999818,
+          "acoustic": {
+            "rms": 0.04749476346169909,
+            "f0_hz": 182.78887791090543,
+            "voiced_fraction": 0.13157894736842105,
+            "frame_count": 38,
+            "voiced_frame_count": 5,
+            "status": "voiced"
+          },
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.14666666666666592,
+            "extension_available": true
+          },
+          "detector_output": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": true
+          },
+          "visual": {
+            "color": "#D4E9DC",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": "…"
+          },
+          "thresholds": {
+            "extension_duration_per_syllable": 0.4899999999999963,
+            "extension_min_rms": 0.019491868422199507,
+            "emphasis_pitch_hz": 289.3236599107488,
+            "emphasis_rms": 0.06938726919145753,
+            "pause_gap_seconds": 0.4599999999999938
+          },
+          "sampling_reason": "detected visual cue",
+          "diagnostic_gap": {
+            "word_id": "word_0086_0003",
+            "word": "중결승,",
+            "segment_id": "seg_0086",
+            "previous_word_id": "word_0086_0002",
+            "previous_word": "본선,",
+            "previous_end": 260.6,
+            "next_start": 261.12,
+            "stored_gap_before": 0.5199999999999818,
+            "signed_temporal_gap": 0.5199999999999818,
+            "diagnostic_global_gap_before": 0.5199999999999818,
+            "segment_boundary": false,
+            "current_pause_label": true,
+            "reason": "timed_adjacency",
+            "would_cross_threshold": true,
+            "stored_would_cross_threshold": true,
+            "gap_difference": 0.0,
+            "next_word_is_production_eligible": true
+          },
+          "focus_start": 260.6,
+          "focus_end": 261.56,
+          "clip": {
+            "audio_path": "audio/visual/visual_pause_before_word_0086_0003_261.12s.wav",
+            "source_start": 259.1,
+            "source_end": 263.06,
+            "duration": 3.96,
+            "event_offset_seconds": 2.019999999999982,
+            "sample_rate": 44100,
+            "channels": 2,
+            "sample_count": 174636,
+            "format": "WAV IEEE FLOAT32",
+            "processing": "native rate/channels; decode/float representation only; no DSP",
+            "context_seconds_requested": 1.5,
+            "experimental_stimulus": false
+          }
+        }
+      ]
+    },
+    "punctuation_collisions": {
+      "count": 1,
+      "criteria": "terminal lexical punctuation with suffix cue, or linguistic punctuation at/near pause boundary",
+      "events": [
+        {
+          "word_id": "word_0086_0003",
+          "word": "중결승,",
+          "previous_word": "본선,",
+          "start": 261.12,
+          "reasons": [
+            "linguistic_punctuation_near_pause_marker"
+          ],
+          "visual": {
+            "color": "#D4E9DC",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": "…"
+          },
+          "rendered_boundary_preview": "본선, … 중결승,",
+          "transcript_changed": false
+        }
+      ]
+    },
+    "debug_clip_coverage": {
+      "duration": 45.06000000000006,
+      "total_entries": 91,
+      "cues": {
+        "extension": 2,
+        "emphasis": 0,
+        "pause_before": 0
+      },
+      "valid_f0": 39,
+      "lowest_f0": 116.82515679398088,
+      "highest_f0": 341.1017974699996,
+      "low_f0_below_full_median": 20,
+      "high_f0_above_full_median": 19,
+      "font_weights": {
+        "300": 31,
+        "700": 18,
+        "500": 41,
+        "900": 1
+      },
+      "definition": "low/high mean below/above full median; exact endpoints are not required",
+      "replaced": false,
+      "experimental_stimulus": false
+    }
+  },
+  "F_recommendations": [
+    {
+      "classification": "no action needed",
+      "finding": "Null F0 maps to white; semantic and raw data remain separate.",
+      "implemented": false
+    },
+    {
+      "classification": "validate manually",
+      "finding": "Listen to all emphasis, representative extension, global gaps, and missing-F0/volume examples.",
+      "implemented": false
+    },
+    {
+      "classification": "parameter/design issue for later milestone",
+      "finding": "Cross-segment gap omission is documented behavior, not established corruption; assess pause semantics before proposing changes.",
+      "implemented": false
+    },
+    {
+      "classification": "parameter/design issue for later milestone",
+      "finding": "Equal-range versus quartile counts are diagnostic comparisons; no production bin or threshold change is justified by counts alone.",
+      "implemented": false
+    },
+    {
+      "classification": "expected limitation of word-level prototype",
+      "finding": "Word-average syllable duration, word-wise F0 frames, and segment fallbacks limit interpretation.",
+      "implemented": false
+    }
+  ],
+  "stored_rule_consistency": {
+    "entries_checked": 1629,
+    "label_discrepancy_ids": [],
+    "visual_discrepancy_ids": [],
+    "method": "existing pure detectors/mappers with stored thresholds and stored mapping constants; no writes, retuning, or extraction",
+    "interpretation": "discrepancies require investigation; no bug or parameter correction is automatically inferred"
+  },
+  "objective_software_bug_found": false,
+  "production_behavior_changed": false,
+  "optional_validation_compilation": {
+    "created": false,
+    "reason": "Category-indexed event clips provide all channels directly; a concatenated recording would duplicate them and obscure context."
+  },
+  "source_timeline": "speech_full_timeline.json",
+  "source_timeline_sha256": "96ebe4739b4c71d2ccfd6ac5c692eb8001d0b01761edb9c19a1d320e8598dd20",
+  "source_audio_sha256": "22813dffd18136a5c5cbd1e38f71d014a73e1c9b0a0ec475f6e0b1fc1153b4bd",
+  "dataset_id": "a6b74c31dc43bea22c0eb822ab953863fbfaf615e30fb417388e282327ef507e",
+  "generated_at": "2026-10-06T11:30:18.042063+00:00",
+  "protected_inputs_unchanged": true,
+  "listening_audio": {
+    "clip_count": 128,
+    "decode_passes": 1,
+    "sample_rate": 44100,
+    "channels": 2,
+    "source_container": "mp3",
+    "native_samples_preserved": true,
+    "features_recomputed": false
+  }
+}

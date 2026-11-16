@@ -1,0 +1,1618 @@
+{
+  "source_timeline": "speech_full_timeline.json",
+  "source_timeline_sha256": "4218025a4d8ab65b2d1217b4073d5a65708abcd392e2810822587488568cf42b",
+  "source_audio": "speech_full.wav",
+  "source_audio_sha256": "22813dffd18136a5c5cbd1e38f71d014a73e1c9b0a0ec475f6e0b1fc1153b4bd",
+  "dataset_id": "5554f1e5c72d7d6669568cc3225a8cf4469465ba4e605ca48dd95fcebd725079",
+  "generated_at": "2026-10-06T12:05:48.046417+00:00",
+  "A_timing": {
+    "old_semantics": "segment_words: first word 0; later max(0, original start - previous corrected end); segment fallback null",
+    "new_semantics": {
+      "gap_semantics": "global_chronological_adjacency",
+      "raw_gap_field": "word.pause_before",
+      "analysis_order": [
+        "start",
+        "end",
+        "id"
+      ],
+      "epsilon_seconds": 1e-06,
+      "first_gap": null,
+      "overlap_policy": "gap zero; overlap_before positive for signed gap < -epsilon",
+      "epsilon_roundoff": "relative tolerance 1e-9 at the epsilon boundary only",
+      "fallback_policy": "reliable segment bounds participate as coarse spoken intervals; no internal word gaps; ineligible for style detection",
+      "segments": "caption organization only; stored hierarchy is not reordered"
+    },
+    "D_space": 0.4599999999999938,
+    "threshold_unchanged": true,
+    "old_pause_count": 1,
+    "new_pause_count": 89,
+    "unchanged_positive_events": [
+      {
+        "id": "word_0086_0003",
+        "word": "중결승,",
+        "start": 261.12,
+        "end": 261.56,
+        "old_gap": 0.5199999999999818,
+        "new_gap": 0.5199999999999818,
+        "old_label": true,
+        "new_label": true,
+        "eligible": true,
+        "threshold_seconds": 0.4599999999999938,
+        "candidate_above_threshold": true,
+        "previous_word": {
+          "id": "word_0086_0002",
+          "text": "본선,",
+          "start": 259.72,
+          "end": 260.6,
+          "segment_id": "seg_0086",
+          "timing_source": "word"
+        },
+        "next_word": {
+          "id": "word_0086_0004",
+          "text": "결승을",
+          "start": 261.68,
+          "end": 262.06,
+          "segment_id": "seg_0086",
+          "timing_source": "word"
+        },
+        "gap_before": 0.5199999999999818,
+        "overlap_before": null,
+        "signed_gap": 0.5199999999999818,
+        "tiny_overlap_clamped": false,
+        "previous_id": "word_0086_0002",
+        "next_id": "word_0086_0004",
+        "segment_boundary": false,
+        "timing_available": true
+      }
+    ],
+    "unchanged_label_count": 1541,
+    "removed_events": [],
+    "new_cross_segment_pause_count": 88,
+    "new_candidates_above_threshold": 126,
+    "new_eligible_candidates": 89,
+    "new_final_labels": 89,
+    "interpretation": "Temporal measurement correction; perceptual meaningfulness still requires listening"
+  },
+  "B_legacy_F0": {
+    "valid": 721,
+    "missing": 908,
+    "percentage": 44.26028238182934
+  },
+  "C_continuous_F0": {
+    "valid": 835,
+    "missing": 794,
+    "percentage": 51.2584407612032
+  },
+  "D_comparison": {
+    "summary": {
+      "total": 1629,
+      "legacy_valid": 721,
+      "continuous_valid": 835,
+      "legacy_percentage": 44.26028238182934,
+      "continuous_percentage": 51.2584407612032,
+      "improvement_percentage_points": 6.998158379373849
+    },
+    "availability_counts": {
+      "both_valid": 717,
+      "legacy_only": 4,
+      "continuous_only": 118,
+      "neither": 790
+    },
+    "duration_bins": [
+      {
+        "lower_inclusive": 0,
+        "upper_exclusive": 0.1,
+        "total": 16,
+        "legacy_valid": 2,
+        "continuous_valid": 3,
+        "legacy_percentage": 12.5,
+        "continuous_percentage": 18.75,
+        "improvement_percentage_points": 6.25
+      },
+      {
+        "lower_inclusive": 0.1,
+        "upper_exclusive": 0.2,
+        "total": 208,
+        "legacy_valid": 49,
+        "continuous_valid": 66,
+        "legacy_percentage": 23.557692307692307,
+        "continuous_percentage": 31.73076923076923,
+        "improvement_percentage_points": 8.173076923076923
+      },
+      {
+        "lower_inclusive": 0.2,
+        "upper_exclusive": 0.3,
+        "total": 293,
+        "legacy_valid": 75,
+        "continuous_valid": 105,
+        "legacy_percentage": 25.597269624573375,
+        "continuous_percentage": 35.83617747440273,
+        "improvement_percentage_points": 10.238907849829351
+      },
+      {
+        "lower_inclusive": 0.3,
+        "upper_exclusive": 0.5,
+        "total": 457,
+        "legacy_valid": 227,
+        "continuous_valid": 256,
+        "legacy_percentage": 49.671772428884026,
+        "continuous_percentage": 56.01750547045952,
+        "improvement_percentage_points": 6.3457330415754925
+      },
+      {
+        "lower_inclusive": 0.5,
+        "upper_exclusive": 1,
+        "total": 510,
+        "legacy_valid": 301,
+        "continuous_valid": 332,
+        "legacy_percentage": 59.01960784313726,
+        "continuous_percentage": 65.09803921568627,
+        "improvement_percentage_points": 6.078431372549019
+      },
+      {
+        "lower_inclusive": 1,
+        "upper_exclusive": null,
+        "total": 145,
+        "legacy_valid": 67,
+        "continuous_valid": 73,
+        "legacy_percentage": 46.206896551724135,
+        "continuous_percentage": 50.3448275862069,
+        "improvement_percentage_points": 4.137931034482759
+      }
+    ],
+    "rms_quartile_edges": [
+      0.03056025307316603,
+      0.04354448548556751,
+      0.05761100526973704
+    ],
+    "rms_bins": [
+      {
+        "quartile": 1,
+        "total": 396,
+        "legacy_valid": 95,
+        "continuous_valid": 119,
+        "legacy_percentage": 23.98989898989899,
+        "continuous_percentage": 30.05050505050505,
+        "improvement_percentage_points": 6.0606060606060606
+      },
+      {
+        "quartile": 2,
+        "total": 396,
+        "legacy_valid": 178,
+        "continuous_valid": 204,
+        "legacy_percentage": 44.94949494949495,
+        "continuous_percentage": 51.515151515151516,
+        "improvement_percentage_points": 6.565656565656567
+      },
+      {
+        "quartile": 3,
+        "total": 396,
+        "legacy_valid": 210,
+        "continuous_valid": 244,
+        "legacy_percentage": 53.03030303030303,
+        "continuous_percentage": 61.61616161616161,
+        "improvement_percentage_points": 8.585858585858585
+      },
+      {
+        "quartile": 4,
+        "total": 397,
+        "legacy_valid": 238,
+        "continuous_valid": 268,
+        "legacy_percentage": 59.949622166246854,
+        "continuous_percentage": 67.50629722921914,
+        "improvement_percentage_points": 7.5566750629722925
+      },
+      {
+        "quartile": "missing_RMS",
+        "total": 44,
+        "legacy_valid": 0,
+        "continuous_valid": 0,
+        "legacy_percentage": 0.0,
+        "continuous_percentage": 0.0,
+        "improvement_percentage_points": 0.0
+      }
+    ],
+    "voiced_support": {
+      "legacy": {
+        "1": 107,
+        "2": 98,
+        "3": 516
+      },
+      "continuous": {
+        "1": 110,
+        "2": 118,
+        "3": 607
+      }
+    },
+    "absolute_difference_hz": {
+      "count": 717,
+      "method": "linear",
+      "quantiles": {
+        "0.5": 0.0,
+        "0.9": 3.0315370180332817
+      }
+    },
+    "voiced_support_labels": {
+      "1": "one frame",
+      "2": "two frames",
+      "3": "three or more frames"
+    },
+    "relative_difference_percent": {
+      "count": 717,
+      "method": "linear",
+      "quantiles": {
+        "0.5": 0.0,
+        "0.9": 1.1619440301922546
+      }
+    },
+    "relative_difference_denominator": "legacy F0",
+    "quality": {
+      "legacy": {
+        "boundary_count": 0,
+        "boundary_percentage_valid": 0.0,
+        "boundary_ids": [],
+        "large_jump_count": 39,
+        "large_jump_percentage_pairs": 5.416666666666667,
+        "jump_events": [
+          {
+            "previous_id": "word_0004_0005",
+            "id": "word_0005_0004",
+            "semitones": 13.100000000000005
+          },
+          {
+            "previous_id": "word_0008_0007",
+            "id": "word_0011_0001",
+            "semitones": 15.250072202730932
+          },
+          {
+            "previous_id": "word_0011_0001",
+            "id": "word_0012_0002",
+            "semitones": 16.000000000000004
+          },
+          {
+            "previous_id": "word_0014_0004",
+            "id": "word_0015_0002",
+            "semitones": 14.050361007632226
+          },
+          {
+            "previous_id": "word_0027_0008",
+            "id": "word_0028_0001",
+            "semitones": 16.900000000000002
+          },
+          {
+            "previous_id": "word_0028_0001",
+            "id": "word_0028_0003",
+            "semitones": 19.100000000000005
+          },
+          {
+            "previous_id": "word_0028_0003",
+            "id": "word_0028_0004",
+            "semitones": 13.5
+          },
+          {
+            "previous_id": "word_0034_0003",
+            "id": "word_0034_0004",
+            "semitones": 15.749927797269066
+          },
+          {
+            "previous_id": "word_0036_0003",
+            "id": "word_0036_0006",
+            "semitones": 12.299999999999999
+          },
+          {
+            "previous_id": "word_0038_0001",
+            "id": "word_0039_0002",
+            "semitones": 21.199999999999996
+          },
+          {
+            "previous_id": "word_0039_0002",
+            "id": "word_0040_0001",
+            "semitones": 17.5
+          },
+          {
+            "previous_id": "word_0042_0005",
+            "id": "word_0043_0001",
+            "semitones": 12.050649817351452
+          },
+          {
+            "previous_id": "word_0051_0006",
+            "id": "word_0054_0002",
+            "semitones": 14.899999999999999
+          },
+          {
+            "previous_id": "word_0060_0001",
+            "id": "word_0060_0002",
+            "semitones": 13.250072202730934
+          },
+          {
+            "previous_id": "word_0060_0002",
+            "id": "word_0061_0001",
+            "semitones": 12.900288809719228
+          },
+          {
+            "previous_id": "word_0069_0002",
+            "id": "word_0069_0005",
+            "semitones": 12.1
+          },
+          {
+            "previous_id": "word_0074_0002",
+            "id": "word_0075_0002",
+            "semitones": 12.849927797269071
+          },
+          {
+            "previous_id": "word_0106_0001",
+            "id": "word_0106_0002",
+            "semitones": 14.399999999999999
+          },
+          {
+            "previous_id": "word_0108_0003",
+            "id": "word_0108_0005",
+            "semitones": 12.64992779726907
+          },
+          {
+            "previous_id": "word_0110_0005",
+            "id": "word_0111_0001",
+            "semitones": 14.04992779726907
+          },
+          {
+            "previous_id": "word_0116_0002",
+            "id": "word_0116_0003",
+            "semitones": 12.399999999999999
+          },
+          {
+            "previous_id": "word_0121_0008",
+            "id": "word_0122_0002",
+            "semitones": 15.499999999999996
+          },
+          {
+            "previous_id": "word_0135_0005",
+            "id": "word_0136_0002",
+            "semitones": 19.050072202730934
+          },
+          {
+            "previous_id": "word_0158_0003",
+            "id": "word_0159_0002",
+            "semitones": 14.499999999999996
+          },
+          {
+            "previous_id": "word_0184_0005",
+            "id": "word_0185_0001",
+            "semitones": 13.549927797269067
+          },
+          {
+            "previous_id": "word_0187_0001",
+            "id": "word_0188_0002",
+            "semitones": 18.099999999999998
+          },
+          {
+            "previous_id": "word_0188_0002",
+            "id": "word_0189_0002",
+            "semitones": 15.955847770885349
+          },
+          {
+            "previous_id": "word_0221_0001",
+            "id": "word_0221_0002",
+            "semitones": 12.150072202730929
+          },
+          {
+            "previous_id": "word_0221_0003",
+            "id": "word_0222_0001",
+            "semitones": 16.55007220273093
+          },
+          {
+            "previous_id": "word_0287_0001",
+            "id": "word_0287_0002",
+            "semitones": 14.600000000000001
+          },
+          {
+            "previous_id": "word_0294_0001",
+            "id": "word_0295_0001",
+            "semitones": 12.04992779726907
+          },
+          {
+            "previous_id": "word_0299_0003",
+            "id": "word_0300_0001",
+            "semitones": 14.0
+          },
+          {
+            "previous_id": "word_0305_0001",
+            "id": "word_0305_0005",
+            "semitones": 14.399999999999997
+          },
+          {
+            "previous_id": "word_0307_0001",
+            "id": "word_0308_0004",
+            "semitones": 12.699999999999998
+          },
+          {
+            "previous_id": "word_0367_0002",
+            "id": "word_0368_0004",
+            "semitones": 14.600000000000001
+          },
+          {
+            "previous_id": "word_0391_0004",
+            "id": "word_0395_0001",
+            "semitones": 14.0
+          },
+          {
+            "previous_id": "word_0395_0001",
+            "id": "word_0395_0004",
+            "semitones": 12.499999999999998
+          },
+          {
+            "previous_id": "word_0415_0001",
+            "id": "word_0416_0002",
+            "semitones": 12.8
+          },
+          {
+            "previous_id": "word_0437_0002",
+            "id": "word_0438_0001",
+            "semitones": 12.700000000000003
+          }
+        ],
+        "low_RMS_valid_count": 95,
+        "zero_RMS_valid_count": 0,
+        "interpretation": "Diagnostic flags, not semantic errors; jumps measured between successive available word estimates, including intervening missing words"
+      },
+      "continuous": {
+        "boundary_count": 0,
+        "boundary_percentage_valid": 0.0,
+        "boundary_ids": [],
+        "large_jump_count": 38,
+        "large_jump_percentage_pairs": 4.556354916067146,
+        "jump_events": [
+          {
+            "previous_id": "word_0008_0007",
+            "id": "word_0011_0001",
+            "semitones": 15.250072202730932
+          },
+          {
+            "previous_id": "word_0011_0002",
+            "id": "word_0012_0002",
+            "semitones": 17.000000000000004
+          },
+          {
+            "previous_id": "word_0014_0004",
+            "id": "word_0015_0002",
+            "semitones": 14.250072202730935
+          },
+          {
+            "previous_id": "word_0027_0008",
+            "id": "word_0028_0001",
+            "semitones": 16.600288809719224
+          },
+          {
+            "previous_id": "word_0028_0001",
+            "id": "word_0028_0003",
+            "semitones": 18.800288809719223
+          },
+          {
+            "previous_id": "word_0028_0003",
+            "id": "word_0028_0004",
+            "semitones": 13.5
+          },
+          {
+            "previous_id": "word_0034_0003",
+            "id": "word_0034_0004",
+            "semitones": 15.699999999999998
+          },
+          {
+            "previous_id": "word_0036_0003",
+            "id": "word_0036_0006",
+            "semitones": 12.299999999999999
+          },
+          {
+            "previous_id": "word_0051_0006",
+            "id": "word_0054_0002",
+            "semitones": 14.899999999999999
+          },
+          {
+            "previous_id": "word_0060_0001",
+            "id": "word_0060_0002",
+            "semitones": 13.250072202730934
+          },
+          {
+            "previous_id": "word_0060_0002",
+            "id": "word_0061_0001",
+            "semitones": 12.900288809719228
+          },
+          {
+            "previous_id": "word_0069_0002",
+            "id": "word_0069_0005",
+            "semitones": 12.1
+          },
+          {
+            "previous_id": "word_0074_0002",
+            "id": "word_0075_0002",
+            "semitones": 12.849927797269071
+          },
+          {
+            "previous_id": "word_0106_0001",
+            "id": "word_0106_0002",
+            "semitones": 14.399999999999999
+          },
+          {
+            "previous_id": "word_0108_0003",
+            "id": "word_0108_0005",
+            "semitones": 12.64992779726907
+          },
+          {
+            "previous_id": "word_0110_0005",
+            "id": "word_0111_0001",
+            "semitones": 14.04992779726907
+          },
+          {
+            "previous_id": "word_0116_0002",
+            "id": "word_0116_0003",
+            "semitones": 12.399999999999999
+          },
+          {
+            "previous_id": "word_0121_0008",
+            "id": "word_0122_0002",
+            "semitones": 15.09537942987929
+          },
+          {
+            "previous_id": "word_0135_0005",
+            "id": "word_0136_0002",
+            "semitones": 18.950072202730937
+          },
+          {
+            "previous_id": "word_0149_0004",
+            "id": "word_0150_0001",
+            "semitones": 15.399999999999999
+          },
+          {
+            "previous_id": "word_0158_0003",
+            "id": "word_0159_0001",
+            "semitones": 14.599999999999996
+          },
+          {
+            "previous_id": "word_0184_0005",
+            "id": "word_0185_0001",
+            "semitones": 13.549927797269067
+          },
+          {
+            "previous_id": "word_0187_0001",
+            "id": "word_0188_0002",
+            "semitones": 18.099999999999998
+          },
+          {
+            "previous_id": "word_0188_0002",
+            "id": "word_0189_0002",
+            "semitones": 15.45007220273094
+          },
+          {
+            "previous_id": "word_0221_0003",
+            "id": "word_0222_0001",
+            "semitones": 12.030608270993168
+          },
+          {
+            "previous_id": "word_0226_0001",
+            "id": "word_0226_0002",
+            "semitones": 12.400000000000004
+          },
+          {
+            "previous_id": "word_0287_0001",
+            "id": "word_0287_0002",
+            "semitones": 14.550072202730934
+          },
+          {
+            "previous_id": "word_0294_0001",
+            "id": "word_0295_0001",
+            "semitones": 12.04992779726907
+          },
+          {
+            "previous_id": "word_0299_0003",
+            "id": "word_0300_0001",
+            "semitones": 14.0
+          },
+          {
+            "previous_id": "word_0305_0001",
+            "id": "word_0305_0005",
+            "semitones": 14.35007220273093
+          },
+          {
+            "previous_id": "word_0307_0001",
+            "id": "word_0308_0004",
+            "semitones": 13.001155219605502
+          },
+          {
+            "previous_id": "word_0367_0002",
+            "id": "word_0368_0001",
+            "semitones": 13.3
+          },
+          {
+            "previous_id": "word_0391_0004",
+            "id": "word_0395_0001",
+            "semitones": 14.0
+          },
+          {
+            "previous_id": "word_0395_0001",
+            "id": "word_0395_0004",
+            "semitones": 12.499999999999998
+          },
+          {
+            "previous_id": "word_0415_0001",
+            "id": "word_0416_0002",
+            "semitones": 12.8
+          },
+          {
+            "previous_id": "word_0437_0002",
+            "id": "word_0438_0001",
+            "semitones": 12.700000000000003
+          },
+          {
+            "previous_id": "word_0444_0003",
+            "id": "word_0445_0001",
+            "semitones": 17.099999999999998
+          },
+          {
+            "previous_id": "word_0448_0004",
+            "id": "word_0450_0002",
+            "semitones": 12.04992779726907
+          }
+        ],
+        "low_RMS_valid_count": 119,
+        "zero_RMS_valid_count": 0,
+        "interpretation": "Diagnostic flags, not semantic errors; jumps measured between successive available word estimates, including intervening missing words"
+      }
+    },
+    "track_metadata": {
+      "aggregation": "frame center belongs to [start,end); median reliable voiced F0",
+      "backend_version": "0.11.0",
+      "beta_parameters": [
+        2,
+        18
+      ],
+      "boltzmann_parameter": 2.0,
+      "center": false,
+      "fmax_hz": 600.0,
+      "fmin_hz": 65.0,
+      "frame_count": 102703,
+      "frame_size": 1024,
+      "hop_size": 160,
+      "max_transition_rate": 35.92,
+      "mode": "continuous",
+      "n_thresholds": 100,
+      "no_trough_prob": 0.01,
+      "npz_arrays": "timestamps float64, f0_hz (NaN unavailable), probabilities, voiced boolean reliability mask, frame_rms",
+      "padding_seconds": 0,
+      "pitch_backend": "librosa_pyin",
+      "reliability": "pYIN voiced AND finite in bounds AND probability >= configured minimum AND frame RMS > silence_rms",
+      "resolution": 0.1,
+      "sample_count": 16433412,
+      "sample_rate": 16000,
+      "silence_rms": 0.0,
+      "source_audio": "speech_full.wav",
+      "source_audio_sha256": "22813dffd18136a5c5cbd1e38f71d014a73e1c9b0a0ec475f6e0b1fc1153b4bd",
+      "source_channels": 2,
+      "source_sample_rate": 44100,
+      "switch_prob": 0.01,
+      "timestamp_convention": "source seconds; (frame_start_sample + frame_size/2) / sample_rate",
+      "tracker_calls": 1,
+      "voiced_probability_min": 0.5,
+      "waveform_sha256": "895feafda4f734b79ac4364e1ff0b6a36dd07752d021e51e93ed5f8bc175d544"
+    }
+  },
+  "E_migration": {
+    "production_mode_before": "isolated",
+    "production_mode_after": "isolated",
+    "recommended_mode": "technically recommended pending listening validation",
+    "migration_occurred": false,
+    "predefined_criteria": {
+      "material_coverage_improvement_percentage_points": 5.0,
+      "short_medium_max_seconds": 0.5,
+      "short_medium_improvement_percentage_points": 5.0,
+      "boundary_margin_relative": 0.02,
+      "maximum_boundary_rate_increase_percentage_points": 2.0,
+      "large_disagreement_relative_percent": 25.0,
+      "close_agreement_relative_percent": 5.0,
+      "implausible_jump_semitones": 12.0,
+      "maximum_jump_rate_increase_percentage_points": 5.0,
+      "synthetic_relative_tolerance": 0.02,
+      "human_listening_required": true,
+      "strict_interval_padding_seconds": 0.0,
+      "review_examples_per_group": 5
+    },
+    "criteria_evaluation": {
+      "material_coverage": true,
+      "short_medium_coverage": true,
+      "no_large_boundary_increase": true,
+      "no_large_jump_rate_increase": true,
+      "synthetic_accuracy": true,
+      "deterministic_aggregation": true,
+      "reusable_track": true,
+      "human_listening": "pending; no human judgments supplied"
+    },
+    "short_medium_gain_percentage_points": 7.905544147843943,
+    "reason": "Listening judgments unavailable; coverage alone cannot justify migration. Production F0, pitch statistics, colors and emphasis preserved."
+  },
+  "F_RMS_applause": {
+    "top_30": [
+      {
+        "id": "word_0228_0002",
+        "word": "you",
+        "start": 554.46,
+        "end": 554.6,
+        "rms": 0.12329573070605578,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "Will you just follow the trace",
+        "recording_relative_seconds": 554.46,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0162_0002",
+        "word": "이런",
+        "start": 444.06,
+        "end": 444.28,
+        "rms": 0.1232476748436298,
+        "font_weight": 900,
+        "f0_hz": 295.23115155842805,
+        "segment_text": "뭐 이런 것들이 다 있어요",
+        "recording_relative_seconds": 444.06,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0138_0002",
+        "word": "사람이",
+        "start": 396.36,
+        "end": 396.5,
+        "rms": 0.12077262521137029,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "이 사람이 막 얘기하고 있으면",
+        "recording_relative_seconds": 396.36,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0226_0002",
+        "word": "일기를",
+        "start": 551.7,
+        "end": 551.98,
+        "rms": 0.1147584255896952,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "이 일기를 우연찮게 봤는데",
+        "recording_relative_seconds": 551.7,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0054_0001",
+        "word": "저희",
+        "start": 179.6,
+        "end": 179.78,
+        "rms": 0.11162490219496227,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "저희 회사 플리토에서 하는 일은",
+        "recording_relative_seconds": 179.6,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0004_0002",
+        "word": "are",
+        "start": 25.48,
+        "end": 25.72,
+        "rms": 0.10638086469283485,
+        "font_weight": 900,
+        "f0_hz": 261.5061646776419,
+        "segment_text": "We are the future makers",
+        "recording_relative_seconds": 25.48,
+        "intersects_first_60_seconds": true,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0104_0005",
+        "word": "개를",
+        "start": 310.14,
+        "end": 310.28,
+        "rms": 0.10508155287789343,
+        "font_weight": 900,
+        "f0_hz": 249.6969657132611,
+        "segment_text": "저도 당시에 TV를 두 개를 켜놓고",
+        "recording_relative_seconds": 310.14,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0292_0002",
+        "word": "때",
+        "start": 660.62,
+        "end": 660.76,
+        "rms": 0.10401313766242881,
+        "font_weight": 900,
+        "f0_hz": 302.13185260903833,
+        "segment_text": "이 때",
+        "recording_relative_seconds": 660.62,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0368_0003",
+        "word": "이",
+        "start": 784.12,
+        "end": 784.28,
+        "rms": 0.10320460175538168,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "그리고 또 이 물방울도",
+        "recording_relative_seconds": 784.12,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0043_0002",
+        "word": "여기에",
+        "start": 152.54,
+        "end": 152.9,
+        "rms": 0.10060674181365782,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "지금 여기에 약 80개의 문장이 있는데요",
+        "recording_relative_seconds": 152.54,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0205_0001",
+        "word": "계속",
+        "start": 515.44,
+        "end": 515.7,
+        "rms": 0.0968226756453413,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "계속 밥을 사줬습니다",
+        "recording_relative_seconds": 515.44,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0402_0005",
+        "word": "열심히",
+        "start": 845.12,
+        "end": 845.36,
+        "rms": 0.09666675542917573,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "저희가 저희 꿈을 향해 열심히",
+        "recording_relative_seconds": 845.12,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0024_0003",
+        "word": "해야",
+        "start": 100.72,
+        "end": 100.88,
+        "rms": 0.09586938082438264,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "그리고 어떻게 해야 될까요?",
+        "recording_relative_seconds": 100.72,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0272_0002",
+        "word": "제가",
+        "start": 624.24,
+        "end": 624.6,
+        "rms": 0.09340955152652704,
+        "font_weight": 900,
+        "f0_hz": 266.0772119191614,
+        "segment_text": "그리고 제가 말한",
+        "recording_relative_seconds": 624.24,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0099_0003",
+        "word": "나이",
+        "start": 291.3,
+        "end": 291.52,
+        "rms": 0.09304983451287731,
+        "font_weight": 900,
+        "f0_hz": 285.17449472060275,
+        "segment_text": "그리고 제 나이 또래가 다 본",
+        "recording_relative_seconds": 291.3,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0154_0005",
+        "word": "먼저",
+        "start": 428.36,
+        "end": 428.6,
+        "rms": 0.09261574228139405,
+        "font_weight": 700,
+        "f0_hz": 254.06159179290393,
+        "segment_text": "창업을 준비할 때 제일 먼저 하는 일이",
+        "recording_relative_seconds": 428.36,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0295_0002",
+        "word": "살짝",
+        "start": 665.04,
+        "end": 665.26,
+        "rms": 0.091885074841362,
+        "font_weight": 700,
+        "f0_hz": null,
+        "segment_text": "눈물 살짝 보이는데",
+        "recording_relative_seconds": 665.04,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0180_0003",
+        "word": "인정받아야",
+        "start": 479.72,
+        "end": 480.3,
+        "rms": 0.09144124702600173,
+        "font_weight": 700,
+        "f0_hz": 231.63366671648822,
+        "segment_text": "그럼 이제 인정받아야 되잖아요",
+        "recording_relative_seconds": 479.72,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0175_0002",
+        "word": "뭐라고",
+        "start": 470.92,
+        "end": 471.18,
+        "rms": 0.09083072447376264,
+        "font_weight": 700,
+        "f0_hz": null,
+        "segment_text": "친구들이 뭐라고 그러겠어요",
+        "recording_relative_seconds": 470.92,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0154_0006",
+        "word": "하는",
+        "start": 428.6,
+        "end": 428.76,
+        "rms": 0.09055516899210982,
+        "font_weight": 700,
+        "f0_hz": null,
+        "segment_text": "창업을 준비할 때 제일 먼저 하는 일이",
+        "recording_relative_seconds": 428.6,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0136_0004",
+        "word": "모여있는",
+        "start": 392.2,
+        "end": 392.66,
+        "rms": 0.0903289538940648,
+        "font_weight": 700,
+        "f0_hz": 218.0034510604891,
+        "segment_text": "그래서 창업한 사람들끼리 모여있는",
+        "recording_relative_seconds": 392.2,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0147_0002",
+        "word": "되는",
+        "start": 413.12,
+        "end": 413.34,
+        "rms": 0.0900479161358264,
+        "font_weight": 700,
+        "f0_hz": 207.55758045272898,
+        "segment_text": "안 되는 사람도 나오게 됩니다",
+        "recording_relative_seconds": 413.12,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0159_0002",
+        "word": "명암에는",
+        "start": 439.04,
+        "end": 439.46,
+        "rms": 0.09000501028971056,
+        "font_weight": 700,
+        "f0_hz": 267.61858152730787,
+        "segment_text": "그 명암에는 그것만 있는 게 아닙니다",
+        "recording_relative_seconds": 439.04,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0428_0001",
+        "word": "끊임없이",
+        "start": 894.83,
+        "end": 895.31,
+        "rms": 0.08955993627596533,
+        "font_weight": 700,
+        "f0_hz": 341.0961071537367,
+        "segment_text": "끊임없이 비웃습니다",
+        "recording_relative_seconds": 894.83,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0140_0006",
+        "word": "해야",
+        "start": 400.86,
+        "end": 401.04,
+        "rms": 0.08920732105794918,
+        "font_weight": 700,
+        "f0_hz": null,
+        "segment_text": "이 사람 끝나고 무슨 얘기를 해야 되지?",
+        "recording_relative_seconds": 400.86,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0192_0003",
+        "word": "많이",
+        "start": 499.7,
+        "end": 499.84,
+        "rms": 0.08853638629279069,
+        "font_weight": 700,
+        "f0_hz": 213.63948179230545,
+        "segment_text": "너무 겁이 많이 났습니다",
+        "recording_relative_seconds": 499.7,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0462_0002",
+        "word": "여기에",
+        "start": 962.73,
+        "end": 963.07,
+        "rms": 0.08843018448870868,
+        "font_weight": 700,
+        "f0_hz": null,
+        "segment_text": "아마 여기에 창업을 준비하시거나",
+        "recording_relative_seconds": 962.73,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0198_0002",
+        "word": "이런",
+        "start": 506.88,
+        "end": 507.08,
+        "rms": 0.08806824767203969,
+        "font_weight": 700,
+        "f0_hz": null,
+        "segment_text": "나 이런 이런 아이템 있어",
+        "recording_relative_seconds": 506.88,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0021_0002",
+        "word": "이런",
+        "start": 87.42,
+        "end": 87.8,
+        "rms": 0.08783985980719636,
+        "font_weight": 700,
+        "f0_hz": 275.4604045334168,
+        "segment_text": "그리고 이런 자료를 주십니다",
+        "recording_relative_seconds": 87.42,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0220_0002",
+        "word": "일기를",
+        "start": 537.64,
+        "end": 538.12,
+        "rms": 0.08751048921464688,
+        "font_weight": 700,
+        "f0_hz": null,
+        "segment_text": "그 일기를",
+        "recording_relative_seconds": 537.64,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      }
+    ],
+    "weight_900_events": [
+      {
+        "id": "word_0228_0002",
+        "word": "you",
+        "start": 554.46,
+        "end": 554.6,
+        "rms": 0.12329573070605578,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "Will you just follow the trace",
+        "recording_relative_seconds": 554.46,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0162_0002",
+        "word": "이런",
+        "start": 444.06,
+        "end": 444.28,
+        "rms": 0.1232476748436298,
+        "font_weight": 900,
+        "f0_hz": 295.23115155842805,
+        "segment_text": "뭐 이런 것들이 다 있어요",
+        "recording_relative_seconds": 444.06,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0138_0002",
+        "word": "사람이",
+        "start": 396.36,
+        "end": 396.5,
+        "rms": 0.12077262521137029,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "이 사람이 막 얘기하고 있으면",
+        "recording_relative_seconds": 396.36,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0226_0002",
+        "word": "일기를",
+        "start": 551.7,
+        "end": 551.98,
+        "rms": 0.1147584255896952,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "이 일기를 우연찮게 봤는데",
+        "recording_relative_seconds": 551.7,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0054_0001",
+        "word": "저희",
+        "start": 179.6,
+        "end": 179.78,
+        "rms": 0.11162490219496227,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "저희 회사 플리토에서 하는 일은",
+        "recording_relative_seconds": 179.6,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0004_0002",
+        "word": "are",
+        "start": 25.48,
+        "end": 25.72,
+        "rms": 0.10638086469283485,
+        "font_weight": 900,
+        "f0_hz": 261.5061646776419,
+        "segment_text": "We are the future makers",
+        "recording_relative_seconds": 25.48,
+        "intersects_first_60_seconds": true,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0104_0005",
+        "word": "개를",
+        "start": 310.14,
+        "end": 310.28,
+        "rms": 0.10508155287789343,
+        "font_weight": 900,
+        "f0_hz": 249.6969657132611,
+        "segment_text": "저도 당시에 TV를 두 개를 켜놓고",
+        "recording_relative_seconds": 310.14,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0292_0002",
+        "word": "때",
+        "start": 660.62,
+        "end": 660.76,
+        "rms": 0.10401313766242881,
+        "font_weight": 900,
+        "f0_hz": 302.13185260903833,
+        "segment_text": "이 때",
+        "recording_relative_seconds": 660.62,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0368_0003",
+        "word": "이",
+        "start": 784.12,
+        "end": 784.28,
+        "rms": 0.10320460175538168,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "그리고 또 이 물방울도",
+        "recording_relative_seconds": 784.12,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0043_0002",
+        "word": "여기에",
+        "start": 152.54,
+        "end": 152.9,
+        "rms": 0.10060674181365782,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "지금 여기에 약 80개의 문장이 있는데요",
+        "recording_relative_seconds": 152.54,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0205_0001",
+        "word": "계속",
+        "start": 515.44,
+        "end": 515.7,
+        "rms": 0.0968226756453413,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "계속 밥을 사줬습니다",
+        "recording_relative_seconds": 515.44,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0402_0005",
+        "word": "열심히",
+        "start": 845.12,
+        "end": 845.36,
+        "rms": 0.09666675542917573,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "저희가 저희 꿈을 향해 열심히",
+        "recording_relative_seconds": 845.12,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0024_0003",
+        "word": "해야",
+        "start": 100.72,
+        "end": 100.88,
+        "rms": 0.09586938082438264,
+        "font_weight": 900,
+        "f0_hz": null,
+        "segment_text": "그리고 어떻게 해야 될까요?",
+        "recording_relative_seconds": 100.72,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0272_0002",
+        "word": "제가",
+        "start": 624.24,
+        "end": 624.6,
+        "rms": 0.09340955152652704,
+        "font_weight": 900,
+        "f0_hz": 266.0772119191614,
+        "segment_text": "그리고 제가 말한",
+        "recording_relative_seconds": 624.24,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      },
+      {
+        "id": "word_0099_0003",
+        "word": "나이",
+        "start": 291.3,
+        "end": 291.52,
+        "rms": 0.09304983451287731,
+        "font_weight": 900,
+        "f0_hz": 285.17449472060275,
+        "segment_text": "그리고 제 나이 또래가 다 본",
+        "recording_relative_seconds": 291.3,
+        "intersects_first_60_seconds": false,
+        "applause_overlap": "unknown; no supplied manual applause boundaries"
+      }
+    ],
+    "maximum": {
+      "id": "word_0228_0002",
+      "word": "you",
+      "start": 554.46,
+      "end": 554.6,
+      "rms": 0.12329573070605578,
+      "font_weight": 900,
+      "f0_hz": null,
+      "segment_text": "Will you just follow the trace",
+      "recording_relative_seconds": 554.46,
+      "intersects_first_60_seconds": false,
+      "applause_overlap": "unknown; no supplied manual applause boundaries"
+    },
+    "top_30_first_60_count": 1,
+    "weight_900_first_60_count": 1,
+    "maximum_in_first_60": false,
+    "contamination_status": "unresolved; requires manual listening; metadata alone does not establish non-speech energy",
+    "applause_boundaries": null,
+    "RMS_mapping_changed": false,
+    "audio_removed_or_denoised": false
+  },
+  "G_tests": {
+    "python_log": "milestone_5_6_python_tests.txt",
+    "frontend_log": "milestone_5_6_frontend_tests.txt",
+    "passed": true,
+    "python_discovered": 98,
+    "python_skipped": 1,
+    "frontend_passed": 20,
+    "browser_validation": {
+      "status": "Ready: 259 diagnostic events. No judgments are automatic.",
+      "categories": [
+        "new_pauses",
+        "f0_comparison",
+        "rms_top",
+        "emphasis",
+        "extension",
+        "pause",
+        "f0",
+        "rms",
+        "near_threshold",
+        "visual"
+      ],
+      "human_listening": false,
+      "checks": {
+        "new_pauses": "PASS: metrics, native WAV playback and seek",
+        "f0_comparison": "PASS: metrics, native WAV playback and seek",
+        "rms_top": "PASS: metrics, native WAV playback and seek",
+        "production_preview": "PASS: corrected pause marker, synchronized source clock, no second audio",
+        "annotation_export": "PASS: comparison included in actual JSON download; isolated test cache cleared"
+      }
+    },
+    "python_output": ".\\.venv\\Scripts\\python.exe : test_anchors_and_clamping (test_ahn_mapping.MappingTests.test_anchors_and_clamping) ... ok\r\nAt line:2 char:1\r\n+ .\\.venv\\Scripts\\python.exe -m unittest discover -s tests -v > data/va ...\r\n+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : NotSpecified: (test_anchors_an...lamping) ... ok:String) [], RemoteException\r\n    + FullyQualifiedErrorId : NativeCommandError\r\n \r\ntest_degenerate (test_ahn_mapping.MappingTests.test_degenerate) ... ok\r\ntest_interpolation (test_ahn_mapping.MappingTests.test_interpolation) ... ok\r\ntest_invalid (test_ahn_mapping.MappingTests.test_invalid) ... ok\r\ntest_volume (test_ahn_mapping.MappingTests.test_volume) ... ok\r\ntest_bad_word_timing_is_reported_without_losing_text \r\n(test_asr.ASRTests.test_bad_word_timing_is_reported_without_losing_text) ... ok\r\ntest_config_validation (test_asr.ASRTests.test_config_validation) ... ok\r\ntest_invalid_segment_timing_rejected (test_asr.ASRTests.test_invalid_segment_timing_rejected) ... ok\r\ntest_missing_timestamp_attributes_are_reported (test_asr.ASRTests.test_missing_timestamp_attributes_are_reported) ... \r\nok\r\ntest_missing_word_list_retains_segment (test_asr.ASRTests.test_missing_word_list_retains_segment) ... ok\r\ntest_model_load_and_transcribe_exactly_once (test_asr.ASRTests.test_model_load_and_transcribe_exactly_once) ... ok\r\ntest_normalization_preserves_unicode_punctuation_and_timestamps \r\n(test_asr.ASRTests.test_normalization_preserves_unicode_punctuation_and_timestamps) ... ok\r\ntest_audio_loading_stereo_mean_and_resample \r\n(test_audio_features.AudioFeatureTests.test_audio_loading_stereo_mean_and_resample) ... ok\r\ntest_boundary_clipping_warns_and_keeps_canonical_duration \r\n(test_audio_features.AudioFeatureTests.test_boundary_clipping_warns_and_keeps_canonical_duration) ... ok\r\ntest_complete_preprocess_mocked_asr_loads_once_and_roundtrips \r\n(test_audio_features.AudioFeatureTests.test_complete_preprocess_mocked_asr_loads_once_and_roundtrips) ... ok\r\ntest_configuration_rejects_invalid_parameters \r\n(test_audio_features.AudioFeatureTests.test_configuration_rejects_invalid_parameters) ... ok\r\ntest_duration_and_slicing (test_audio_features.AudioFeatureTests.test_duration_and_slicing) ... ok\r\ntest_enrichment_skips_bad_interval_and_preserves_canonical_data \r\n(test_audio_features.AudioFeatureTests.test_enrichment_skips_bad_interval_and_preserves_canonical_data) ... ok\r\ntest_low_amplitude_voiced_signal_is_measured \r\n(test_audio_features.AudioFeatureTests.test_low_amplitude_voiced_signal_is_measured) ... ok\r\ntest_pitch_220_and_440 (test_audio_features.AudioFeatureTests.test_pitch_220_and_440) ... ok\r\ntest_pitch_bounds_and_unvoiced_are_excluded_without_clamping \r\n(test_audio_features.AudioFeatureTests.test_pitch_bounds_and_unvoiced_are_excluded_without_clamping) ... ok\r\ntest_pitch_failure_keeps_rms_and_reports_word_id \r\n(test_audio_features.AudioFeatureTests.test_pitch_failure_keeps_rms_and_reports_word_id) ... ok\r\ntest_rms_silence_constant_sine_and_empty \r\n(test_audio_features.AudioFeatureTests.test_rms_silence_constant_sine_and_empty) ... ok\r\ntest_schema_duration_acoustic_and_future_unit \r\n(test_audio_features.AudioFeatureTests.test_schema_duration_acoustic_and_future_unit) ... ok\r\ntest_silence_noise_and_short_pitch (test_audio_features.AudioFeatureTests.test_silence_noise_and_short_pitch) ... ok\r\ntest_statistics_and_empty_pitch (test_audio_features.AudioFeatureTests.test_statistics_and_empty_pitch) ... ok\r\ntest_debug_outputs_cannot_overwrite_either_authoritative_input \r\n(test_debug_clip.DebugClipTests.test_debug_outputs_cannot_overwrite_either_authoritative_input) ... ok\r\ntest_full_debug_thresholds_and_raw_features_match_without_recalibration \r\n(test_debug_clip.DebugClipTests.test_full_debug_thresholds_and_raw_features_match_without_recalibration) ... ok\r\ntest_generator_artifacts_do_not_mutate_full_analysis \r\n(test_debug_clip.DebugClipTests.test_generator_artifacts_do_not_mutate_full_analysis) ... ok\r\ntest_partial_boundary_words_are_explicitly_omitted \r\n(test_debug_clip.DebugClipTests.test_partial_boundary_words_are_explicitly_omitted) ... ok\r\ntest_selection_deterministic_avoids_edges_and_word_cuts \r\n(test_debug_clip.DebugClipTests.test_selection_deterministic_avoids_edges_and_word_cuts) ... ok\r\ntest_short_recording_and_invalid_duration (test_debug_clip.DebugClipTests.test_short_recording_and_invalid_duration) \r\n... ok\r\ntest_stereo_native_rate_samples_preserved_in_valid_wav \r\n(test_debug_clip.DebugClipTests.test_stereo_native_rate_samples_preserved_in_valid_wav) ... ok\r\ntest_220_hz (test_foundation.ContinuousPitchTests.test_220_hz) ... ok\r\ntest_440_hz (test_foundation.ContinuousPitchTests.test_440_hz) ... ok\r\ntest_continuous_configuration_runs_once_and_preserves_rms \r\n(test_foundation.ContinuousPitchTests.test_continuous_configuration_runs_once_and_preserves_rms) ... [Features] \r\nword_0001_0001: too_short; F0 unavailable\r\nok\r\ntest_exact_half_open_edges_and_unvoiced_exclusion \r\n(test_foundation.ContinuousPitchTests.test_exact_half_open_edges_and_unvoiced_exclusion) ... ok\r\ntest_one_tracker_call_and_mode_validation \r\n(test_foundation.ContinuousPitchTests.test_one_tracker_call_and_mode_validation) ... ok\r\ntest_silence (test_foundation.ContinuousPitchTests.test_silence) ... ok\r\ntest_tone_silence_tone_and_determinism (test_foundation.ContinuousPitchTests.test_tone_silence_tone_and_determinism) \r\n... ok\r\ntest_build_and_pause_cross_segment_regression \r\n(test_foundation.GlobalTimingTests.test_build_and_pause_cross_segment_regression) ... ok\r\ntest_debug_rebase_and_production_immutability \r\n(test_foundation.GlobalTimingTests.test_debug_rebase_and_production_immutability) ... ok\r\ntest_missing_fallback_and_tie_order (test_foundation.GlobalTimingTests.test_missing_fallback_and_tie_order) ... ok\r\ntest_same_cross_segment_zero_positive_and_first \r\n(test_foundation.GlobalTimingTests.test_same_cross_segment_zero_positive_and_first) ... ok\r\ntest_tiny_and_meaningful_overlap (test_foundation.GlobalTimingTests.test_tiny_and_meaningful_overlap) ... ok\r\ntest_duration_is_full_media_not_last_word (test_preprocess.PreprocessTests.test_duration_is_full_media_not_last_word) \r\n... ok\r\ntest_ids_text_neutral_defaults_and_raw_gap \r\n(test_preprocess.PreprocessTests.test_ids_text_neutral_defaults_and_raw_gap) ... ok\r\ntest_input_and_output_errors_before_asr (test_preprocess.PreprocessTests.test_input_and_output_errors_before_asr) ... \r\nok\r\ntest_invalid_segment_timing_rejected (test_preprocess.PreprocessTests.test_invalid_segment_timing_rejected) ... ok\r\ntest_local_model_metadata_does_not_expose_absolute_path \r\n(test_preprocess.PreprocessTests.test_local_model_metadata_does_not_expose_absolute_path) ... ok\r\ntest_missing_invalid_or_overlapping_word_timing_uses_reported_fallback \r\n(test_preprocess.PreprocessTests.test_missing_invalid_or_overlapping_word_timing_uses_reported_fallback) ... ok\r\ntest_missing_words_and_mismatched_punctuation_preserve_segment \r\n(test_preprocess.PreprocessTests.test_missing_words_and_mismatched_punctuation_preserve_segment) ... ok\r\ntest_no_speech_is_explicit_valid_empty_timeline \r\n(test_preprocess.PreprocessTests.test_no_speech_is_explicit_valid_empty_timeline) ... ok\r\ntest_serialization_single_pass_relative_url_and_metadata \r\n(test_preprocess.PreprocessTests.test_serialization_single_pass_relative_url_and_metadata) ... ok\r\ntest_tiny_negative_artifact_clamps_to_zero \r\n(test_preprocess.PreprocessTests.test_tiny_negative_artifact_clamps_to_zero) ... ok\r\ntest_unspaced_and_repeated_whitespace_transcript \r\n(test_preprocess.PreprocessTests.test_unspaced_and_repeated_whitespace_transcript) ... ok\r\ntest_media_ranges_whole_file_head_and_invalid_range \r\n(test_replay_server.ReplayServerTests.test_media_ranges_whole_file_head_and_invalid_range) ... ok\r\ntest_emphasis_strict_conjunction_and_missing_f0 \r\n(test_speech_style.SpeechStyleTests.test_emphasis_strict_conjunction_and_missing_f0) ... ok\r\ntest_extension_strict_conjunction_without_pitch \r\n(test_speech_style.SpeechStyleTests.test_extension_strict_conjunction_without_pitch) ... ok\r\ntest_full_authority_and_empty_populations \r\n(test_speech_style.SpeechStyleTests.test_full_authority_and_empty_populations) ... ok\r\ntest_inconsistent_derived_duration_rejected \r\n(test_speech_style.SpeechStyleTests.test_inconsistent_derived_duration_rejected) ... ok\r\ntest_korean_syllable_count (test_speech_style.SpeechStyleTests.test_korean_syllable_count) ... ok\r\ntest_missing_gap_is_not_fabricated_as_zero \r\n(test_speech_style.SpeechStyleTests.test_missing_gap_is_not_fabricated_as_zero) ... ok\r\ntest_multiple_labels_preserve_raw_features_and_text \r\n(test_speech_style.SpeechStyleTests.test_multiple_labels_preserve_raw_features_and_text) ... ok\r\ntest_pause_strict_comparison_and_missing_gap \r\n(test_speech_style.SpeechStyleTests.test_pause_strict_comparison_and_missing_gap) ... ok\r\ntest_proxy_punctuation_missing_and_mixed_pronunciation \r\n(test_speech_style.SpeechStyleTests.test_proxy_punctuation_missing_and_mixed_pronunciation) ... ok\r\ntest_thresholds_quantile_null_empty_fixed_and_determinism \r\n(test_speech_style.SpeechStyleTests.test_thresholds_quantile_null_empty_fixed_and_determinism) ... ok\r\ntest_real_korean_audio_to_valid_word_timeline \r\n(test_stt_integration.RealSTTIntegrationTests.test_real_korean_audio_to_valid_word_timeline) ... skipped 'No real \r\nKorean audio provided; model integration is opt-in'\r\ntest_bounds (test_timeline_schema.SchemaTests.test_bounds) ... ok\r\ntest_invalid_timing (test_timeline_schema.SchemaTests.test_invalid_timing) ... ok\r\ntest_malformed (test_timeline_schema.SchemaTests.test_malformed) ... ok\r\ntest_optional_units (test_timeline_schema.SchemaTests.test_optional_units) ... ok\r\ntest_sample (test_timeline_schema.SchemaTests.test_sample) ... ok\r\ntest_segment_timing (test_timeline_schema.SchemaTests.test_segment_timing) ... ok\r\ntest_transcript (test_timeline_schema.SchemaTests.test_transcript) ... ok\r\ntest_batched_native_stereo_clips_preserve_exact_samples_and_bounds \r\n(test_validation.ValidationTests.test_batched_native_stereo_clips_preserve_exact_samples_and_bounds) ... ok\r\ntest_config_and_clip_bounds (test_validation.ValidationTests.test_config_and_clip_bounds) ... ok\r\ntest_empty_f0_and_rms_populations_do_not_invent_values \r\n(test_validation.ValidationTests.test_empty_f0_and_rms_populations_do_not_invent_values) ... ok\r\ntest_f0_reasons_duration_rms_and_counterfactuals_are_explicit \r\n(test_validation.ValidationTests.test_f0_reasons_duration_rms_and_counterfactuals_are_explicit) ... ok\r\nSynthetic 220 Hz: median F0=219.900 Hz, voiced fraction=1.000\r\nSynthetic 440 Hz: median F0=439.799 Hz, voiced fraction=1.000\r\n[Validation] Analyzed 3 entries; preparing 22 listening clips\r\n[Validation] Saved 22 clips and reports; protected input hashes unchanged\r\ntest_generator_writes_valid_package_and_protects_inputs \r\n(test_validation.ValidationTests.test_generator_writes_valid_package_and_protects_inputs) ... ok\r\ntest_global_gaps_overlap_missing_and_tiny_negative \r\n(test_validation.ValidationTests.test_global_gaps_overlap_missing_and_tiny_negative) ... ok\r\ntest_global_gaps_same_and_cross_segment_are_read_only \r\n(test_validation.ValidationTests.test_global_gaps_same_and_cross_segment_are_read_only) ... ok\r\ntest_punctuation_collision_criteria_preserve_lexical_text \r\n(test_validation.ValidationTests.test_punctuation_collision_criteria_preserve_lexical_text) ... ok\r\ntest_rule_consistency_audit_identifies_discrepancies_without_correction \r\n(test_validation.ValidationTests.test_rule_consistency_audit_identifies_discrepancies_without_correction) ... ok\r\ntest_sampling_determinism_ids_and_no_production_mutation \r\n(test_validation.ValidationTests.test_sampling_determinism_ids_and_no_production_mutation) ... ok\r\ntest_cli_maps_cached_full_and_debug_and_writes_reports \r\n(test_visual_mapping.VisualMappingTests.test_cli_maps_cached_full_and_debug_and_writes_reports) ... ok\r\ntest_configuration_validated_and_used (test_visual_mapping.VisualMappingTests.test_configuration_validated_and_used) \r\n... ok\r\ntest_continuous_interpolation_and_clamping \r\n(test_visual_mapping.VisualMappingTests.test_continuous_interpolation_and_clamping) ... ok\r\ntest_debug_context_required_and_self_normalization_rejected \r\n(test_visual_mapping.VisualMappingTests.test_debug_context_required_and_self_normalization_rejected) ... ok\r\ntest_full_debug_consistency_and_subsetting_mapped_full \r\n(test_visual_mapping.VisualMappingTests.test_full_debug_consistency_and_subsetting_mapped_full) ... ok\r\ntest_full_preprocess_integrates_mapping_once_and_supports_milestone4_gate \r\n(test_visual_mapping.VisualMappingTests.test_full_preprocess_integrates_mapping_once_and_supports_milestone4_gate) ... \r\nok\r\ntest_future_unit_measurements_use_same_context \r\n(test_visual_mapping.VisualMappingTests.test_future_unit_measurements_use_same_context) ... ok\r\ntest_mapping_is_independent_from_emphasis \r\n(test_visual_mapping.VisualMappingTests.test_mapping_is_independent_from_emphasis) ... ok\r\ntest_markers_all_false_and_combined_order \r\n(test_visual_mapping.VisualMappingTests.test_markers_all_false_and_combined_order) ... ok\r\ntest_missing_pitch_and_normalization_are_neutral \r\n(test_visual_mapping.VisualMappingTests.test_missing_pitch_and_normalization_are_neutral) ... ok\r\ntest_transcript_raw_semantics_and_statistics_are_immutable \r\n(test_visual_mapping.VisualMappingTests.test_transcript_raw_semantics_and_statistics_are_immutable) ... ok\r\ntest_unavailable_acoustics_are_neutral (test_visual_mapping.VisualMappingTests.test_unavailable_acoustics_are_neutral) \r\n... ok\r\ntest_weight_bin_boundaries_monotonicity_missing_and_collapsed \r\n(test_visual_mapping.VisualMappingTests.test_weight_bin_boundaries_monotonicity_missing_and_collapsed) ... ok\r\n\r\n----------------------------------------------------------------------\r\nRan 98 tests in 28.402s\r\n\r\nOK (skipped=1)\r\n",
+    "frontend_output": "TAP version 13\r\n# Subtest: Milestone 4 semantic labels are gated while legacy manual visualization remains available\r\nok 1 - Milestone 4 semantic labels are gated while legacy manual visualization remains available\r\n  ---\r\n  duration_ms: 3.6011\r\n  type: 'test'\r\n  ...\r\n# Subtest: acoustic metadata and descriptive statistics never change rendering\r\nok 2 - acoustic metadata and descriptive statistics never change rendering\r\n  ---\r\n  duration_ms: 0.5515\r\n  type: 'test'\r\n  ...\r\n# Subtest: Python-generated data preserves ASR punctuation and neutral word-timed paint-on\r\nok 3 - Python-generated data preserves ASR punctuation and neutral word-timed paint-on\r\n  ---\r\n  duration_ms: 0.2793\r\n  type: 'test'\r\n  ...\r\n# Subtest: page loads selected generated JSON and matching audio; switching preserves playback\r\nok 4 - page loads selected generated JSON and matching audio; switching preserves playback\r\n  ---\r\n  duration_ms: 31.0938\r\n  type: 'test'\r\n  ...\r\n# Subtest: mapped Only STT stays white fixed-weight pop-on without markers\r\nok 5 - mapped Only STT stays white fixed-weight pop-on without markers\r\n  ---\r\n  duration_ms: 14.2309\r\n  type: 'test'\r\n  ...\r\n# Subtest: mapped Ahn paint-on composes color weight separate markers and deterministic seeking\r\nok 6 - mapped Ahn paint-on composes color weight separate markers and deterministic seeking\r\n  ---\r\n  duration_ms: 1.8863\r\n  type: 'test'\r\n  ...\r\n# Subtest: automatic renderer consumes mapped markers without independently interpreting labels\r\nok 7 - automatic renderer consumes mapped markers without independently interpreting labels\r\n  ---\r\n  duration_ms: 0.3555\r\n  type: 'test'\r\n  ...\r\n# Subtest: future units have independent colors/weights and collapse emphasis once per word\r\nok 8 - future units have independent colors/weights and collapse emphasis once per word\r\n  ---\r\n  duration_ms: 1.4828\r\n  type: 'test'\r\n  ...\r\n# Subtest: mapped page playback events switching debug inspection and DOM marker separation\r\nok 9 - mapped page playback events switching debug inspection and DOM marker separation\r\n  ---\r\n  duration_ms: 10.1403\r\n  type: 'test'\r\n  ...\r\n# Subtest: developer inspection is completely hidden without debug=1\r\nok 10 - developer inspection is completely hidden without debug=1\r\n  ---\r\n  duration_ms: 3.1987\r\n  type: 'test'\r\n  ...\r\n# Subtest: STT pops on with plain full transcript\r\nok 11 - STT pops on with plain full transcript\r\n  ---\r\n  duration_ms: 1.7408\r\n  type: 'test'\r\n  ...\r\n# Subtest: paint-on exact start, forward seek, backward seek, restart\r\nok 12 - paint-on exact start, forward seek, backward seek, restart\r\n  ---\r\n  duration_ms: 0.7301\r\n  type: 'test'\r\n  ...\r\n# Subtest: punctuation, colors and weights\r\nok 13 - punctuation, colors and weights\r\n  ---\r\n  duration_ms: 0.2602\r\n  type: 'test'\r\n  ...\r\n# Subtest: condition switching at same timestamp and gaps\r\nok 14 - condition switching at same timestamp and gaps\r\n  ---\r\n  duration_ms: 2.2422\r\n  type: 'test'\r\n  ...\r\n# Subtest: unit visuals fall back and emphasis collapses once per word\r\nok 15 - unit visuals fall back and emphasis collapses once per word\r\n  ---\r\n  duration_ms: 3.2445\r\n  type: 'test'\r\n  ...\r\n# Subtest: page wiring loads media and rerenders on condition, seek, pause and restart\r\nok 16 - page wiring loads media and rerenders on condition, seek, pause and restart\r\n  ---\r\n  duration_ms: 52.6781\r\n  type: 'test'\r\n  ...\r\n# Subtest: F0 and global pause comparisons display both methods and survive annotation export\r\nok 17 - F0 and global pause comparisons display both methods and survive annotation export\r\n  ---\r\n  duration_ms: 3.5435\r\n  type: 'test'\r\n  ...\r\n# Subtest: annotation contains provenance raw semantics visuals human judgment without mutation\r\nok 18 - annotation contains provenance raw semantics visuals human judgment without mutation\r\n  ---\r\n  duration_ms: 0.6269\r\n  type: 'test'\r\n  ...\r\n# Subtest: judgment groups are complete and export retains only saved explicit annotations\r\nok 19 - judgment groups are complete and export retains only saved explicit annotations\r\n  ---\r\n  duration_ms: 0.2353\r\n  type: 'test'\r\n  ...\r\n# Subtest: validation page loads category event clip and exports explicit judgment locally\r\nok 20 - validation page loads category event clip and exports explicit judgment locally\r\n  ---\r\n  duration_ms: 26.3204\r\n  type: 'test'\r\n  ...\r\n1..20\r\n# tests 20\r\n# suites 0\r\n# pass 20\r\n# fail 0\r\n# cancelled 0\r\n# skipped 0\r\n# todo 0\r\n# duration_ms 799.9643\r\n",
+    "stored_rule_consistency": {
+      "entries_checked": 1629,
+      "label_discrepancy_ids": [],
+      "visual_discrepancy_ids": [],
+      "method": "existing pure detectors/mappers with stored thresholds and stored mapping constants; no writes, retuning, or extraction",
+      "interpretation": "discrepancies require investigation; no bug or parameter correction is automatically inferred"
+    }
+  },
+  "preservation": {
+    "id": true,
+    "text": true,
+    "start": true,
+    "end": true,
+    "duration": true,
+    "separator": true,
+    "acoustic": true,
+    "derived": true,
+    "units": true,
+    "pitch_normalization": true,
+    "RMS_normalization": true,
+    "segments": true,
+    "pitch_colors": true,
+    "font_weights": true,
+    "emphasis": true
+  },
+  "audio_hashes_unchanged": {
+    "speech_full.wav": "22813dffd18136a5c5cbd1e38f71d014a73e1c9b0a0ec475f6e0b1fc1153b4bd",
+    "speech_debug.wav": "a910651525610276cd3db1a66d9a668d74d0a047f3df9aad16fe77359d5dcb64"
+  },
+  "clips": {
+    "clip_count": 131,
+    "decode_passes": 1,
+    "sample_rate": 44100,
+    "channels": 2,
+    "source_container": "mp3",
+    "native_samples_preserved": true,
+    "features_recomputed": false,
+    "new_category_counts": {
+      "new_pauses": 88,
+      "f0_comparison": 25,
+      "rms_top": 18
+    },
+    "active_events_total": 259
+  },
+  "objective_bugs": [
+    "Segment-local adjacency omitted valid cross-segment pause input; intentionally corrected"
+  ],
+  "production_changed": [
+    "global raw gaps and gap statistics",
+    "pause labels and pause visual markers",
+    "associated full/debug reports and provenance"
+  ],
+  "baseline_archive": "legacy_milestone_5_5/ (immutable pre-correction timelines, reports, event package)",
+  "definition_of_done": [
+    {
+      "number": 1,
+      "requirement": "Existing Milestone 1-5.5 tests pass",
+      "status": "PASS"
+    },
+    {
+      "number": 2,
+      "requirement": "Old segment-local gap implementation documented",
+      "status": "PASS"
+    },
+    {
+      "number": 3,
+      "requirement": "Global chronological adjacency implemented",
+      "status": "PASS"
+    },
+    {
+      "number": 4,
+      "requirement": "Cross-segment first words receive gaps",
+      "status": "PASS"
+    },
+    {
+      "number": 5,
+      "requirement": "Tiny overlaps handled explicitly",
+      "status": "PASS"
+    },
+    {
+      "number": 6,
+      "requirement": "Meaningful overlaps distinguishable",
+      "status": "PASS"
+    },
+    {
+      "number": 7,
+      "requirement": "Production gaps are global",
+      "status": "PASS"
+    },
+    {
+      "number": 8,
+      "requirement": "D_space unchanged",
+      "status": "PASS"
+    },
+    {
+      "number": 9,
+      "requirement": "Pause labels recomputed",
+      "status": "PASS"
+    },
+    {
+      "number": 10,
+      "requirement": "Old/new pause results reported",
+      "status": "PASS"
+    },
+    {
+      "number": 11,
+      "requirement": "Transcript and segment hierarchy unchanged",
+      "status": "PASS"
+    },
+    {
+      "number": 12,
+      "requirement": "Debug preserves full gaps",
+      "status": "PASS"
+    },
+    {
+      "number": 13,
+      "requirement": "Continuous full-audio F0 implemented",
+      "status": "PASS"
+    },
+    {
+      "number": 14,
+      "requirement": "Tracker does not restart per word",
+      "status": "PASS"
+    },
+    {
+      "number": 15,
+      "requirement": "Frames have source timestamps",
+      "status": "PASS"
+    },
+    {
+      "number": 16,
+      "requirement": "Word F0 aggregated from frames",
+      "status": "PASS"
+    },
+    {
+      "number": 17,
+      "requirement": "Unvoiced frames excluded from median",
+      "status": "PASS"
+    },
+    {
+      "number": 18,
+      "requirement": "Legacy extractor available",
+      "status": "PASS"
+    },
+    {
+      "number": 19,
+      "requirement": "F0 coverage comparison reported",
+      "status": "PASS"
+    },
+    {
+      "number": 20,
+      "requirement": "Duration-bin comparison reported",
+      "status": "PASS"
+    },
+    {
+      "number": 21,
+      "requirement": "RMS-bin comparison reported",
+      "status": "PASS"
+    },
+    {
+      "number": 22,
+      "requirement": "Sparse support compared",
+      "status": "PASS"
+    },
+    {
+      "number": 23,
+      "requirement": "220 Hz test passes",
+      "status": "PASS"
+    },
+    {
+      "number": 24,
+      "requirement": "440 Hz test passes",
+      "status": "PASS"
+    },
+    {
+      "number": 25,
+      "requirement": "Silence stays unvoiced",
+      "status": "PASS"
+    },
+    {
+      "number": 26,
+      "requirement": "Interval aggregation tests pass",
+      "status": "PASS"
+    },
+    {
+      "number": 27,
+      "requirement": "Continuous results deterministic",
+      "status": "PASS"
+    },
+    {
+      "number": 28,
+      "requirement": "Production F0 mode explicit",
+      "status": "PASS"
+    },
+    {
+      "number": 29,
+      "requirement": "No coverage-only migration",
+      "status": "PASS"
+    },
+    {
+      "number": 30,
+      "requirement": "If F0 changed downstream recomputed (not applicable: F0 unchanged)",
+      "status": "PASS"
+    },
+    {
+      "number": 31,
+      "requirement": "Unchanged F0 preserves colors/emphasis",
+      "status": "PASS"
+    },
+    {
+      "number": 32,
+      "requirement": "Top 30 RMS audit",
+      "status": "PASS"
+    },
+    {
+      "number": 33,
+      "requirement": "All weight-900 events in review metadata",
+      "status": "PASS"
+    },
+    {
+      "number": 34,
+      "requirement": "Applause assessed without removal",
+      "status": "PASS"
+    },
+    {
+      "number": 35,
+      "requirement": "Existing validation page extended",
+      "status": "PASS"
+    },
+    {
+      "number": 36,
+      "requirement": "Main report generated",
+      "status": "PASS"
+    },
+    {
+      "number": 37,
+      "requirement": "README timing semantics updated",
+      "status": "PASS"
+    },
+    {
+      "number": 38,
+      "requirement": "No Milestone 6 alignment",
+      "status": "PASS"
+    }
+  ]
+}

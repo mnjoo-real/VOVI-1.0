@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoVi · speech_full 재생</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="emotion.css">
+<style>
+.replay-header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.replay-header h1{margin-bottom:4px}.replay-subtitle{margin-top:4px;color:#555}
+.va-values{display:flex;gap:24px;flex-wrap:wrap;align-items:center;margin:16px 0}
+.va-value{background:white;border:1px solid #ddd;border-radius:10px;padding:12px 20px;min-width:160px}
+.va-value strong{display:block;font-size:28px;font-variant-numeric:tabular-nums}
+.va-value span{color:#555;font-size:14px}.stage{height:400px;border-radius:12px}
+#va-state{color:#555;min-height:1.5em}#audio{width:min(100%,760px)}
+.replay-note{font-size:14px;color:#555}a{color:#22578f}
+</style>
+</head>
+<body><main>
+<div class="replay-header"><div><h1>VoVi · 음성 재생</h1>
+<p class="replay-subtitle">speech_full · 오디오 시각에 맞춰 자막과 VA를 표시합니다.</p></div>
+<label>자막 표시 <select id="condition"><option value="stt">Only STT</option><option value="ahn" selected>Ahn</option></select></label></div>
+<div class="stage" aria-label="VoVi 자막 화면"><div id="caption" lang="ko" hidden></div></div>
+<audio id="audio" controls preload="metadata"></audio>
+<button id="restart" disabled>처음으로</button><button id="speech-start" disabled>첫 발화부터 재생</button>
+<p id="status" role="status">자막을 불러오는 중입니다.</p>
+<div class="va-values" aria-label="현재 음성 구간의 원시 VA">
+<div class="va-value"><span>긍정도 · Valence</span><strong id="va-v">—</strong></div>
+<div class="va-value"><span>각성도 · Arousal</span><strong id="va-a">—</strong></div>
+<div class="va-value"><span>현재 시각</span><strong id="va-time">00:00</strong></div>
+</div><p id="va-state" role="status">VA를 불러오는 중입니다.</p>
+<p class="replay-note">V/A는 최근 3초 음성의 원시 모델 예측입니다. 이 녹음의 emoji 선택은 아직 연결하지 않았습니다.</p>
+<p><a href="../fine%20tuning/results/speech-full-va/raw_va_time.html" target="_blank" rel="noopener">전체 VA 그래프와 함께 보기</a></p>
+<details id="debug-panel" hidden><summary>Developer word inspection</summary><output id="debug"></output></details>
+</main>
+<script>
+// Reuse the actual canonical Ahn replay renderer and media clock.
+const replayURL=new URL(location.href);
+if(!replayURL.searchParams.has('timeline')){
+  replayURL.searchParams.set('timeline','../data/processed/speech_full_timeline.json');
+  history.replaceState(null,'',replayURL);
+}
+</script>
+<script src="app.js"></script><script src="va-replay.js"></script>
+</body></html>

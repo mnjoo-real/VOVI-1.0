@@ -1,0 +1,20 @@
+{
+  "stage": "pilot",
+  "manifest_records": 43975,
+  "cached_records": 15,
+  "complete": false,
+  "new_records": 0,
+  "errors": [],
+  "device": "cpu",
+  "torch": "2.14.1+cpu",
+  "threads": 12,
+  "gpu": null,
+  "wall_seconds": 0.16207750000467058,
+  "vector_bytes_per_record": 4096,
+  "full_vector_payload_bytes": 180121600,
+  "max_va_abs_delta": 7.385015487670898e-05,
+  "all_full_recording": true,
+  "encoder_fine_tuned": false,
+  "estimated_full_inference_hours": 39.84516165528519,
+  "estimate_note": "Pilot is 15 fixed train-only random recordings, not duration stratified; estimate is approximate and excludes startup/I/O/cache overhead."
+}

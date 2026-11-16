@@ -1,0 +1,51 @@
+/emotion-survey/
+**/.git/
+node_modules/
+.venv/
+venv/
+.next/
+__pycache__/
+.pytest_cache/
+.cache/
+model-cache/
+cache/
+*.py[cod]
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+
+# Large local model weights and generated analysis arrays
+*.safetensors
+*.pt
+*.onnx
+*.sqlite
+**/interval-mapping-2026-10-21/normalized_features.npz
+/D0_embedding/fine tuning/results/cpu-pilot/model/model.safetensors
+/hwsw_integration/SER/D0_embedding/fine tuning/results/cpu-pilot/model/model.safetensors
+/hwsw_integration/SER/SenseVoiceSmall/model/model.pt
+/hwsw_integration/STT/SenseVoiceSmall/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17/model.int8.onnx
+/hwsw_integration/STT/zipformer/sherpa-onnx-streaming-zipformer-korean-2024-06-16/encoder-epoch-99-avg-1.int8.onnx
+/hwsw_integration/STT/zipformer/sherpa-onnx-streaming-zipformer-korean-2024-06-16/encoder-epoch-99-avg-1.onnx
+/voice-visualization/voice-visualization/data/models/faster-whisper-base/model.bin
+/voice-visualization/voice-visualization/data/models/korean-emotion-fusion/acoustic.pt
+/voice-visualization/voice-visualization/data/models/korean-emotion-fusion/acoustic-download/korean_ser_wav2vec2_xlsr_4class.pt
+/voice-visualization/voice-visualization/data/models/korean-emotion-fusion/text/model.safetensors
+/voice-visualization/voice-visualization/fine tuning/results/cpu-pilot/model/model.safetensors
+/voice-visualization/voice-visualization/fine tuning/results/interval-mapping-2026-10-21/normalized_features.npz
+
+# Original speech datasets remain local
+/audio/
+/emotion-dataset/
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.ogg
+*.pcm
+
+# Raw microphone sample captures
+**/MIC/data/**/*_raw.csv

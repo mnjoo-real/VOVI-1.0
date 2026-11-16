@@ -1,0 +1,55 @@
+{
+  "dataset": "D1U",
+  "mode": "embedding_va",
+  "counts": {
+    "train": {
+      "sadness": 5558,
+      "neutral": 390,
+      "angry": 1683,
+      "fear": 472,
+      "disgust": 532,
+      "surprise": 29,
+      "happiness": 953
+    },
+    "dev": {
+      "sadness": 1155,
+      "angry": 336,
+      "neutral": 75,
+      "disgust": 105,
+      "fear": 109,
+      "happiness": 203,
+      "surprise": 10
+    },
+    "test": {
+      "sadness": 1157,
+      "angry": 346,
+      "neutral": 87,
+      "disgust": 109,
+      "fear": 97,
+      "happiness": 207,
+      "surprise": 8
+    }
+  },
+  "n_train": 9617,
+  "n_dev": 1993,
+  "class_weights": {
+    "happiness": 1.0,
+    "angry": 1.0,
+    "disgust": 1.0,
+    "fear": 1.0,
+    "neutral": 1.0,
+    "sadness": 1.0,
+    "surprise": 1.0
+  },
+  "source_subset_sha256": "44edc4be3e9d1aacec6f36f724445a100eb1e890ff0eae7ca19c3c42adab3d95",
+  "split_manifest_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+  "settings": {
+    "width": 1026,
+    "hidden": 64,
+    "activation": "Tanh",
+    "lr": 0.0015,
+    "max_epochs": 150,
+    "patience": 20
+  },
+  "selection": "All runs use majority-class balanced dev soft CE; D1 uses unanimous dev; D2-D4 use common inclusive >=4 dev, matching existing embedding runs."
+}

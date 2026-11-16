@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "tests": [
+    "4 analytic selection/loss tests",
+    "subset inclusion and original 4:1 targets",
+    "split count consistency",
+    "recomputed all confusion macro-F1",
+    "unique test IDs and normalized probabilities"
+  ],
+  "subset_sizes": {
+    "neutral_minority_only": 17281
+  }
+}

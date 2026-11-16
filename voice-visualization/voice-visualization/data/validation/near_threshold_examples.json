@@ -1,0 +1,1400 @@
+{
+  "extension": [
+    {
+      "event_id": "near_threshold_extension_word_0028_0001",
+      "canonical_word_id": "word_0028_0001",
+      "segment_id": "seg_0028",
+      "category": "near_threshold",
+      "subgroup": "extension",
+      "judgment_type": "extension",
+      "word": "갖다",
+      "start": 114.18,
+      "end": 115.16,
+      "duration": 0.9799999999999898,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.03567433788074176,
+        "f0_hz": 357.22794833910325,
+        "voiced_fraction": 0.07608695652173914,
+        "frame_count": 92,
+        "voiced_frame_count": 7,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 2,
+        "duration_per_syllable": 0.4899999999999949,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#DE8067",
+        "font_weight": 500,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "duration just at/below strict threshold; RMS passes",
+      "diagnostic_gap": null,
+      "focus_start": 114.18,
+      "focus_end": 115.16,
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_extension_word_0028_0001_114.18s.wav",
+        "source_start": 112.68,
+        "source_end": 116.66,
+        "duration": 3.98,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 175518,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_extension_word_0113_0001",
+      "canonical_word_id": "word_0113_0001",
+      "segment_id": "seg_0113",
+      "category": "near_threshold",
+      "subgroup": "extension",
+      "judgment_type": "extension",
+      "word": "혹은",
+      "start": 331.04,
+      "end": 332.02,
+      "duration": 0.9799999999999613,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.05300661186533587,
+        "f0_hz": 228.31373305026437,
+        "voiced_fraction": 0.10869565217391304,
+        "frame_count": 92,
+        "voiced_frame_count": 10,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 2,
+        "duration_per_syllable": 0.4899999999999807,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#FFFDFD",
+        "font_weight": 500,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "duration just at/below strict threshold; RMS passes",
+      "diagnostic_gap": null,
+      "focus_start": 331.04,
+      "focus_end": 332.02,
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_extension_word_0113_0001_331.04s.wav",
+        "source_start": 329.54,
+        "source_end": 333.52,
+        "duration": 3.98,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 175518,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_extension_word_0262_0002",
+      "canonical_word_id": "word_0262_0002",
+      "segment_id": "seg_0262",
+      "category": "near_threshold",
+      "subgroup": "extension",
+      "judgment_type": "extension",
+      "word": "써서",
+      "start": 607.7,
+      "end": 608.68,
+      "duration": 0.9799999999999045,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.062317605889795374,
+        "f0_hz": 262.2636095780709,
+        "voiced_fraction": 0.13043478260869565,
+        "frame_count": 92,
+        "voiced_frame_count": 12,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 2,
+        "duration_per_syllable": 0.48999999999995225,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#F6DCD5",
+        "font_weight": 700,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "duration just at/below strict threshold; RMS passes",
+      "diagnostic_gap": null,
+      "focus_start": 607.7,
+      "focus_end": 608.68,
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_extension_word_0262_0002_607.70s.wav",
+        "source_start": 606.2,
+        "source_end": 610.18,
+        "duration": 3.98,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 175518,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_extension_word_0174_0001",
+      "canonical_word_id": "word_0174_0001",
+      "segment_id": "seg_0174",
+      "category": "near_threshold",
+      "subgroup": "extension",
+      "judgment_type": "extension",
+      "word": "나",
+      "start": 468.06,
+      "end": 468.54,
+      "duration": 0.4800000000000182,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.03180074409498756,
+        "f0_hz": null,
+        "voiced_fraction": 0.0,
+        "frame_count": 42,
+        "voiced_frame_count": 0,
+        "status": "unvoiced"
+      },
+      "derived": {
+        "korean_syllable_count": 1,
+        "duration_per_syllable": 0.4800000000000182,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#FFFFFF",
+        "font_weight": 500,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "duration just at/below strict threshold; RMS passes",
+      "diagnostic_gap": null,
+      "focus_start": 468.06,
+      "focus_end": 468.54,
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_extension_word_0174_0001_468.06s.wav",
+        "source_start": 466.56,
+        "source_end": 470.04,
+        "duration": 3.48,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 153468,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_extension_word_0214_0001",
+      "canonical_word_id": "word_0214_0001",
+      "segment_id": "seg_0214",
+      "category": "near_threshold",
+      "subgroup": "extension",
+      "judgment_type": "extension",
+      "word": "사실",
+      "start": 528.3199999999999,
+      "end": 529.28,
+      "duration": 0.9600000000000364,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.04592521278102012,
+        "f0_hz": null,
+        "voiced_fraction": 0.0,
+        "frame_count": 90,
+        "voiced_frame_count": 0,
+        "status": "unvoiced"
+      },
+      "derived": {
+        "korean_syllable_count": 2,
+        "duration_per_syllable": 0.4800000000000182,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#FFFFFF",
+        "font_weight": 500,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "duration just at/below strict threshold; RMS passes",
+      "diagnostic_gap": null,
+      "focus_start": 528.3199999999999,
+      "focus_end": 529.28,
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_extension_word_0214_0001_528.32s.wav",
+        "source_start": 526.82,
+        "source_end": 530.78,
+        "duration": 3.96,
+        "event_offset_seconds": 1.4999999999998863,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 174636,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    }
+  ],
+  "emphasis_f0_hz": [
+    {
+      "event_id": "near_threshold_emphasis_f0_hz_word_0054_0004",
+      "canonical_word_id": "word_0054_0004",
+      "segment_id": "seg_0054",
+      "category": "near_threshold",
+      "subgroup": "emphasis_f0_hz",
+      "judgment_type": "emphasis",
+      "word": "하는",
+      "start": 180.46,
+      "end": 180.62,
+      "duration": 0.1599999999999966,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.07217938081239567,
+        "f0_hz": 288.48806273763967,
+        "voiced_fraction": 0.3,
+        "frame_count": 10,
+        "voiced_frame_count": 3,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 2,
+        "duration_per_syllable": 0.0799999999999983,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#EFC3B7",
+        "font_weight": 700,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "f0_hz just at/below strict threshold; other conjunct passes",
+      "diagnostic_gap": null,
+      "focus_start": 180.46,
+      "focus_end": 180.62,
+      "threshold_margins": {
+        "f0_hz": -0.8355971731091358,
+        "rms": 0.002792111620938134
+      },
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_emphasis_f0_hz_word_0054_0004_180.46s.wav",
+        "source_start": 178.96,
+        "source_end": 182.12,
+        "duration": 3.16,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 139356,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_emphasis_f0_hz_word_0124_0004",
+      "canonical_word_id": "word_0124_0004",
+      "segment_id": "seg_0124",
+      "category": "near_threshold",
+      "subgroup": "emphasis_f0_hz",
+      "judgment_type": "emphasis",
+      "word": "창업을",
+      "start": 362.38,
+      "end": 362.8,
+      "duration": 0.4200000000000159,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.07221408117111548,
+        "f0_hz": 288.48806273763967,
+        "voiced_fraction": 0.2777777777777778,
+        "frame_count": 36,
+        "voiced_frame_count": 10,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 3,
+        "duration_per_syllable": 0.14000000000000531,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#EFC3B7",
+        "font_weight": 700,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "f0_hz just at/below strict threshold; other conjunct passes",
+      "diagnostic_gap": null,
+      "focus_start": 362.38,
+      "focus_end": 362.8,
+      "threshold_margins": {
+        "f0_hz": -0.8355971731091358,
+        "rms": 0.0028268119796579505
+      },
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_emphasis_f0_hz_word_0124_0004_362.38s.wav",
+        "source_start": 360.88,
+        "source_end": 364.3,
+        "duration": 3.42,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 150822,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_emphasis_f0_hz_word_0057_0001",
+      "canonical_word_id": "word_0057_0001",
+      "segment_id": "seg_0057",
+      "category": "near_threshold",
+      "subgroup": "emphasis_f0_hz",
+      "judgment_type": "emphasis",
+      "word": "이런",
+      "start": 185.46,
+      "end": 185.64,
+      "duration": 0.1799999999999784,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.07658244250101444,
+        "f0_hz": 286.82649376257405,
+        "voiced_fraction": 0.3333333333333333,
+        "frame_count": 12,
+        "voiced_frame_count": 4,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 2,
+        "duration_per_syllable": 0.0899999999999892,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#F0C4B9",
+        "font_weight": 700,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "f0_hz just at/below strict threshold; other conjunct passes",
+      "diagnostic_gap": null,
+      "focus_start": 185.46,
+      "focus_end": 185.64,
+      "threshold_margins": {
+        "f0_hz": -2.497166148174756,
+        "rms": 0.007195173309556907
+      },
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_emphasis_f0_hz_word_0057_0001_185.46s.wav",
+        "source_start": 183.96,
+        "source_end": 187.14,
+        "duration": 3.18,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 140238,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_emphasis_f0_hz_word_0099_0003",
+      "canonical_word_id": "word_0099_0003",
+      "segment_id": "seg_0099",
+      "category": "near_threshold",
+      "subgroup": "emphasis_f0_hz",
+      "judgment_type": "emphasis",
+      "word": "나이",
+      "start": 291.3,
+      "end": 291.52,
+      "duration": 0.21999999999997044,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.09304983451287731,
+        "f0_hz": 285.17449472060275,
+        "voiced_fraction": 0.375,
+        "frame_count": 16,
+        "voiced_frame_count": 6,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 2,
+        "duration_per_syllable": 0.10999999999998522,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#F0C6BB",
+        "font_weight": 900,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "f0_hz just at/below strict threshold; other conjunct passes",
+      "diagnostic_gap": null,
+      "focus_start": 291.3,
+      "focus_end": 291.52,
+      "threshold_margins": {
+        "f0_hz": -4.14916519014605,
+        "rms": 0.023662565321419776
+      },
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_emphasis_f0_hz_word_0099_0003_291.30s.wav",
+        "source_start": 289.8,
+        "source_end": 293.02,
+        "duration": 3.22,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 142002,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_emphasis_f0_hz_word_0054_0002",
+      "canonical_word_id": "word_0054_0002",
+      "segment_id": "seg_0054",
+      "category": "near_threshold",
+      "subgroup": "emphasis_f0_hz",
+      "judgment_type": "emphasis",
+      "word": "회사",
+      "start": 179.78,
+      "end": 179.98,
+      "duration": 0.19999999999998863,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.08622427432842827,
+        "f0_hz": 280.2753675911423,
+        "voiced_fraction": 0.21428571428571427,
+        "frame_count": 14,
+        "voiced_frame_count": 3,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 2,
+        "duration_per_syllable": 0.09999999999999432,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#F1CBC0",
+        "font_weight": 700,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "f0_hz just at/below strict threshold; other conjunct passes",
+      "diagnostic_gap": null,
+      "focus_start": 179.78,
+      "focus_end": 179.98,
+      "threshold_margins": {
+        "f0_hz": -9.048292319606503,
+        "rms": 0.016837005136970742
+      },
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_emphasis_f0_hz_word_0054_0002_179.78s.wav",
+        "source_start": 178.28,
+        "source_end": 181.48,
+        "duration": 3.2,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 141120,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    }
+  ],
+  "emphasis_rms": [
+    {
+      "event_id": "near_threshold_emphasis_rms_word_0409_0001",
+      "canonical_word_id": "word_0409_0001",
+      "segment_id": "seg_0409",
+      "category": "near_threshold",
+      "subgroup": "emphasis_rms",
+      "judgment_type": "emphasis",
+      "word": "그것을",
+      "start": 858.8,
+      "end": 859.46,
+      "duration": 0.6600000000000819,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.06744265875798527,
+        "f0_hz": 291.8401325604369,
+        "voiced_fraction": 0.05,
+        "frame_count": 60,
+        "voiced_frame_count": 3,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 3,
+        "duration_per_syllable": 0.22000000000002728,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#EEC0B3",
+        "font_weight": 700,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "rms just at/below strict threshold; other conjunct passes",
+      "diagnostic_gap": null,
+      "focus_start": 858.8,
+      "focus_end": 859.46,
+      "threshold_margins": {
+        "f0_hz": 2.516472649688126,
+        "rms": -0.0019446104334722575
+      },
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_emphasis_rms_word_0409_0001_858.80s.wav",
+        "source_start": 857.3,
+        "source_end": 860.96,
+        "duration": 3.66,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 161406,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_emphasis_rms_word_0028_0006",
+      "canonical_word_id": "word_0028_0006",
+      "segment_id": "seg_0028",
+      "category": "near_threshold",
+      "subgroup": "emphasis_rms",
+      "judgment_type": "emphasis",
+      "word": "생활은",
+      "start": 116.88,
+      "end": 117.42,
+      "duration": 0.5400000000000063,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.0673242833582831,
+        "f0_hz": 327.579472972667,
+        "voiced_fraction": 0.020833333333333332,
+        "frame_count": 48,
+        "voiced_frame_count": 1,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 3,
+        "duration_per_syllable": 0.18000000000000208,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#E59D89",
+        "font_weight": 700,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "rms just at/below strict threshold; other conjunct passes",
+      "diagnostic_gap": null,
+      "focus_start": 116.88,
+      "focus_end": 117.42,
+      "threshold_margins": {
+        "f0_hz": 38.25581306191822,
+        "rms": -0.0020629858331744355
+      },
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_emphasis_rms_word_0028_0006_116.88s.wav",
+        "source_start": 115.38,
+        "source_end": 118.92,
+        "duration": 3.54,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 156114,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_emphasis_rms_word_0030_0004",
+      "canonical_word_id": "word_0030_0004",
+      "segment_id": "seg_0030",
+      "category": "near_threshold",
+      "subgroup": "emphasis_rms",
+      "judgment_type": "emphasis",
+      "word": "방법이",
+      "start": 121.06,
+      "end": 121.4,
+      "duration": 0.3400000000000034,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.06677220376507546,
+        "f0_hz": 315.50968837568485,
+        "voiced_fraction": 0.07142857142857142,
+        "frame_count": 28,
+        "voiced_frame_count": 2,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 3,
+        "duration_per_syllable": 0.11333333333333447,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#E9A997",
+        "font_weight": 700,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "rms just at/below strict threshold; other conjunct passes",
+      "diagnostic_gap": null,
+      "focus_start": 121.06,
+      "focus_end": 121.4,
+      "threshold_margins": {
+        "f0_hz": 26.186028464936044,
+        "rms": -0.0026150654263820683
+      },
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_emphasis_rms_word_0030_0004_121.06s.wav",
+        "source_start": 119.56,
+        "source_end": 122.9,
+        "duration": 3.34,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 147294,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_emphasis_rms_word_0065_0002",
+      "canonical_word_id": "word_0065_0002",
+      "segment_id": "seg_0065",
+      "category": "near_threshold",
+      "subgroup": "emphasis_rms",
+      "judgment_type": "emphasis",
+      "word": "번역하는데",
+      "start": 206.5,
+      "end": 207.24,
+      "duration": 0.7400000000000091,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.065844467787437,
+        "f0_hz": 345.0594530080277,
+        "voiced_fraction": 0.25,
+        "frame_count": 68,
+        "voiced_frame_count": 17,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 5,
+        "duration_per_syllable": 0.14800000000000182,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#E18C75",
+        "font_weight": 700,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "rms just at/below strict threshold; other conjunct passes",
+      "diagnostic_gap": null,
+      "focus_start": 206.5,
+      "focus_end": 207.24,
+      "threshold_margins": {
+        "f0_hz": 55.73579309727887,
+        "rms": -0.0035428014040205374
+      },
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_emphasis_rms_word_0065_0002_206.50s.wav",
+        "source_start": 205.0,
+        "source_end": 208.74,
+        "duration": 3.74,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 164934,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_emphasis_rms_word_0209_0001",
+      "canonical_word_id": "word_0209_0001",
+      "segment_id": "seg_0209",
+      "category": "near_threshold",
+      "subgroup": "emphasis_rms",
+      "judgment_type": "emphasis",
+      "word": "계속",
+      "start": 521.34,
+      "end": 522.0,
+      "duration": 0.6599999999999682,
+      "gap_before": 0.0,
+      "acoustic": {
+        "rms": 0.06575870417915296,
+        "f0_hz": 290.159257083858,
+        "voiced_fraction": 0.016666666666666666,
+        "frame_count": 60,
+        "voiced_frame_count": 1,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 2,
+        "duration_per_syllable": 0.3299999999999841,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#EFC1B5",
+        "font_weight": 700,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "rms just at/below strict threshold; other conjunct passes",
+      "diagnostic_gap": null,
+      "focus_start": 521.34,
+      "focus_end": 522.0,
+      "threshold_margins": {
+        "f0_hz": 0.8355971731091927,
+        "rms": -0.0036285650123045743
+      },
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_emphasis_rms_word_0209_0001_521.34s.wav",
+        "source_start": 519.84,
+        "source_end": 523.5,
+        "duration": 3.66,
+        "event_offset_seconds": 1.5,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 161406,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    }
+  ],
+  "pause": [
+    {
+      "event_id": "near_threshold_pause_word_0011_0003",
+      "canonical_word_id": "word_0011_0003",
+      "segment_id": "seg_0011",
+      "category": "near_threshold",
+      "subgroup": "pause",
+      "judgment_type": "pause",
+      "word": "그렇죠?",
+      "start": 56.36,
+      "end": 56.7,
+      "duration": 0.3400000000000034,
+      "gap_before": 0.4200000000000017,
+      "acoustic": {
+        "rms": 0.04866323724380829,
+        "f0_hz": null,
+        "voiced_fraction": 0.0,
+        "frame_count": 28,
+        "voiced_frame_count": 0,
+        "status": "unvoiced"
+      },
+      "derived": {
+        "korean_syllable_count": 3,
+        "duration_per_syllable": 0.11333333333333447,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#FFFFFF",
+        "font_weight": 500,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "positive stored gap just at/below threshold",
+      "diagnostic_gap": {
+        "word_id": "word_0011_0003",
+        "word": "그렇죠?",
+        "segment_id": "seg_0011",
+        "previous_word_id": "word_0011_0002",
+        "previous_word": "50원?",
+        "previous_end": 55.94,
+        "next_start": 56.36,
+        "stored_gap_before": 0.4200000000000017,
+        "signed_temporal_gap": 0.4200000000000017,
+        "diagnostic_global_gap_before": 0.4200000000000017,
+        "segment_boundary": false,
+        "current_pause_label": false,
+        "reason": "timed_adjacency",
+        "would_cross_threshold": false,
+        "stored_would_cross_threshold": false,
+        "gap_difference": 0.0,
+        "next_word_is_production_eligible": true
+      },
+      "focus_start": 55.94,
+      "focus_end": 56.7,
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_pause_word_0011_0003_56.36s.wav",
+        "source_start": 54.44,
+        "source_end": 58.2,
+        "duration": 3.76,
+        "event_offset_seconds": 1.9200000000000017,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 165816,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_pause_word_0086_0002",
+      "canonical_word_id": "word_0086_0002",
+      "segment_id": "seg_0086",
+      "category": "near_threshold",
+      "subgroup": "pause",
+      "judgment_type": "pause",
+      "word": "본선,",
+      "start": 259.72,
+      "end": 260.6,
+      "duration": 0.8799999999999955,
+      "gap_before": 0.3800000000000523,
+      "acoustic": {
+        "rms": 0.03658701416709368,
+        "f0_hz": 179.64867439581087,
+        "voiced_fraction": 0.18292682926829268,
+        "frame_count": 82,
+        "voiced_frame_count": 15,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 2,
+        "duration_per_syllable": 0.4399999999999977,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#D1E7D9",
+        "font_weight": 500,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "positive stored gap just at/below threshold",
+      "diagnostic_gap": {
+        "word_id": "word_0086_0002",
+        "word": "본선,",
+        "segment_id": "seg_0086",
+        "previous_word_id": "word_0086_0001",
+        "previous_word": "예선,",
+        "previous_end": 259.34,
+        "next_start": 259.72,
+        "stored_gap_before": 0.3800000000000523,
+        "signed_temporal_gap": 0.3800000000000523,
+        "diagnostic_global_gap_before": 0.3800000000000523,
+        "segment_boundary": false,
+        "current_pause_label": false,
+        "reason": "timed_adjacency",
+        "would_cross_threshold": false,
+        "stored_would_cross_threshold": false,
+        "gap_difference": 0.0,
+        "next_word_is_production_eligible": true
+      },
+      "focus_start": 259.34,
+      "focus_end": 260.6,
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_pause_word_0086_0002_259.72s.wav",
+        "source_start": 257.84,
+        "source_end": 262.1,
+        "duration": 4.26,
+        "event_offset_seconds": 1.8800000000000523,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 187866,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_pause_word_0176_0002",
+      "canonical_word_id": "word_0176_0002",
+      "segment_id": "seg_0176",
+      "category": "near_threshold",
+      "subgroup": "pause",
+      "judgment_type": "pause",
+      "word": "친구들",
+      "start": 472.72,
+      "end": 473.0,
+      "duration": 0.2799999999999727,
+      "gap_before": 0.22000000000002728,
+      "acoustic": {
+        "rms": 0.03706174932083582,
+        "f0_hz": 223.09904018050122,
+        "voiced_fraction": 0.2727272727272727,
+        "frame_count": 22,
+        "voiced_frame_count": 6,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 3,
+        "duration_per_syllable": 0.09333333333332423,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#FCFDFC",
+        "font_weight": 500,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "positive stored gap just at/below threshold",
+      "diagnostic_gap": {
+        "word_id": "word_0176_0002",
+        "word": "친구들",
+        "segment_id": "seg_0176",
+        "previous_word_id": "word_0176_0001",
+        "previous_word": "이러겠죠?",
+        "previous_end": 472.5,
+        "next_start": 472.72,
+        "stored_gap_before": 0.22000000000002728,
+        "signed_temporal_gap": 0.22000000000002728,
+        "diagnostic_global_gap_before": 0.22000000000002728,
+        "segment_boundary": false,
+        "current_pause_label": false,
+        "reason": "timed_adjacency",
+        "would_cross_threshold": false,
+        "stored_would_cross_threshold": false,
+        "gap_difference": 0.0,
+        "next_word_is_production_eligible": true
+      },
+      "focus_start": 472.5,
+      "focus_end": 473.0,
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_pause_word_0176_0002_472.72s.wav",
+        "source_start": 471.0,
+        "source_end": 474.5,
+        "duration": 3.5,
+        "event_offset_seconds": 1.7200000000000273,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 154350,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_pause_word_0086_0004",
+      "canonical_word_id": "word_0086_0004",
+      "segment_id": "seg_0086",
+      "category": "near_threshold",
+      "subgroup": "pause",
+      "judgment_type": "pause",
+      "word": "결승을",
+      "start": 261.68,
+      "end": 262.06,
+      "duration": 0.37999999999999545,
+      "gap_before": 0.12000000000000455,
+      "acoustic": {
+        "rms": 0.033419380581909824,
+        "f0_hz": 182.78887791090543,
+        "voiced_fraction": 0.21875,
+        "frame_count": 32,
+        "voiced_frame_count": 7,
+        "status": "voiced"
+      },
+      "derived": {
+        "korean_syllable_count": 3,
+        "duration_per_syllable": 0.12666666666666515,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#D4E9DC",
+        "font_weight": 500,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "positive stored gap just at/below threshold",
+      "diagnostic_gap": {
+        "word_id": "word_0086_0004",
+        "word": "결승을",
+        "segment_id": "seg_0086",
+        "previous_word_id": "word_0086_0003",
+        "previous_word": "중결승,",
+        "previous_end": 261.56,
+        "next_start": 261.68,
+        "stored_gap_before": 0.12000000000000455,
+        "signed_temporal_gap": 0.12000000000000455,
+        "diagnostic_global_gap_before": 0.12000000000000455,
+        "segment_boundary": false,
+        "current_pause_label": false,
+        "reason": "timed_adjacency",
+        "would_cross_threshold": false,
+        "stored_would_cross_threshold": false,
+        "gap_difference": 0.0,
+        "next_word_is_production_eligible": true
+      },
+      "focus_start": 261.56,
+      "focus_end": 262.06,
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_pause_word_0086_0004_261.68s.wav",
+        "source_start": 260.06,
+        "source_end": 263.56,
+        "duration": 3.5,
+        "event_offset_seconds": 1.6200000000000045,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 154350,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    },
+    {
+      "event_id": "near_threshold_pause_word_0243_0003",
+      "canonical_word_id": "word_0243_0003",
+      "segment_id": "seg_0243",
+      "category": "near_threshold",
+      "subgroup": "pause",
+      "judgment_type": "pause",
+      "word": "타의권",
+      "start": 577.38,
+      "end": 577.62,
+      "duration": 0.2400000000000091,
+      "gap_before": 0.10000000000002274,
+      "acoustic": {
+        "rms": 0.06526127489775237,
+        "f0_hz": null,
+        "voiced_fraction": 0.0,
+        "frame_count": 18,
+        "voiced_frame_count": 0,
+        "status": "unvoiced"
+      },
+      "derived": {
+        "korean_syllable_count": 3,
+        "duration_per_syllable": 0.08000000000000303,
+        "extension_available": true
+      },
+      "detector_output": {
+        "emphasis": false,
+        "extension": false,
+        "pause_before": false
+      },
+      "visual": {
+        "color": "#FFFFFF",
+        "font_weight": 700,
+        "extension_marker": null,
+        "emphasis_marker": null,
+        "pause_before_marker": null
+      },
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "sampling_reason": "positive stored gap just at/below threshold",
+      "diagnostic_gap": {
+        "word_id": "word_0243_0003",
+        "word": "타의권",
+        "segment_id": "seg_0243",
+        "previous_word_id": "word_0243_0002",
+        "previous_word": "자의권,",
+        "previous_end": 577.28,
+        "next_start": 577.38,
+        "stored_gap_before": 0.10000000000002274,
+        "signed_temporal_gap": 0.10000000000002274,
+        "diagnostic_global_gap_before": 0.10000000000002274,
+        "segment_boundary": false,
+        "current_pause_label": false,
+        "reason": "timed_adjacency",
+        "would_cross_threshold": false,
+        "stored_would_cross_threshold": false,
+        "gap_difference": 0.0,
+        "next_word_is_production_eligible": true
+      },
+      "focus_start": 577.28,
+      "focus_end": 577.62,
+      "clip": {
+        "audio_path": "audio/near_threshold/near_threshold_pause_word_0243_0003_577.38s.wav",
+        "source_start": 575.78,
+        "source_end": 579.12,
+        "duration": 3.34,
+        "event_offset_seconds": 1.6000000000000227,
+        "sample_rate": 44100,
+        "channels": 2,
+        "sample_count": 147294,
+        "format": "WAV IEEE FLOAT32",
+        "processing": "native rate/channels; decode/float representation only; no DSP",
+        "context_seconds_requested": 1.5,
+        "experimental_stimulus": false
+      }
+    }
+  ]
+}

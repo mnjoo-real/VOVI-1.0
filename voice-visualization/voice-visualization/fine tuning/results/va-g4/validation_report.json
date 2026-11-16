@@ -1,0 +1,112 @@
+{
+  "datasets": [
+    {
+      "dataset": "4차년도",
+      "rows": 14606,
+      "status_counts": {
+        "ok": 14590,
+        "missing_audio": 16
+      },
+      "annotator_rows": 73030,
+      "sqlite_integrity": "ok",
+      "source_annotations_match": true,
+      "cache_and_exports_match": true,
+      "nonfinite_values": 0,
+      "outside_zero_one": 54,
+      "ranges": {
+        "valence": {
+          "min": 0.07913634926080704,
+          "max": 0.7907817959785461
+        },
+        "arousal": {
+          "min": -0.13514618575572968,
+          "max": 0.8653208017349243
+        },
+        "dominance": {
+          "min": -0.007997351698577404,
+          "max": 0.8189414143562317
+        }
+      },
+      "median_inference_ms": 7.608892999996897,
+      "summed_inference_hours": 0.03359613723888881,
+      "missing_audio_ids": [
+        "5e2979c25807b852d9e018d5",
+        "5e298b9f5807b852d9e01a0f",
+        "5e298bc45807b852d9e01a10",
+        "5e298bdc5807b852d9e01a11",
+        "5e298c085807b852d9e01a12",
+        "5e2ad4145807b852d9e020d9",
+        "5e2ad43e5807b852d9e020dc",
+        "5e2998b85807b852d9e01b02",
+        "5e3161c65807b852d9e032af",
+        "5e31622f5807b852d9e032ba",
+        "5e32924e5807b852d9e03894",
+        "5e3292655807b852d9e03896",
+        "5e3292825807b852d9e0389a",
+        "5e315dca5807b852d9e03275",
+        "5e33a9d35807b852d9e050f4",
+        "5e33638b5807b852d9e04aeb"
+      ]
+    },
+    {
+      "dataset": "5차년도",
+      "rows": 10011,
+      "status_counts": {
+        "ok": 10011
+      },
+      "annotator_rows": 50055,
+      "sqlite_integrity": "ok",
+      "source_annotations_match": true,
+      "cache_and_exports_match": true,
+      "nonfinite_values": 0,
+      "outside_zero_one": 21,
+      "ranges": {
+        "valence": {
+          "min": 0.07944676280021667,
+          "max": 0.7872517704963684
+        },
+        "arousal": {
+          "min": -0.06170763447880745,
+          "max": 0.9623492956161499
+        },
+        "dominance": {
+          "min": 0.05887039378285408,
+          "max": 0.9087177515029907
+        }
+      },
+      "median_inference_ms": 8.889768000017284,
+      "summed_inference_hours": 0.02489541663999843,
+      "missing_audio_ids": []
+    },
+    {
+      "dataset": "5차년도_2차",
+      "rows": 19374,
+      "status_counts": {
+        "ok": 19374
+      },
+      "annotator_rows": 96870,
+      "sqlite_integrity": "ok",
+      "source_annotations_match": true,
+      "cache_and_exports_match": true,
+      "nonfinite_values": 0,
+      "outside_zero_one": 6,
+      "ranges": {
+        "valence": {
+          "min": 0.020411809906363487,
+          "max": 0.7975765466690063
+        },
+        "arousal": {
+          "min": -0.04311533272266388,
+          "max": 0.9400634765625
+        },
+        "dominance": {
+          "min": 0.07516781985759735,
+          "max": 0.8526030778884888
+        }
+      },
+      "median_inference_ms": 8.6680824999803,
+      "summed_inference_hours": 0.044077077855276404,
+      "missing_audio_ids": []
+    }
+  ]
+}

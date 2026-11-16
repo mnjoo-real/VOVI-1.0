@@ -1,0 +1,22 @@
+{
+  "model_id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+  "model_revision": "6eba34a2485ea31cb03600241787c3a5edab8626",
+  "csv_sha256": "aac01ba935561d1eacce91bfa4b7961163439b9fc1f8535fee3f8389e85ebd6b",
+  "sample_rate": 16000,
+  "processing": "mono mean; scipy resample_poly; official feature extractor normalization; full recording; float32 eager inference",
+  "output_order": [
+    "arousal",
+    "dominance",
+    "valence"
+  ],
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "torch": "2.11.0+cu128",
+  "training": false,
+  "weights_fine_tuned": false,
+  "model_license": "CC-BY-NC-SA-4.0",
+  "model_language": "English MSP-Podcast",
+  "expected_annotation_rows": 14606,
+  "all_votes_preserved": true,
+  "observed_model_device": "cuda:0",
+  "transformers_version": "4.57.6"
+}

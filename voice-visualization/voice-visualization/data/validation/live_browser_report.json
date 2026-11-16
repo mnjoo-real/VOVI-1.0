@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "evidence": "synthetic microphone signal, ASR and pitch; actual AudioWorklet/resampling/HTTP/renderer",
+  "active": {
+    "captured": 27989,
+    "sequence": 3,
+    "context_rate": 48000,
+    "records": 1,
+    "text": "가나다라",
+    "status": "자막 확정 · 음성 통계 수집 중 · 음절 정렬 일부를 단어 단위로 표시"
+  },
+  "stopped": {
+    "records": 2,
+    "ids": [
+      "utterance_0",
+      "utterance_1"
+    ],
+    "final": true,
+    "export_enabled": true,
+    "status": "마이크 종료 · 남은 자막 표시 중"
+  },
+  "restart": true,
+  "human_quality_validation": false
+}

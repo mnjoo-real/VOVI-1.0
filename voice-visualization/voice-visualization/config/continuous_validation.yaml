@@ -1,0 +1,14 @@
+# Predefined before extracting or inspecting the full continuous track.
+material_coverage_improvement_percentage_points: 5.0
+short_medium_max_seconds: 0.5
+short_medium_improvement_percentage_points: 5.0
+boundary_margin_relative: 0.02
+maximum_boundary_rate_increase_percentage_points: 2.0
+large_disagreement_relative_percent: 25.0
+close_agreement_relative_percent: 5.0
+implausible_jump_semitones: 12.0
+maximum_jump_rate_increase_percentage_points: 5.0
+synthetic_relative_tolerance: 0.02
+human_listening_required: true
+strict_interval_padding_seconds: 0.0
+review_examples_per_group: 5

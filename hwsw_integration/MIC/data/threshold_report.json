@@ -1,0 +1,120 @@
+{
+  "direction_frame": "wearer_mic12_right_mic34_left_v1",
+  "left_mics": [
+    3,
+    4
+  ],
+  "right_mics": [
+    1,
+    2
+  ],
+  "candidate_threshold_db": 1.75,
+  "calibration": {
+    "threshold_db": 1.75,
+    "macro_f1": 0.4637582367643717,
+    "balanced_accuracy": 0.48850574712643674,
+    "accuracy": 0.4885057471264368,
+    "rows": 174,
+    "trials": 3,
+    "confusion": {
+      "LEFT": {
+        "LEFT": 50,
+        "CENTER": 5,
+        "RIGHT": 3,
+        "UNKNOWN": 0
+      },
+      "CENTER": {
+        "LEFT": 31,
+        "CENTER": 22,
+        "RIGHT": 4,
+        "UNKNOWN": 1
+      },
+      "RIGHT": {
+        "LEFT": 24,
+        "CENTER": 14,
+        "RIGHT": 13,
+        "UNKNOWN": 7
+      }
+    }
+  },
+  "baseline_3db": {
+    "threshold_db": 3,
+    "macro_f1": 0.4323323323323323,
+    "balanced_accuracy": 0.46551724137931033,
+    "accuracy": 0.46551724137931033,
+    "rows": 174,
+    "trials": 3,
+    "confusion": {
+      "LEFT": {
+        "LEFT": 45,
+        "CENTER": 10,
+        "RIGHT": 3,
+        "UNKNOWN": 0
+      },
+      "CENTER": {
+        "LEFT": 26,
+        "CENTER": 28,
+        "RIGHT": 3,
+        "UNKNOWN": 1
+      },
+      "RIGHT": {
+        "LEFT": 19,
+        "CENTER": 24,
+        "RIGHT": 8,
+        "UNKNOWN": 7
+      }
+    }
+  },
+  "direction_summary": {
+    "LEFT": {
+      "rows": 58,
+      "d_db_5th_median_95th": [
+        -1.7833936051971726,
+        4.276076077541699,
+        10.398459625993778
+      ]
+    },
+    "CENTER": {
+      "rows": 58,
+      "d_db_5th_median_95th": [
+        -2.58641068367574,
+        2.579760856307412,
+        9.47407920082572
+      ]
+    },
+    "RIGHT": {
+      "rows": 58,
+      "d_db_5th_median_95th": [
+        -4.5159211952174925,
+        1.543662379797869,
+        7.7307470526472715
+      ]
+    }
+  },
+  "validation": null,
+  "validation_has_all_classes": false,
+  "trial_ids": [
+    "20261022T095214Z_noise_3eb03f",
+    "20261022T095445Z_center_a9d374",
+    "20261022T095545Z_left_1743e8",
+    "20261022T095644Z_right_a77f32"
+  ],
+  "noise_rows": 58,
+  "noise_active_fraction": 0.9482758620689655,
+  "settings": {
+    "gains": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "noise_power": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "floor": 0.008
+  },
+  "caution": "Scores describe windows, not independent repetitions. Use separate complete validation trials at multiple distances/noise conditions. Threshold does not identify which sound source is speaking."
+}

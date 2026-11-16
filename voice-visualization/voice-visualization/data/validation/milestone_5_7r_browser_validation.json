@@ -1,0 +1,11 @@
+{
+  "milestone": "milestone_5_7r",
+  "human_listening": false,
+  "production_changed": false,
+  "checks": {
+    "old_storage_isolation": "PASS: completed old namespace remains untouched; corrected review starts at 0/56, event 1, blank answers",
+    "continuous_stages": "PASS: voicing first, requested F0 reveal, no inferred plausibility, exact reference frequency logged, native source playback/seek",
+    "AB_stages": "PASS: anonymous values/tones after voicing; identities revealed only after judgment",
+    "export_and_persistence": "PASS: actual Korean/versioned staged export accepted by backend; progress restored; old responses absent"
+  }
+}

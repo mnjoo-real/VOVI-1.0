@@ -1,0 +1,63 @@
+{
+  "review_event_id": "word_0160_0001",
+  "canonical_id": "word_0160_0001",
+  "text": "향후의",
+  "word_start": 440.76,
+  "word_end": 441.36,
+  "context_start": 440.15999999999997,
+  "context_end": 441.96000000000004,
+  "candidate_intervals": [
+    {
+      "unit_id": "word_0160_0001_u000",
+      "candidate_start": 440.9125,
+      "candidate_end": 441.1125,
+      "accepted_start": 440.9125,
+      "accepted_end": 441.1125
+    },
+    {
+      "unit_id": "word_0160_0001_u001",
+      "candidate_start": 441.1125,
+      "candidate_end": 441.2325,
+      "accepted_start": 441.1125,
+      "accepted_end": 441.2325
+    },
+    {
+      "unit_id": "word_0160_0001_u002",
+      "candidate_start": 441.2325,
+      "candidate_end": 441.3125,
+      "accepted_start": 441.2325,
+      "accepted_end": 441.3125
+    }
+  ],
+  "audio_header": "ID3 MPEG Layer III, despite .wav extension",
+  "observations": [
+    {
+      "button": "alignment-context",
+      "requested_start": 440.15999999999997,
+      "requested_end": 441.96000000000004,
+      "captured_source_position": 437.8257596371882,
+      "probe_offset_seconds": 0.2234920634920635,
+      "expected_source_position": 440.38349206349204,
+      "source_position_error_seconds": -2.5577324263038577,
+      "normalized_correlation": 0.9554354628366175,
+      "sr": 44100,
+      "currentTime": 441.979863,
+      "source": "http://127.0.0.1:65226/data/audio/speech_full.wav"
+    },
+    {
+      "button": "alignment-whole",
+      "requested_start": 440.76,
+      "requested_end": 441.36,
+      "captured_source_position": 438.50566893424036,
+      "probe_offset_seconds": 0.16995464852607708,
+      "expected_source_position": 440.92995464852606,
+      "source_position_error_seconds": -2.424285714285702,
+      "normalized_correlation": 0.8899740594462766,
+      "sr": 44100,
+      "currentTime": 441.360816,
+      "source": "http://127.0.0.1:65226/data/audio/speech_full.wav"
+    }
+  ],
+  "bug_reproduced": true,
+  "method": "Native Chrome PCM cross-correlation with decoded unchanged source; not human listening"
+}

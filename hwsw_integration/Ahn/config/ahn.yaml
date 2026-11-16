@@ -1,0 +1,11 @@
+# Presentation mapping (colors, weights, markers). Mirrors voice-visualization config/ahn.yaml.
+pitch_mapping:
+  low_color: "#83BF9A"
+  neutral_color: "#FFFFFF"
+  high_color: "#D35634"
+volume_mapping:
+  font_weights: [300, 500, 700, 900]
+punctuation:
+  extension: "~"
+  emphasis: "!"
+  pause_before: "…"

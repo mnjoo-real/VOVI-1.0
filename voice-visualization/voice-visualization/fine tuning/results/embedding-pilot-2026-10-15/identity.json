@@ -1,0 +1,16 @@
+{
+  "split_manifest_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+  "model_id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+  "revision": "6eba34a2485ea31cb03600241787c3a5edab8626",
+  "model_files_sha256": {
+    "model.safetensors": "efa5ac1a13b2d2f42182738e44794b1eb4c0cdd221a8b4ae11304c3a5f5fae95",
+    "config.json": "c0962c3d1f065972bbebbba0bbffb8016ef4e9aae4a9b07e5fec22f770d2cddb",
+    "preprocessor_config.json": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+  },
+  "pooling": "last_hidden_state.mean(dim=1), full recording, no padding",
+  "dimension": 1024,
+  "dtype": "float32",
+  "sample_rate": 16000,
+  "processing": "mono mean; scipy resample_poly; official feature extractor normalization; eager attention",
+  "va_consistency_max_abs_tolerance": 0.005
+}

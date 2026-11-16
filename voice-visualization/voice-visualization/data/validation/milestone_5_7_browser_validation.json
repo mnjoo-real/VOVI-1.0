@@ -1,0 +1,12 @@
+{
+  "milestone": "5.7",
+  "human_listening": false,
+  "checks": {
+    "blind_default": "PASS: automatic answers/identities and caption preview unavailable before submission",
+    "native_audio": "PASS: real excerpt playback and seek",
+    "workflow": "PASS: draft autosave, submit, reveal, navigation and reload restore",
+    "export": "PASS: actual download accepted by backend schema; test answers remain confined to isolated profile",
+    "anonymous_AB_and_diagnostic": "PASS: stable anonymous estimates before submission, identified methods in diagnostic mode"
+  },
+  "production_changed": false
+}

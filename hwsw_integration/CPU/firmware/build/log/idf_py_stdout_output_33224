@@ -1,0 +1,70 @@
+[1/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\mnjoo\Desktop\VOVI\hwsw_integration\CPU\firmware\build\esp-idf\esptool_py && C:\Espressif\tools\python\v5.4.4\venv\Scripts\python.exe C:/esp/v5.4.4/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app C:/Users/mnjoo/Desktop/VOVI/hwsw_integration/CPU/firmware/build/partition_table/partition-table.bin C:/Users/mnjoo/Desktop/VOVI/hwsw_integration/CPU/firmware/build/vovi_dual_oled.bin"
+vovi_dual_oled.bin binary size 0xbf730 bytes. Smallest app partition is 0x100000 bytes. 0x408d0 bytes (25%) free.
+[2/5] Performing build step for 'bootloader'
+[1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\Users\mnjoo\Desktop\VOVI\hwsw_integration\CPU\firmware\build\bootloader\esp-idf\esptool_py && C:\Espressif\tools\python\v5.4.4\venv\Scripts\python.exe C:/esp/v5.4.4/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 C:/Users/mnjoo/Desktop/VOVI/hwsw_integration/CPU/firmware/build/bootloader/bootloader.bin"
+Bootloader binary size 0x51c0 bytes. 0x2e40 bytes (36%) free.
+[3/5] No install step for 'bootloader'
+[4/5] Completed 'bootloader'
+[4/5] C:\WINDOWS\system32\cmd.exe /C "cd /D C:\esp\v5.4.4\esp-idf\components\esptool_py && C:\Espressif\tools\cmake\3.30.2\bin\cmake.exe -D IDF_PATH=C:/esp/v5.4.4/esp-idf -D SERIAL_TOOL=C:/Espressif/tools/python/v5.4.4/venv/Scripts/python.exe;;C:/esp/v5.4.4/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32s3 -D SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args -D WORKING_DIRECTORY=C:/Users/mnjoo/Desktop/VOVI/hwsw_integration/CPU/firmware/build -P C:/esp/v5.4.4/esp-idf/components/esptool_py/run_serial_tool.cmake"
+esptool.py --chip esp32s3 -p COM4 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 2MB 0x0 bootloader/bootloader.bin 0x10000 vovi_dual_oled.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.12.0
+Serial port COM4
+Connecting....
+Chip is ESP32-S3 (QFN56) (revision v0.2)
+Features: WiFi, BLE, Embedded PSRAM 8MB (AP_3v3)
+Crystal is 40MHz
+MAC: 30:ed:a0:a7:77:38
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x000cffff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 20928 bytes to 13322...
+Writing at 0x00000000... (100 %)
+Wrote 20928 bytes (13322 compressed) at 0x00000000 in 0.5 seconds (effective 347.7 kbit/s)...
+Hash of data verified.
+Compressed 784176 bytes to 490172...
+Writing at 0x00010000... (3 %)
+Writing at 0x0001cd3d... (6 %)
+Writing at 0x00026007... (10 %)
+Writing at 0x0003151d... (13 %)
+Writing at 0x00037974... (16 %)
+Writing at 0x0003e0d3... (20 %)
+Writing at 0x00044030... (23 %)
+Writing at 0x00049cea... (26 %)
+Writing at 0x0004f7a9... (30 %)
+Writing at 0x0005546e... (33 %)
+Writing at 0x0005b1fa... (36 %)
+Writing at 0x00061179... (40 %)
+Writing at 0x00066dc3... (43 %)
+Writing at 0x0006c5b4... (46 %)
+Writing at 0x000715f9... (50 %)
+Writing at 0x00076dbf... (53 %)
+Writing at 0x0007c632... (56 %)
+Writing at 0x00081b39... (60 %)
+Writing at 0x00086fd7... (63 %)
+Writing at 0x0008c9b6... (66 %)
+Writing at 0x00092839... (70 %)
+Writing at 0x000983ba... (73 %)
+Writing at 0x0009e1a3... (76 %)
+Writing at 0x000a396f... (80 %)
+Writing at 0x000a92c0... (83 %)
+Writing at 0x000b22d8... (86 %)
+Writing at 0x000b840e... (90 %)
+Writing at 0x000be06c... (93 %)
+Writing at 0x000c424d... (96 %)
+Writing at 0x000ca452... (100 %)
+Wrote 784176 bytes (490172 compressed) at 0x00010000 in 12.2 seconds (effective 514.7 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.0 seconds (effective 834.2 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...

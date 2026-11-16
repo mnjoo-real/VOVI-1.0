@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>음절 경계 확인 — Milestone 6</title>
+<link rel="stylesheet" href="validation.css">
+<body><main><h1>한국어 음절 경계 확인</h1>
+<p>원본 음성으로 단어와 음절 경계를 확인합니다. 연구 개발용 점검이며 정식 사용자 연구가 아닙니다.</p>
+<p id="alignment-status" role="status">불러오는 중…</p>
+<audio id="alignment-audio" controls preload="metadata"></audio>
+<p><button id="alignment-prev">이전</button> <span id="alignment-position"></span> <button id="alignment-next">다음</button></p>
+<h2 id="alignment-word"></h2><p id="alignment-timing"></p>
+<button id="alignment-context">주변 문맥 듣기</button> <button id="alignment-whole">단어 듣기</button>
+<p id="alignment-limitations"></p><div id="alignment-units"></div>
+<section id="alignment65-panel" hidden><p>먼저 음성을 듣고 판단해 주세요. 후보 구간은 CTC 모델이 제안한 시간이며, 기존 단어 경계도 비교 기준일 뿐 정답은 아닙니다.</p>
+<div id="alignment65-timeline" aria-label="단어 경계와 CTC 후보 시간 비교"></div>
+<div id="alignment65-questions"></div><div id="alignment65-unit-questions"></div>
+<p>연음, 머뭇거림, 웃음·박수, 발음 축약, 단어 경계가 이르거나 늦게 보이는 경우 등을 메모해 주세요.</p></section>
+<fieldset id="alignment-legacy-question"><legend>음절 경계가 실제 발화와 대체로 맞습니까?</legend><div id="alignment-options"></div>
+<label>메모 <textarea id="alignment-note"></textarea></label><p><button id="alignment-save">판단 저장</button></p></fieldset>
+<details><summary>모델 점수와 기술 정보</summary><pre id="alignment-diagnostics"></pre></details>
+<p><button id="alignment-export">판단 내보내기</button></p>
+</main><link rel="stylesheet" href="alignment_validation.css"><script src="alignment_validation.js"></script><script src="alignment.js"></script></body></html>

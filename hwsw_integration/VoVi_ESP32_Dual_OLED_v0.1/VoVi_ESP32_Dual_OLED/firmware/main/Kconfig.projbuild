@@ -1,0 +1,39 @@
+menu "VoVi device settings"
+    config VOVI_WIFI_SSID
+        string "Wi-Fi SSID"
+        default ""
+    config VOVI_WIFI_PASSWORD
+        string "Wi-Fi password"
+        default ""
+    config VOVI_SERVER_IP
+        string "PC local IPv4 address"
+        default "192.168.0.2"
+    config VOVI_SERVER_PORT
+        int "PC TCP port"
+        range 1024 65535
+        default 8765
+    config VOVI_AUTH_TOKEN
+        string "Shared LAN token (up to 32 ASCII chars)"
+        default "CHANGE_ME_BEFORE_USE"
+    config VOVI_OLED_ADDR
+        hex "SSD1306 I2C address"
+        default 0x3c
+    config VOVI_MIC_PCM_SHIFT
+        int "INMP441 raw signed32 to PCM16 bit shift (verify empirically)"
+        range 8 20
+        default 16
+    config VOVI_MIC_PCM_GAIN
+        int "PCM integer gain (adjust after microphone calibration)"
+        range 1 16
+        default 1
+    config VOVI_SERIAL_TRANSPORT
+        bool "Talk to the PC over the USB serial port (UART0) instead of Wi-Fi"
+        default n
+        help
+            Same byte stream as the TCP link (auth, audio/energy packets, OLED frames) on UART0.
+            Wi-Fi is not started and logging is silenced. The PC runs 0_RUN/serial_bridge.py.
+    config VOVI_SERIAL_BAUD
+        int "Serial transport baud rate"
+        depends on VOVI_SERIAL_TRANSPORT
+        default 921600
+endmenu

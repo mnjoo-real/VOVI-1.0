@@ -1,0 +1,7 @@
+{
+  "encoder_dir": "fine tuning/results/cpu-pilot/model",
+  "head_path": "fine tuning/results/embedding-7emotion-2026-10-15/heads/embedding_mlp64.pt",
+  "identity_path": "fine tuning/results/embedding-7emotion-2026-10-15/cache/identity.json",
+  "training_protocol": "fine tuning/results/embedding-7emotion-2026-10-15/heads/protocol.json",
+  "selection_reason": "Dev-selected head within the predeclared embedding-only branch; chosen for a simple frozen 1024-D input without redundant raw VA features. This runtime choice does not reselect hyperparameters or claim a test-confirmed winner across feature modes."
+}

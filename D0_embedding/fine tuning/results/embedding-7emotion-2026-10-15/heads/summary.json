@@ -1,0 +1,132 @@
+{
+  "stage": "full_embedding_comparison",
+  "n_records": 43975,
+  "n_test": 6585,
+  "selected_by_dev": {
+    "embedding": {
+      "kind": "mlp64",
+      "best_epoch": 150,
+      "epochs_run": 150,
+      "dev_ce": 1.1955667734146118,
+      "learning_rate": 0.0015,
+      "weight_decay": 0.0001,
+      "model": "embedding_mlp64",
+      "feature_mode": "embedding"
+    },
+    "embedding_va": {
+      "kind": "mlp64",
+      "best_epoch": 150,
+      "epochs_run": 150,
+      "dev_ce": 1.1945102214813232,
+      "learning_rate": 0.0015,
+      "weight_decay": 0.0001,
+      "model": "embedding_va_mlp64",
+      "feature_mode": "embedding_va"
+    }
+  },
+  "test": {
+    "embedding": {
+      "distribution": {
+        "n": 6585,
+        "soft_cross_entropy": 1.199788212776184,
+        "target_entropy": 0.548130452632904,
+        "kl_target_to_prediction": 0.6516577005386353,
+        "brier_sum_classes": 0.23183633387088776,
+        "expected_vote_agreement": 0.5699923634529114
+      },
+      "strict_majority": {
+        "n": 5481,
+        "macro_f1": 0.6414176335386247,
+        "uar_present_classes": 0.6109298024485028,
+        "n_present_classes": 7,
+        "accuracy": 0.7006020799124247
+      }
+    },
+    "embedding_va": {
+      "distribution": {
+        "n": 6585,
+        "soft_cross_entropy": 1.2051714658737183,
+        "target_entropy": 0.548130452632904,
+        "kl_target_to_prediction": 0.6570409536361694,
+        "brier_sum_classes": 0.23331214487552643,
+        "expected_vote_agreement": 0.5688078999519348
+      },
+      "strict_majority": {
+        "n": 5481,
+        "macro_f1": 0.6439228395795835,
+        "uar_present_classes": 0.607492887099821,
+        "n_present_classes": 7,
+        "accuracy": 0.69896004378763
+      }
+    }
+  },
+  "prior_baseline_test": {
+    "distribution": {
+      "n": 6585,
+      "soft_cross_entropy": 1.6770043521768945,
+      "target_entropy": 0.548130452632904,
+      "kl_target_to_prediction": 1.1288738765982387,
+      "brier_sum_classes": 0.43279975863293885,
+      "expected_vote_agreement": 0.38639330863952637
+    },
+    "strict_majority": {
+      "n": 5481,
+      "macro_f1": 0.08491931199970693,
+      "uar_present_classes": 0.14285714285714285,
+      "n_present_classes": 7,
+      "accuracy": 0.42291552636380225
+    }
+  },
+  "va_baseline_test": {
+    "distribution": {
+      "n": 6585,
+      "soft_cross_entropy": 1.6242228746414185,
+      "target_entropy": 0.548130452632904,
+      "kl_target_to_prediction": 1.07609224319458,
+      "brier_sum_classes": 0.4070044755935669,
+      "expected_vote_agreement": 0.3994229733943939
+    },
+    "strict_majority": {
+      "n": 5481,
+      "macro_f1": 0.12910955426946896,
+      "uar_present_classes": 0.16997299508084668,
+      "n_present_classes": 7,
+      "accuracy": 0.44718117131910234
+    }
+  },
+  "verification": {
+    "embedding": {
+      "checkpoint_predictions_match": true,
+      "predicted_labels": [
+        "angry",
+        "disgust",
+        "fear",
+        "happiness",
+        "neutral",
+        "sadness",
+        "surprise"
+      ]
+    },
+    "embedding_va": {
+      "checkpoint_predictions_match": true,
+      "predicted_labels": [
+        "angry",
+        "disgust",
+        "fear",
+        "happiness",
+        "neutral",
+        "sadness",
+        "surprise"
+      ]
+    }
+  },
+  "elapsed_head_training_seconds": 6.94640807200085,
+  "encoder_fine_tuned": false,
+  "emoji_training": false,
+  "limitations": [
+    "Exploratory internal holdout; no speaker IDs or speaker-independent claim.",
+    "Test already inspected for VA baseline; no fully unseen external validation.",
+    "Four fixed candidates, no test-driven hyperparameter updates.",
+    "Embedding encodes phonetic/speaker/content information as well as emotion; gains do not isolate their cause."
+  ]
+}

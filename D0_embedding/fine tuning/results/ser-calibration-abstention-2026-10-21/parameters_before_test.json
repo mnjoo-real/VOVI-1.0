@@ -1,0 +1,278 @@
+{
+  "D0_va_only": {
+    "temperature": 1.0130213782952384,
+    "fit_soft_nll": 1.6297874347257144,
+    "raw_fit_soft_nll": 1.6298335370616228,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": null,
+      "margin": null,
+      "force_abstain": true,
+      "dev_accepted_all": 0,
+      "dev_accepted_hard": 0,
+      "dev_wa": null,
+      "reason": "No dev policy meets target accuracy and minimum accepted count"
+    }
+  },
+  "D0_embedding": {
+    "temperature": 1.0519967969743598,
+    "fit_soft_nll": 1.197338832890184,
+    "raw_fit_soft_nll": 1.1984802544840911,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.4,
+      "margin": 0.1,
+      "force_abstain": false,
+      "dev_accepted_all": 2453,
+      "dev_accepted_hard": 2144,
+      "dev_wa": 0.8003731343283582
+    }
+  },
+  "D0_embedding_va": {
+    "temperature": 1.0460698924713003,
+    "fit_soft_nll": 1.1944825347301375,
+    "raw_fit_soft_nll": 1.195383730909013,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.4,
+      "margin": 0.15,
+      "force_abstain": false,
+      "dev_accepted_all": 2368,
+      "dev_accepted_hard": 2066,
+      "dev_wa": 0.8010648596321394
+    }
+  },
+  "D1U_va_only": {
+    "temperature": 0.5645088070330849,
+    "fit_soft_nll": 1.8104700006535541,
+    "raw_fit_soft_nll": 1.8361179140225636,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": null,
+      "margin": null,
+      "force_abstain": true,
+      "dev_accepted_all": 0,
+      "dev_accepted_hard": 0,
+      "dev_wa": null,
+      "reason": "No dev policy meets target accuracy and minimum accepted count"
+    }
+  },
+  "D1U_embedding": {
+    "temperature": 2.15567566185909,
+    "fit_soft_nll": 1.4031397610990368,
+    "raw_fit_soft_nll": 1.7565825772798458,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.2,
+      "margin": 0.25,
+      "force_abstain": false,
+      "dev_accepted_all": 1826,
+      "dev_accepted_hard": 1598,
+      "dev_wa": 0.804755944931164
+    }
+  },
+  "D1U_embedding_va": {
+    "temperature": 2.2489729331739183,
+    "fit_soft_nll": 1.4026604508219536,
+    "raw_fit_soft_nll": 1.8045260693378071,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.45,
+      "margin": 0.15,
+      "force_abstain": false,
+      "dev_accepted_all": 1850,
+      "dev_accepted_hard": 1632,
+      "dev_wa": 0.8014705882352942
+    }
+  },
+  "D1B_va_only": {
+    "temperature": 1.4445608547940154,
+    "fit_soft_nll": 1.8817148020249026,
+    "raw_fit_soft_nll": 1.8930427979324624,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": null,
+      "margin": null,
+      "force_abstain": true,
+      "dev_accepted_all": 0,
+      "dev_accepted_hard": 0,
+      "dev_wa": null,
+      "reason": "No dev policy meets target accuracy and minimum accepted count"
+    }
+  },
+  "D1B_embedding": {
+    "temperature": 2.151350464873729,
+    "fit_soft_nll": 1.4848601938017583,
+    "raw_fit_soft_nll": 1.8215542073009645,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.45,
+      "margin": 0.2,
+      "force_abstain": false,
+      "dev_accepted_all": 1603,
+      "dev_accepted_hard": 1386,
+      "dev_wa": 0.8001443001443002
+    }
+  },
+  "D1B_embedding_va": {
+    "temperature": 2.1181526328223397,
+    "fit_soft_nll": 1.4761435620779242,
+    "raw_fit_soft_nll": 1.7989242815744846,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.45,
+      "margin": 0.25,
+      "force_abstain": false,
+      "dev_accepted_all": 1524,
+      "dev_accepted_hard": 1328,
+      "dev_wa": 0.8057228915662651
+    }
+  },
+  "D2_va_only": {
+    "temperature": 1.1090506981407193,
+    "fit_soft_nll": 1.86582088217979,
+    "raw_fit_soft_nll": 1.8666770139290685,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": null,
+      "margin": null,
+      "force_abstain": true,
+      "dev_accepted_all": 0,
+      "dev_accepted_hard": 0,
+      "dev_wa": null,
+      "reason": "No dev policy meets target accuracy and minimum accepted count"
+    }
+  },
+  "D2_embedding": {
+    "temperature": 1.6654379110068687,
+    "fit_soft_nll": 1.4608464604863727,
+    "raw_fit_soft_nll": 1.5922303908063227,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.45,
+      "margin": 0.0,
+      "force_abstain": false,
+      "dev_accepted_all": 1644,
+      "dev_accepted_hard": 1447,
+      "dev_wa": 0.8099516240497581
+    }
+  },
+  "D2_embedding_va": {
+    "temperature": 1.6327889567542178,
+    "fit_soft_nll": 1.442315229829792,
+    "raw_fit_soft_nll": 1.5645430875694981,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.45,
+      "margin": 0.0,
+      "force_abstain": false,
+      "dev_accepted_all": 1721,
+      "dev_accepted_hard": 1513,
+      "dev_wa": 0.8010575016523463
+    }
+  },
+  "D3_va_only": {
+    "temperature": 0.8291786168170989,
+    "fit_soft_nll": 1.8250540012637764,
+    "raw_fit_soft_nll": 1.828255427958254,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": null,
+      "margin": null,
+      "force_abstain": true,
+      "dev_accepted_all": 0,
+      "dev_accepted_hard": 0,
+      "dev_wa": null,
+      "reason": "No dev policy meets target accuracy and minimum accepted count"
+    }
+  },
+  "D3_embedding": {
+    "temperature": 1.41106759930396,
+    "fit_soft_nll": 1.3594442864500376,
+    "raw_fit_soft_nll": 1.418005968773091,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.2,
+      "margin": 0.2,
+      "force_abstain": false,
+      "dev_accepted_all": 2031,
+      "dev_accepted_hard": 1760,
+      "dev_wa": 0.8022727272727272
+    }
+  },
+  "D3_embedding_va": {
+    "temperature": 1.4142920037583835,
+    "fit_soft_nll": 1.3381567501652913,
+    "raw_fit_soft_nll": 1.3981716758499867,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.2,
+      "margin": 0.2,
+      "force_abstain": false,
+      "dev_accepted_all": 2038,
+      "dev_accepted_hard": 1760,
+      "dev_wa": 0.8079545454545455
+    }
+  },
+  "D4_va_only": {
+    "temperature": 0.9321482444586242,
+    "fit_soft_nll": 1.8715082151899811,
+    "raw_fit_soft_nll": 1.8718239390722595,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": null,
+      "margin": null,
+      "force_abstain": true,
+      "dev_accepted_all": 0,
+      "dev_accepted_hard": 0,
+      "dev_wa": null,
+      "reason": "No dev policy meets target accuracy and minimum accepted count"
+    }
+  },
+  "D4_embedding": {
+    "temperature": 1.8059498918624521,
+    "fit_soft_nll": 1.4981896441555504,
+    "raw_fit_soft_nll": 1.6762221828041381,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.2,
+      "margin": 0.25,
+      "force_abstain": false,
+      "dev_accepted_all": 1516,
+      "dev_accepted_hard": 1330,
+      "dev_wa": 0.8022556390977443
+    }
+  },
+  "D4_embedding_va": {
+    "temperature": 1.7893452124695095,
+    "fit_soft_nll": 1.4842459236099759,
+    "raw_fit_soft_nll": 1.659064256451857,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.45,
+      "margin": 0.0,
+      "force_abstain": false,
+      "dev_accepted_all": 1566,
+      "dev_accepted_hard": 1372,
+      "dev_wa": 0.8017492711370262
+    }
+  }
+}

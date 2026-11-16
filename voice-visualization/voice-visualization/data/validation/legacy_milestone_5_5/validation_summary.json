@@ -1,0 +1,36 @@
+{
+  "source_timeline": "speech_full_timeline.json",
+  "source_timeline_sha256": "96ebe4739b4c71d2ccfd6ac5c692eb8001d0b01761edb9c19a1d320e8598dd20",
+  "source_audio": "speech_full.wav",
+  "source_audio_sha256": "22813dffd18136a5c5cbd1e38f71d014a73e1c9b0a0ec475f6e0b1fc1153b4bd",
+  "dataset_id": "a6b74c31dc43bea22c0eb822ab953863fbfaf615e30fb417388e282327ef507e",
+  "generated_at": "2026-10-06T11:30:18.042063+00:00",
+  "protected_inputs_unchanged": true,
+  "f0_valid": 721,
+  "f0_missing": 908,
+  "current_cues": {
+    "extension": 61,
+    "emphasis": 14,
+    "pause_before": 1
+  },
+  "sample_counts": {
+    "f0": 30,
+    "rms": 20,
+    "extension": 20,
+    "emphasis": 14,
+    "pause": 14,
+    "near_threshold": 20,
+    "visual": 10
+  },
+  "clips": {
+    "clip_count": 128,
+    "decode_passes": 1,
+    "sample_rate": 44100,
+    "channels": 2,
+    "source_container": "mp3",
+    "native_samples_preserved": true,
+    "features_recomputed": false
+  },
+  "main_report": "milestone_5_5_report.json",
+  "event_package": "validation_events.json"
+}

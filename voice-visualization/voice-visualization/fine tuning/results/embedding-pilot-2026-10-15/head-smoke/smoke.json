@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "original_train_recordings": 15,
+  "head_gradient_steps": 3,
+  "probabilities_valid": true,
+  "evidence": "Real cached embeddings and training path smoke only; no test evaluation or model accuracy claim."
+}

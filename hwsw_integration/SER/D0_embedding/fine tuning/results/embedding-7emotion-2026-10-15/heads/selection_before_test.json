@@ -1,0 +1,66 @@
+{
+  "winners": {
+    "embedding": {
+      "kind": "mlp64",
+      "best_epoch": 150,
+      "epochs_run": 150,
+      "dev_ce": 1.1955667734146118,
+      "learning_rate": 0.0015,
+      "weight_decay": 0.0001,
+      "model": "embedding_mlp64",
+      "feature_mode": "embedding"
+    },
+    "embedding_va": {
+      "kind": "mlp64",
+      "best_epoch": 150,
+      "epochs_run": 150,
+      "dev_ce": 1.1945102214813232,
+      "learning_rate": 0.0015,
+      "weight_decay": 0.0001,
+      "model": "embedding_va_mlp64",
+      "feature_mode": "embedding_va"
+    }
+  },
+  "candidates": [
+    {
+      "kind": "linear",
+      "best_epoch": 150,
+      "epochs_run": 150,
+      "dev_ce": 1.2956889867782593,
+      "learning_rate": 0.003,
+      "weight_decay": 0.0001,
+      "model": "embedding_linear",
+      "feature_mode": "embedding"
+    },
+    {
+      "kind": "mlp64",
+      "best_epoch": 150,
+      "epochs_run": 150,
+      "dev_ce": 1.1955667734146118,
+      "learning_rate": 0.0015,
+      "weight_decay": 0.0001,
+      "model": "embedding_mlp64",
+      "feature_mode": "embedding"
+    },
+    {
+      "kind": "linear",
+      "best_epoch": 150,
+      "epochs_run": 150,
+      "dev_ce": 1.2987779378890991,
+      "learning_rate": 0.003,
+      "weight_decay": 0.0001,
+      "model": "embedding_va_linear",
+      "feature_mode": "embedding_va"
+    },
+    {
+      "kind": "mlp64",
+      "best_epoch": 150,
+      "epochs_run": 150,
+      "dev_ce": 1.1945102214813232,
+      "learning_rate": 0.0015,
+      "weight_decay": 0.0001,
+      "model": "embedding_va_mlp64",
+      "feature_mode": "embedding_va"
+    }
+  ]
+}

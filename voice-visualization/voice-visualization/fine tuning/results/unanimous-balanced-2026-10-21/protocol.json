@@ -1,0 +1,96 @@
+{
+  "seed": 20261015,
+  "labels": [
+    "happiness",
+    "angry",
+    "disgust",
+    "fear",
+    "neutral",
+    "sadness",
+    "surprise"
+  ],
+  "counts": {
+    "train": {
+      "happiness": 953,
+      "angry": 1683,
+      "disgust": 532,
+      "fear": 472,
+      "neutral": 390,
+      "sadness": 5558,
+      "surprise": 29
+    },
+    "dev": {
+      "happiness": 203,
+      "angry": 336,
+      "disgust": 105,
+      "fear": 109,
+      "neutral": 75,
+      "sadness": 1155,
+      "surprise": 10
+    },
+    "test": {
+      "happiness": 207,
+      "angry": 346,
+      "disgust": 109,
+      "fear": 97,
+      "neutral": 87,
+      "sadness": 1157,
+      "surprise": 8
+    }
+  },
+  "n_unanimous": 13621,
+  "n_all": 43975,
+  "baseline_manifest_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+  "embedding_identity": {
+    "dimension": 1024,
+    "dtype": "float32",
+    "model_files_sha256": {
+      "config.json": "c0962c3d1f065972bbebbba0bbffb8016ef4e9aae4a9b07e5fec22f770d2cddb",
+      "model.safetensors": "efa5ac1a13b2d2f42182738e44794b1eb4c0cdd221a8b4ae11304c3a5f5fae95",
+      "preprocessor_config.json": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    "model_id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+    "pooling": "last_hidden_state.mean(dim=1), full recording, no padding",
+    "processing": "mono mean; scipy resample_poly; official feature extractor normalization; eager attention",
+    "revision": "6eba34a2485ea31cb03600241787c3a5edab8626",
+    "sample_rate": 16000,
+    "split_manifest_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+    "va_consistency_max_abs_tolerance": 0.005
+  },
+  "model": "Frozen 1024-D encoder + fresh 64-unit Tanh MLP, seven outputs",
+  "balancing": "Full-batch weighted CE. Weight[c]=N_train/(7*n_train[c]); each class has exactly 1/7 objective mass.",
+  "class_weights": {
+    "happiness": 1.441612951581472,
+    "angry": 0.8163144045496986,
+    "disgust": 2.582438238453276,
+    "fear": 2.9107142857142856,
+    "neutral": 3.5227106227106226,
+    "sadness": 0.24718552408368888,
+    "surprise": 47.3743842364532
+  },
+  "controls": [
+    "unanimous_unweighted",
+    "unanimous_balanced",
+    "existing_all_softlabel_head"
+  ],
+  "selection": "Both new heads use unanimous dev macro class CE (equal class contribution); save best before test.",
+  "hyperparameters": {
+    "max_epochs": 150,
+    "patience": 20,
+    "lr": 0.0015,
+    "weight_decay": 0.0001,
+    "threads": 4
+  },
+  "evaluation": "Same existing test IDs; unanimous subset and full soft-label test, no resampling or test weighting.",
+  "scaler": "Fit only unanimous original train; identical for both new heads.",
+  "encoder_fine_tuned": false,
+  "device": "cpu",
+  "torch": "2.14.1+cpu",
+  "limitations": [
+    "Exploratory internal split; previously examined test; no speaker-independent or external-validation claim.",
+    "Unanimous subset changes population and has very few surprise samples.",
+    "Class balancing changes training prior; output probabilities are not calibrated natural-prevalence soft labels.",
+    "Unanimous targets are one-hot, not annotator-disagreement targets.",
+    "Existing model and production configuration remain unchanged."
+  ]
+}

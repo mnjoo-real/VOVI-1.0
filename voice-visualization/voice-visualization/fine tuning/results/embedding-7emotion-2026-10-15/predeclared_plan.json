@@ -1,0 +1,22 @@
+{
+  "split_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+  "features": [
+    "embedding_1024",
+    "embedding_1024_plus_VA_2"
+  ],
+  "heads": [
+    "linear",
+    "mlp64_tanh"
+  ],
+  "seed": 20261015,
+  "epochs": 150,
+  "patience": 20,
+  "learning_rates": [
+    0.003,
+    0.0015
+  ],
+  "weight_decay": 0.0001,
+  "selection": "dev soft CE per feature mode",
+  "encoder_frozen": true,
+  "speaker_independent": false
+}

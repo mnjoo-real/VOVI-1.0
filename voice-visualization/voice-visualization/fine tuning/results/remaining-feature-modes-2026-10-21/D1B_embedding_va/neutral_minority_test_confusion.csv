@@ -1,0 +1,8 @@
+﻿true_label,happiness,angry,disgust,fear,neutral,sadness,surprise
+happiness,265,25,7,3,12,4,0
+angry,23,288,15,23,26,33,2
+disgust,4,14,80,3,8,9,1
+fear,2,15,4,83,4,3,0
+neutral,2,8,1,1,72,3,0
+sadness,75,104,43,49,71,1132,5
+surprise,2,0,1,1,2,1,8

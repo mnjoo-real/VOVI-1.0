@@ -1,0 +1,3877 @@
+{
+  "version": "0.1",
+  "audio": {
+    "src": "../audio/speech_debug.wav",
+    "duration": 45.06000000000006
+  },
+  "normalization": {
+    "pitch": {
+      "min": 101.40847938173854,
+      "median": 226.34692241356368,
+      "max": 400.97481460606457,
+      "valid_count": 721
+    },
+    "volume": {
+      "min": 0.0011635940481095175,
+      "max": 0.12329573070605578,
+      "median": 0.04354448548556751,
+      "valid_count": 1585
+    },
+    "duration": {
+      "min": 0.060000000000002274,
+      "median": 0.4199999999999591,
+      "max": 2.1000000000000085,
+      "valid_count": 1585
+    },
+    "gap": {
+      "min": 0.0,
+      "median": 0.0,
+      "max": 0.5199999999999818,
+      "valid_count": 1585
+    }
+  },
+  "segments": [
+    {
+      "id": "seg_0251",
+      "start": 0,
+      "end": 0.7400000000000091,
+      "text": "경우가 많습니다",
+      "words": [
+        {
+          "id": "word_0251_0004",
+          "text": "경우가",
+          "start": 0.0,
+          "end": 0.3000000000000682,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#BBDCC8",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.024159716525286788,
+            "f0_hz": 158.21045677717683,
+            "voiced_fraction": 0.16666666666666666,
+            "frame_count": 24,
+            "voiced_frame_count": 4,
+            "status": "voiced"
+          },
+          "duration": 0.3000000000000682,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.10000000000002274,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0251_0005",
+          "text": "많습니다",
+          "start": 0.3000000000000682,
+          "end": 0.7400000000000091,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.016073073439223685,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 38,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.4399999999999409,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.10999999999998522,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0252",
+      "start": 0.7400000000000091,
+      "end": 1.1399999999999864,
+      "text": "왜냐",
+      "words": [
+        {
+          "id": "word_0252_0001",
+          "text": "왜냐",
+          "start": 0.7400000000000091,
+          "end": 1.1399999999999864,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.08404674627051018,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 34,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.39999999999997726,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.19999999999998863,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0253",
+      "start": 1.9400000000000546,
+      "end": 3.480000000000018,
+      "text": "나를 제일 잘하는 거는",
+      "words": [
+        {
+          "id": "word_0253_0001",
+          "text": "나를",
+          "start": 1.9400000000000546,
+          "end": 2.6200000000000045,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#EEBEB1",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.06442269846753133,
+            "f0_hz": 293.5307452495941,
+            "voiced_fraction": 0.03225806451612903,
+            "frame_count": 62,
+            "voiced_frame_count": 2,
+            "status": "voiced"
+          },
+          "duration": 0.67999999999995,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.339999999999975,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0253_0002",
+          "text": "제일",
+          "start": 2.6200000000000045,
+          "end": 2.82000000000005,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.06785615565633023,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 14,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.20000000000004547,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.10000000000002274,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0253_0003",
+          "text": "잘하는",
+          "start": 2.82000000000005,
+          "end": 3.2799999999999727,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FCF2EF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.0559262081749873,
+            "f0_hz": 239.8022103323442,
+            "voiced_fraction": 0.125,
+            "frame_count": 40,
+            "voiced_frame_count": 5,
+            "status": "voiced"
+          },
+          "duration": 0.4599999999999227,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.15333333333330756,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0253_0004",
+          "text": "거는",
+          "start": 3.2799999999999727,
+          "end": 3.480000000000018,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.024819546101631753,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 14,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.20000000000004547,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.10000000000002274,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0254",
+      "start": 3.480000000000018,
+      "end": 5.300000000000068,
+      "text": "나였기 때문이거든요",
+      "words": [
+        {
+          "id": "word_0254_0001",
+          "text": "나였기",
+          "start": 3.480000000000018,
+          "end": 4.580000000000041,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#D9EBE0",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.028604644687742233,
+            "f0_hz": 188.14500086724917,
+            "voiced_fraction": 0.028846153846153848,
+            "frame_count": 104,
+            "voiced_frame_count": 3,
+            "status": "voiced"
+          },
+          "duration": 1.1000000000000227,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.36666666666667425,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0254_0002",
+          "text": "때문이거든요",
+          "start": 4.580000000000041,
+          "end": 5.300000000000068,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.013249656742223672,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 66,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.7200000000000273,
+          "derived": {
+            "korean_syllable_count": 6,
+            "duration_per_syllable": 0.12000000000000455,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0255",
+      "start": 6.32000000000005,
+      "end": 7.080000000000041,
+      "text": "그래서 제가 이걸 보고",
+      "words": [
+        {
+          "id": "word_0255_0001",
+          "text": "그래서 제가 이걸 보고",
+          "start": 6.32000000000005,
+          "end": 7.080000000000041,
+          "pause_before": 0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "segment_fallback",
+          "acoustic": {
+            "rms": null,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 0,
+            "voiced_frame_count": 0,
+            "status": "segment_fallback"
+          },
+          "duration": 0.7599999999999909,
+          "derived": {
+            "korean_syllable_count": 9,
+            "duration_per_syllable": null,
+            "extension_available": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0256",
+      "start": 7.080000000000041,
+      "end": 8.420000000000073,
+      "text": "바로 퇴사를 결정칩니다",
+      "words": [
+        {
+          "id": "word_0256_0001",
+          "text": "바로",
+          "start": 7.080000000000041,
+          "end": 7.440000000000055,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F3D1C8",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.05528132193943286,
+            "f0_hz": 273.87386934825736,
+            "voiced_fraction": 0.13333333333333333,
+            "frame_count": 30,
+            "voiced_frame_count": 4,
+            "status": "voiced"
+          },
+          "duration": 0.36000000000001364,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.18000000000000682,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0256_0002",
+          "text": "퇴사를",
+          "start": 7.440000000000055,
+          "end": 7.920000000000073,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F2CCC1",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.04119596309813397,
+            "f0_hz": 279.46823392528927,
+            "voiced_fraction": 0.23809523809523808,
+            "frame_count": 42,
+            "voiced_frame_count": 10,
+            "status": "voiced"
+          },
+          "duration": 0.4800000000000182,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.16000000000000605,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0256_0003",
+          "text": "결정칩니다",
+          "start": 7.920000000000073,
+          "end": 8.420000000000073,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.027400013207653826,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 44,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.5,
+          "derived": {
+            "korean_syllable_count": 5,
+            "duration_per_syllable": 0.1,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0257",
+      "start": 8.420000000000073,
+      "end": 9.580000000000041,
+      "text": "그런데 때마쳐서 그때",
+      "words": [
+        {
+          "id": "word_0257_0001",
+          "text": "그런데",
+          "start": 8.420000000000073,
+          "end": 8.800000000000068,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FCF2EF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.05048909066062206,
+            "f0_hz": 239.8062108189775,
+            "voiced_fraction": 0.0625,
+            "frame_count": 32,
+            "voiced_frame_count": 2,
+            "status": "voiced"
+          },
+          "duration": 0.37999999999999545,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.12666666666666515,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0257_0002",
+          "text": "때마쳐서",
+          "start": 8.800000000000068,
+          "end": 9.340000000000032,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#E7A391",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.055547007177945626,
+            "f0_hz": 321.02470058390634,
+            "voiced_fraction": 0.041666666666666664,
+            "frame_count": 48,
+            "voiced_frame_count": 2,
+            "status": "voiced"
+          },
+          "duration": 0.5399999999999636,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.1349999999999909,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0257_0003",
+          "text": "그때",
+          "start": 9.340000000000032,
+          "end": 9.580000000000041,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.046153056848897464,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 18,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.2400000000000091,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.12000000000000455,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0258",
+      "start": 9.580000000000041,
+      "end": 10.879999999999995,
+      "text": "제가 다녔던 기업에서",
+      "words": [
+        {
+          "id": "word_0258_0001",
+          "text": "제가",
+          "start": 9.580000000000041,
+          "end": 10.080000000000041,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#E2907A",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.0391048239762667,
+            "f0_hz": 341.1017974699996,
+            "voiced_fraction": 0.045454545454545456,
+            "frame_count": 44,
+            "voiced_frame_count": 2,
+            "status": "voiced"
+          },
+          "duration": 0.5,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.25,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0258_0002",
+          "text": "다녔던",
+          "start": 10.080000000000041,
+          "end": 10.460000000000036,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.047767009375548466,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 32,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.37999999999999545,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.12666666666666515,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0258_0003",
+          "text": "기업에서",
+          "start": 10.460000000000036,
+          "end": 10.879999999999995,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.046659948101619164,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 36,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.4199999999999591,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.10499999999998977,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0259",
+      "start": 10.879999999999995,
+      "end": 13.139999999999986,
+      "text": "저를 이스라열로 출장을 보내주게 됩니다",
+      "words": [
+        {
+          "id": "word_0259_0001",
+          "text": "저를",
+          "start": 10.879999999999995,
+          "end": 11.620000000000005,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F0C4B8",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.03965873354707558,
+            "f0_hz": 287.65727825010686,
+            "voiced_fraction": 0.08823529411764706,
+            "frame_count": 68,
+            "voiced_frame_count": 6,
+            "status": "voiced"
+          },
+          "duration": 0.7400000000000091,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.37000000000000455,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0259_0002",
+          "text": "이스라열로",
+          "start": 11.620000000000005,
+          "end": 12.180000000000064,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.04706324431542869,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 50,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.5600000000000591,
+          "derived": {
+            "korean_syllable_count": 5,
+            "duration_per_syllable": 0.11200000000001183,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0259_0003",
+          "text": "출장을",
+          "start": 12.180000000000064,
+          "end": 12.519999999999982,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.04393088880183702,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 28,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.33999999999991815,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.11333333333330604,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0259_0004",
+          "text": "보내주게",
+          "start": 12.519999999999982,
+          "end": 12.940000000000055,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.03180488380829675,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 36,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.42000000000007276,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.10500000000001819,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0259_0005",
+          "text": "됩니다",
+          "start": 12.940000000000055,
+          "end": 13.139999999999986,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.00425305011851981,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 14,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.1999999999999318,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.06666666666664393,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0260",
+      "start": 14.840000000000032,
+      "end": 16.279999999999973,
+      "text": "그때 그 이스라엘 가면",
+      "words": [
+        {
+          "id": "word_0260_0001",
+          "text": "그때",
+          "start": 14.840000000000032,
+          "end": 15.639999999999986,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.02834940080493136,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 74,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.7999999999999545,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.39999999999997726,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0260_0002",
+          "text": "그",
+          "start": 15.639999999999986,
+          "end": 15.779999999999973,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.08661866509708376,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 8,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.13999999999998636,
+          "derived": {
+            "korean_syllable_count": 1,
+            "duration_per_syllable": 0.13999999999998636,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0260_0003",
+          "text": "이스라엘",
+          "start": 15.779999999999973,
+          "end": 16.08000000000004,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F7DED8",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.07771284082478352,
+            "f0_hz": 260.0,
+            "voiced_fraction": 0.125,
+            "frame_count": 24,
+            "voiced_frame_count": 3,
+            "status": "voiced"
+          },
+          "duration": 0.3000000000000682,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.07500000000001705,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0260_0004",
+          "text": "가면",
+          "start": 16.08000000000004,
+          "end": 16.279999999999973,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F7E0DA",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.042811077957972093,
+            "f0_hz": 258.50251019256234,
+            "voiced_fraction": 0.14285714285714285,
+            "frame_count": 14,
+            "voiced_frame_count": 2,
+            "status": "voiced"
+          },
+          "duration": 0.1999999999999318,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.0999999999999659,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0261",
+      "start": 16.279999999999973,
+      "end": 17.120000000000005,
+      "text": "통곡의 벽이라고",
+      "words": [
+        {
+          "id": "word_0261_0001",
+          "text": "통곡의",
+          "start": 16.279999999999973,
+          "end": 16.74000000000001,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#E7A290",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.04076495770327079,
+            "f0_hz": 321.95185369813447,
+            "voiced_fraction": 0.225,
+            "frame_count": 40,
+            "voiced_frame_count": 9,
+            "status": "voiced"
+          },
+          "duration": 0.4600000000000364,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.15333333333334545,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0261_0002",
+          "text": "벽이라고",
+          "start": 16.74000000000001,
+          "end": 17.120000000000005,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.07846516573271353,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 32,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.37999999999999545,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.09499999999999886,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0262",
+      "start": 17.120000000000005,
+      "end": 19.0,
+      "text": "소원을 써서 놓고",
+      "words": [
+        {
+          "id": "word_0262_0001",
+          "text": "소원을",
+          "start": 17.120000000000005,
+          "end": 17.680000000000064,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F2CFC5",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.06831829788028983,
+            "f0_hz": 276.25826747841137,
+            "voiced_fraction": 0.52,
+            "frame_count": 50,
+            "voiced_frame_count": 26,
+            "status": "voiced"
+          },
+          "duration": 0.5600000000000591,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.18666666666668638,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0262_0002",
+          "text": "써서",
+          "start": 17.680000000000064,
+          "end": 18.659999999999968,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F6DCD5",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.062317605889795374,
+            "f0_hz": 262.2636095780709,
+            "voiced_fraction": 0.13043478260869565,
+            "frame_count": 92,
+            "voiced_frame_count": 12,
+            "status": "voiced"
+          },
+          "duration": 0.9799999999999045,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.48999999999995225,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0262_0003",
+          "text": "놓고",
+          "start": 18.659999999999968,
+          "end": 19.0,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.05446999668566541,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 28,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.34000000000003183,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.17000000000001592,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0263",
+      "start": 19.0,
+      "end": 20.019999999999982,
+      "text": "이렇게 기도를 하는 데가 있어요",
+      "words": [
+        {
+          "id": "word_0263_0001",
+          "text": "이렇게",
+          "start": 19.0,
+          "end": 19.180000000000064,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.06462451287269533,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 12,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.18000000000006366,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.060000000000021224,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0263_0002",
+          "text": "기도를",
+          "start": 19.180000000000064,
+          "end": 19.519999999999982,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FEFAF9",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.06699527779480234,
+            "f0_hz": 231.63366671648822,
+            "voiced_fraction": 0.10714285714285714,
+            "frame_count": 28,
+            "voiced_frame_count": 3,
+            "status": "voiced"
+          },
+          "duration": 0.33999999999991815,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.11333333333330604,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0263_0003",
+          "text": "하는",
+          "start": 19.519999999999982,
+          "end": 19.620000000000005,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.07821864035521292,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 4,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.10000000000002274,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.05000000000001137,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0263_0004",
+          "text": "데가",
+          "start": 19.620000000000005,
+          "end": 19.840000000000032,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#E2F0E7",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.06294570152866225,
+            "f0_hz": 197.04315364635175,
+            "voiced_fraction": 0.1875,
+            "frame_count": 16,
+            "voiced_frame_count": 3,
+            "status": "voiced"
+          },
+          "duration": 0.22000000000002728,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.11000000000001364,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0263_0005",
+          "text": "있어요",
+          "start": 19.840000000000032,
+          "end": 20.019999999999982,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.018094773741233167,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 12,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.17999999999994998,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.059999999999983324,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0264",
+      "start": 20.019999999999982,
+      "end": 21.440000000000055,
+      "text": "저는 이제 종교에는 아니지만",
+      "words": [
+        {
+          "id": "word_0264_0001",
+          "text": "저는",
+          "start": 20.019999999999982,
+          "end": 20.460000000000036,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.03651176512580064,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 38,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.44000000000005457,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.22000000000002728,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0264_0002",
+          "text": "이제",
+          "start": 20.460000000000036,
+          "end": 20.620000000000005,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.032835214582334266,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 10,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.15999999999996817,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.07999999999998408,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0264_0003",
+          "text": "종교에는",
+          "start": 20.620000000000005,
+          "end": 20.980000000000018,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#CFE6D8",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.06086103056217118,
+            "f0_hz": 178.10554604668133,
+            "voiced_fraction": 0.06666666666666667,
+            "frame_count": 30,
+            "voiced_frame_count": 2,
+            "status": "voiced"
+          },
+          "duration": 0.36000000000001364,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.09000000000000341,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0264_0004",
+          "text": "아니지만",
+          "start": 20.980000000000018,
+          "end": 21.440000000000055,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#98CAAC",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.05734120036870413,
+            "f0_hz": 123.05906818609382,
+            "voiced_fraction": 0.05,
+            "frame_count": 40,
+            "voiced_frame_count": 2,
+            "status": "voiced"
+          },
+          "duration": 0.4600000000000364,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.1150000000000091,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0265",
+      "start": 21.440000000000055,
+      "end": 23.82000000000005,
+      "text": "제 꿈을 거기다가 적어 놓습니다",
+      "words": [
+        {
+          "id": "word_0265_0001",
+          "text": "제",
+          "start": 21.440000000000055,
+          "end": 22.480000000000018,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": true,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": "~",
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.028219575864769853,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 98,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 1.0399999999999636,
+          "derived": {
+            "korean_syllable_count": 1,
+            "duration_per_syllable": 1.0399999999999636,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0265_0002",
+          "text": "꿈을",
+          "start": 22.480000000000018,
+          "end": 22.860000000000014,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#ECF5F0",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.06190341723968478,
+            "f0_hz": 207.55758045272898,
+            "voiced_fraction": 0.34375,
+            "frame_count": 32,
+            "voiced_frame_count": 11,
+            "status": "voiced"
+          },
+          "duration": 0.37999999999999545,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.18999999999999773,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0265_0003",
+          "text": "거기다가",
+          "start": 22.860000000000014,
+          "end": 23.200000000000045,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.03677792674866351,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 28,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.34000000000003183,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.08500000000000796,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0265_0004",
+          "text": "적어",
+          "start": 23.200000000000045,
+          "end": 23.460000000000036,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.03361763938414769,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 20,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.2599999999999909,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.12999999999999545,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0265_0005",
+          "text": "놓습니다",
+          "start": 23.460000000000036,
+          "end": 23.82000000000005,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.018438540228843944,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 30,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.36000000000001364,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.09000000000000341,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0266",
+      "start": 23.82000000000005,
+      "end": 25.539999999999964,
+      "text": "그때 회사 이름을 정했거든요",
+      "words": [
+        {
+          "id": "word_0266_0001",
+          "text": "그때",
+          "start": 23.82000000000005,
+          "end": 24.460000000000036,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.018487813506285745,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 58,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.6399999999999864,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.3199999999999932,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0266_0002",
+          "text": "회사",
+          "start": 24.460000000000036,
+          "end": 24.74000000000001,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#B6D9C4",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.07748884862046472,
+            "f0_hz": 152.82122781686914,
+            "voiced_fraction": 0.22727272727272727,
+            "frame_count": 22,
+            "voiced_frame_count": 5,
+            "status": "voiced"
+          },
+          "duration": 0.2799999999999727,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.13999999999998636,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0266_0003",
+          "text": "이름을",
+          "start": 24.74000000000001,
+          "end": 24.980000000000018,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.07090706558199343,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 18,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.2400000000000091,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.08000000000000303,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0266_0004",
+          "text": "정했거든요",
+          "start": 24.980000000000018,
+          "end": 25.539999999999964,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.022046989507889653,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 50,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.5599999999999454,
+          "derived": {
+            "korean_syllable_count": 5,
+            "duration_per_syllable": 0.11199999999998908,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0267",
+      "start": 25.539999999999964,
+      "end": 27.340000000000032,
+      "text": "우리 플리토라는 회사를",
+      "words": [
+        {
+          "id": "word_0267_0001",
+          "text": "우리",
+          "start": 25.539999999999964,
+          "end": 26.279999999999973,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FEFAF9",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.01162172519382307,
+            "f0_hz": 231.63366671648822,
+            "voiced_fraction": 0.04411764705882353,
+            "frame_count": 68,
+            "voiced_frame_count": 3,
+            "status": "voiced"
+          },
+          "duration": 0.7400000000000091,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.37000000000000455,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0267_0002",
+          "text": "플리토라는",
+          "start": 26.279999999999973,
+          "end": 26.940000000000055,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F4D3CA",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.04952652905178532,
+            "f0_hz": 271.7660052464835,
+            "voiced_fraction": 0.06666666666666667,
+            "frame_count": 60,
+            "voiced_frame_count": 4,
+            "status": "voiced"
+          },
+          "duration": 0.6600000000000819,
+          "derived": {
+            "korean_syllable_count": 5,
+            "duration_per_syllable": 0.13200000000001638,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0267_0003",
+          "text": "회사를",
+          "start": 26.940000000000055,
+          "end": 27.340000000000032,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#CBE4D4",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.037334355977246256,
+            "f0_hz": 173.52918104210445,
+            "voiced_fraction": 0.08823529411764706,
+            "frame_count": 34,
+            "voiced_frame_count": 3,
+            "status": "voiced"
+          },
+          "duration": 0.39999999999997726,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.13333333333332575,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0268",
+      "start": 27.340000000000032,
+      "end": 28.180000000000064,
+      "text": "창업을 하겠다",
+      "words": [
+        {
+          "id": "word_0268_0001",
+          "text": "창업을",
+          "start": 27.340000000000032,
+          "end": 27.879999999999995,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#EFF7F2",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.026905851002670154,
+            "f0_hz": 209.97278616854953,
+            "voiced_fraction": 0.08333333333333333,
+            "frame_count": 48,
+            "voiced_frame_count": 4,
+            "status": "voiced"
+          },
+          "duration": 0.5399999999999636,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.17999999999998786,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0268_0002",
+          "text": "하겠다",
+          "start": 27.879999999999995,
+          "end": 28.180000000000064,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.020587731816775527,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 24,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.3000000000000682,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.10000000000002274,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0269",
+      "start": 28.180000000000064,
+      "end": 30.100000000000023,
+      "text": "그렇게 적어 놓고",
+      "words": [
+        {
+          "id": "word_0269_0001",
+          "text": "그렇게",
+          "start": 28.180000000000064,
+          "end": 28.920000000000073,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.015102210856668677,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 68,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.7400000000000091,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.2466666666666697,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0269_0002",
+          "text": "적어",
+          "start": 28.920000000000073,
+          "end": 29.620000000000005,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.03689160891575983,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 64,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.6999999999999318,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.3499999999999659,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0269_0003",
+          "text": "놓고",
+          "start": 29.620000000000005,
+          "end": 30.100000000000023,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#EBB4A5",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.044180712512950034,
+            "f0_hz": 303.8820846259238,
+            "voiced_fraction": 0.11904761904761904,
+            "frame_count": 42,
+            "voiced_frame_count": 5,
+            "status": "voiced"
+          },
+          "duration": 0.4800000000000182,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.2400000000000091,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0270",
+      "start": 30.100000000000023,
+      "end": 31.139999999999986,
+      "text": "바로 2012년",
+      "words": [
+        {
+          "id": "word_0270_0001",
+          "text": "바로",
+          "start": 30.100000000000023,
+          "end": 30.720000000000027,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.018562125753666465,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 56,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.6200000000000045,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.3100000000000023,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0270_0002",
+          "text": "2012년",
+          "start": 30.720000000000027,
+          "end": 31.139999999999986,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F1F8F4",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.02255949388335566,
+            "f0_hz": 212.42318304405302,
+            "voiced_fraction": 0.1111111111111111,
+            "frame_count": 36,
+            "voiced_frame_count": 4,
+            "status": "voiced"
+          },
+          "duration": 0.4199999999999591,
+          "derived": {
+            "korean_syllable_count": 1,
+            "duration_per_syllable": null,
+            "extension_available": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0271",
+      "start": 32.200000000000045,
+      "end": 33.32000000000005,
+      "text": "창업을 하게 됩니다",
+      "words": [
+        {
+          "id": "word_0271_0001",
+          "text": "창업을",
+          "start": 32.200000000000045,
+          "end": 33.0,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#E1EFE6",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.023102304252603532,
+            "f0_hz": 195.90826859169485,
+            "voiced_fraction": 0.02702702702702703,
+            "frame_count": 74,
+            "voiced_frame_count": 2,
+            "status": "voiced"
+          },
+          "duration": 0.7999999999999545,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.2666666666666515,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0271_0002",
+          "text": "하게",
+          "start": 33.0,
+          "end": 33.08000000000004,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.02079538539310747,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 2,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.08000000000004093,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.040000000000020464,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0271_0003",
+          "text": "됩니다",
+          "start": 33.08000000000004,
+          "end": 33.32000000000005,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.008360541939995277,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 18,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.2400000000000091,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.08000000000000303,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0272",
+      "start": 33.32000000000005,
+      "end": 35.06000000000006,
+      "text": "그리고 제가 말한",
+      "words": [
+        {
+          "id": "word_0272_0001",
+          "text": "그리고",
+          "start": 33.32000000000005,
+          "end": 34.22000000000003,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.03468657080832768,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 84,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.8999999999999773,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.29999999999999244,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0272_0002",
+          "text": "제가",
+          "start": 34.22000000000003,
+          "end": 34.58000000000004,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F5D9D1",
+            "font_weight": 900,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.09340955152652704,
+            "f0_hz": 266.0772119191614,
+            "voiced_fraction": 0.03333333333333333,
+            "frame_count": 30,
+            "voiced_frame_count": 1,
+            "status": "voiced"
+          },
+          "duration": 0.36000000000001364,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.18000000000000682,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0272_0003",
+          "text": "말한",
+          "start": 34.58000000000004,
+          "end": 35.06000000000006,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F2CEC4",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.06301812278041241,
+            "f0_hz": 277.05613042340593,
+            "voiced_fraction": 0.023809523809523808,
+            "frame_count": 42,
+            "voiced_frame_count": 1,
+            "status": "voiced"
+          },
+          "duration": 0.4800000000000182,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.2400000000000091,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0273",
+      "start": 35.06000000000006,
+      "end": 36.0,
+      "text": "저의 약속을",
+      "words": [
+        {
+          "id": "word_0273_0001",
+          "text": "저의",
+          "start": 35.06000000000006,
+          "end": 35.539999999999964,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.061053946244235574,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 42,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.4799999999999045,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.23999999999995225,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0273_0002",
+          "text": "약속을",
+          "start": 35.539999999999964,
+          "end": 36.0,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.05284557283697024,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 40,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.4600000000000364,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.15333333333334545,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0274",
+      "start": 36.0,
+      "end": 37.200000000000045,
+      "text": "제 자신에게 지키기 위해서",
+      "words": [
+        {
+          "id": "word_0274_0001",
+          "text": "제",
+          "start": 36.0,
+          "end": 36.15999999999997,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.07672110246434294,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 10,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.15999999999996817,
+          "derived": {
+            "korean_syllable_count": 1,
+            "duration_per_syllable": 0.15999999999996817,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0274_0002",
+          "text": "자신에게",
+          "start": 36.15999999999997,
+          "end": 36.65999999999997,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.0651373031899381,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 44,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.5,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.125,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0274_0003",
+          "text": "지키기",
+          "start": 36.65999999999997,
+          "end": 37.0,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.0244771380108837,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 28,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.34000000000003183,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.11333333333334394,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0274_0004",
+          "text": "위해서",
+          "start": 37.0,
+          "end": 37.200000000000045,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.01705783555723356,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 14,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.20000000000004547,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.06666666666668182,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0275",
+      "start": 37.200000000000045,
+      "end": 38.74000000000001,
+      "text": "남한테 인정받고 싶은 생각은 없고",
+      "words": [
+        {
+          "id": "word_0275_0001",
+          "text": "남한테",
+          "start": 37.200000000000045,
+          "end": 37.539999999999964,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.045263000404274875,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 28,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.33999999999991815,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.11333333333330604,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0275_0002",
+          "text": "인정받고",
+          "start": 37.539999999999964,
+          "end": 38.039999999999964,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#E4F1E9",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.03754178701162357,
+            "f0_hz": 199.05714211763006,
+            "voiced_fraction": 0.22727272727272727,
+            "frame_count": 44,
+            "voiced_frame_count": 10,
+            "status": "voiced"
+          },
+          "duration": 0.5,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.125,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0275_0003",
+          "text": "싶은",
+          "start": 38.039999999999964,
+          "end": 38.180000000000064,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.02259929203542244,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 8,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.14000000000010004,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.07000000000005002,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0275_0004",
+          "text": "생각은",
+          "start": 38.180000000000064,
+          "end": 38.60000000000002,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.028473785112679572,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 36,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.4199999999999591,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.13999999999998636,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0275_0005",
+          "text": "없고",
+          "start": 38.60000000000002,
+          "end": 38.74000000000001,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.009874563028404624,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 8,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.13999999999998636,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.06999999999999318,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0276",
+      "start": 38.74000000000001,
+      "end": 41.360000000000014,
+      "text": "제 자신에게 지키기 위해서",
+      "words": [
+        {
+          "id": "word_0276_0001",
+          "text": "제",
+          "start": 38.74000000000001,
+          "end": 39.58000000000004,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": true,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": "~",
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.04305844319136699,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 78,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.8400000000000318,
+          "derived": {
+            "korean_syllable_count": 1,
+            "duration_per_syllable": 0.8400000000000318,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0276_0002",
+          "text": "자신에게",
+          "start": 39.58000000000004,
+          "end": 40.22000000000003,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#F8FBF9",
+            "font_weight": 700,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.07987108825209589,
+            "f0_hz": 219.27364800111746,
+            "voiced_fraction": 0.13793103448275862,
+            "frame_count": 58,
+            "voiced_frame_count": 8,
+            "status": "voiced"
+          },
+          "duration": 0.6399999999999864,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.1599999999999966,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0276_0003",
+          "text": "지키기",
+          "start": 40.22000000000003,
+          "end": 41.120000000000005,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FBFDFB",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.04116090493434556,
+            "f0_hz": 221.81408426234952,
+            "voiced_fraction": 0.07142857142857142,
+            "frame_count": 84,
+            "voiced_frame_count": 6,
+            "status": "voiced"
+          },
+          "duration": 0.8999999999999773,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.29999999999999244,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0276_0004",
+          "text": "위해서",
+          "start": 41.120000000000005,
+          "end": 41.360000000000014,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#A9D2B9",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.04667516993894614,
+            "f0_hz": 139.33055012971812,
+            "voiced_fraction": 0.16666666666666666,
+            "frame_count": 18,
+            "voiced_frame_count": 3,
+            "status": "voiced"
+          },
+          "duration": 0.2400000000000091,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.08000000000000303,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0277",
+      "start": 41.360000000000014,
+      "end": 42.74000000000001,
+      "text": "정말 열심히 해서",
+      "words": [
+        {
+          "id": "word_0277_0001",
+          "text": "정말",
+          "start": 41.360000000000014,
+          "end": 41.82000000000005,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#C6E1D0",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.025989229484303343,
+            "f0_hz": 168.58914210463126,
+            "voiced_fraction": 0.075,
+            "frame_count": 40,
+            "voiced_frame_count": 3,
+            "status": "voiced"
+          },
+          "duration": 0.4600000000000364,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.2300000000000182,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0277_0002",
+          "text": "열심히",
+          "start": 41.82000000000005,
+          "end": 42.42000000000007,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#D1E7D9",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.03293924230179631,
+            "f0_hz": 179.64867439581087,
+            "voiced_fraction": 0.12962962962962962,
+            "frame_count": 54,
+            "voiced_frame_count": 7,
+            "status": "voiced"
+          },
+          "duration": 0.6000000000000227,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.2000000000000076,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0277_0003",
+          "text": "해서",
+          "start": 42.42000000000007,
+          "end": 42.74000000000001,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.026438801271753822,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 26,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.31999999999993634,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.15999999999996817,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0278",
+      "start": 42.74000000000001,
+      "end": 43.77999999999997,
+      "text": "아까 보셨지만",
+      "words": [
+        {
+          "id": "word_0278_0001",
+          "text": "아까",
+          "start": 42.74000000000001,
+          "end": 42.98000000000002,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.020196983443352905,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 18,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.2400000000000091,
+          "derived": {
+            "korean_syllable_count": 2,
+            "duration_per_syllable": 0.12000000000000455,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0278_0002",
+          "text": "보셨지만",
+          "start": 42.98000000000002,
+          "end": 43.77999999999997,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#A6D1B6",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.03656496275684378,
+            "f0_hz": 136.54714104811663,
+            "voiced_fraction": 0.02702702702702703,
+            "frame_count": 74,
+            "voiced_frame_count": 2,
+            "status": "voiced"
+          },
+          "duration": 0.7999999999999545,
+          "derived": {
+            "korean_syllable_count": 4,
+            "duration_per_syllable": 0.19999999999998863,
+            "extension_available": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "seg_0279",
+      "start": 43.77999999999997,
+      "end": 45.06000000000006,
+      "text": "로이킴 정도는 안 됐지만",
+      "words": [
+        {
+          "id": "word_0279_0001",
+          "text": "로이킴",
+          "start": 43.77999999999997,
+          "end": 44.34000000000003,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#92C7A6",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": "",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.036783581282077156,
+            "f0_hz": 116.82515679398088,
+            "voiced_fraction": 0.16,
+            "frame_count": 50,
+            "voiced_frame_count": 8,
+            "status": "voiced"
+          },
+          "duration": 0.5600000000000591,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.18666666666668638,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0279_0002",
+          "text": "정도는",
+          "start": 44.34000000000003,
+          "end": 44.65999999999997,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#D3E8DB",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.05302318435927076,
+            "f0_hz": 181.73609144327253,
+            "voiced_fraction": 0.11538461538461539,
+            "frame_count": 26,
+            "voiced_frame_count": 3,
+            "status": "voiced"
+          },
+          "duration": 0.31999999999993634,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.10666666666664544,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0279_0003",
+          "text": "안",
+          "start": 44.65999999999997,
+          "end": 44.74000000000001,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 300,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.02639425093266524,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 2,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.08000000000004093,
+          "derived": {
+            "korean_syllable_count": 1,
+            "duration_per_syllable": 0.08000000000004093,
+            "extension_available": true
+          }
+        },
+        {
+          "id": "word_0279_0004",
+          "text": "됐지만",
+          "start": 44.74000000000001,
+          "end": 45.06000000000006,
+          "pause_before": 0.0,
+          "style": {
+            "emphasis": false,
+            "extension": false,
+            "pause_before": false
+          },
+          "visual": {
+            "color": "#FFFFFF",
+            "font_weight": 500,
+            "extension_marker": null,
+            "emphasis_marker": null,
+            "pause_before_marker": null
+          },
+          "units": [],
+          "separator": " ",
+          "timing_source": "word",
+          "acoustic": {
+            "rms": 0.05015213957186136,
+            "f0_hz": null,
+            "voiced_fraction": 0.0,
+            "frame_count": 26,
+            "voiced_frame_count": 0,
+            "status": "unvoiced"
+          },
+          "duration": 0.32000000000005,
+          "derived": {
+            "korean_syllable_count": 3,
+            "duration_per_syllable": 0.10666666666668334,
+            "extension_available": true
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "source_audio": "speech_full.wav",
+    "stt_engine": "faster-whisper",
+    "stt_engine_version": "1.2.1",
+    "stt_model": "small",
+    "language": "ko",
+    "language_probability": 1,
+    "device": "cpu",
+    "compute_type": "int8",
+    "beam_size": 5,
+    "word_timestamps": true,
+    "timing_tolerance_seconds": 1e-06,
+    "preprocessed_at": "2026-10-06T09:02:03.448564+00:00",
+    "schema_version": "0.1",
+    "duration_source": "faster-whisper decoded media duration",
+    "warnings": [
+      "Segment 20: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 23: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 31: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 59: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 63: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 67: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 73: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 88: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 115: word exceeds segment bounds; using segment_fallback (no word paint-on timing)",
+      "Segment 142: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 143: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 155: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 169: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 177: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 179: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 182: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 204: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 217: word exceeds segment bounds; using segment_fallback (no word paint-on timing)",
+      "Segment 236: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 239: word exceeds segment bounds; using segment_fallback (no word paint-on timing)",
+      "Segment 249: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 255: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 284: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 285: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 289: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 291: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 304: word exceeds segment bounds; using segment_fallback (no word paint-on timing)",
+      "Segment 314: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 350: word exceeds segment bounds; using segment_fallback (no word paint-on timing)",
+      "Segment 360: word exceeds segment bounds; using segment_fallback (no word paint-on timing)",
+      "Segment 366: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 373: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 374: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 376: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 380: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 383: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 392: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 422: word exceeds segment bounds; using segment_fallback (no word paint-on timing)",
+      "Segment 426: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 432: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 460: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 461: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "Segment 470: overlapping word timestamps; using segment_fallback (no word paint-on timing)",
+      "word_0018_0006: too_short; F0 unavailable",
+      "word_0020_0001: segment_fallback; F0 unavailable",
+      "word_0023_0001: segment_fallback; F0 unavailable",
+      "word_0031_0001: segment_fallback; F0 unavailable",
+      "word_0049_0004: too_short; F0 unavailable",
+      "word_0059_0001: segment_fallback; F0 unavailable",
+      "word_0063_0001: segment_fallback; F0 unavailable",
+      "word_0067_0001: segment_fallback; F0 unavailable",
+      "word_0073_0001: segment_fallback; F0 unavailable",
+      "word_0088_0001: segment_fallback; F0 unavailable",
+      "word_0115_0001: segment_fallback; F0 unavailable",
+      "word_0121_0002: too_short; F0 unavailable",
+      "word_0142_0001: segment_fallback; F0 unavailable",
+      "word_0143_0001: segment_fallback; F0 unavailable",
+      "word_0145_0003: invalid_interval; F0 unavailable",
+      "word_0155_0001: segment_fallback; F0 unavailable",
+      "word_0169_0001: segment_fallback; F0 unavailable",
+      "word_0177_0001: segment_fallback; F0 unavailable",
+      "word_0179_0001: segment_fallback; F0 unavailable",
+      "word_0182_0001: segment_fallback; F0 unavailable",
+      "word_0204_0001: segment_fallback; F0 unavailable",
+      "word_0217_0001: segment_fallback; F0 unavailable",
+      "word_0236_0001: segment_fallback; F0 unavailable",
+      "word_0239_0001: segment_fallback; F0 unavailable",
+      "word_0249_0001: segment_fallback; F0 unavailable",
+      "word_0255_0001: segment_fallback; F0 unavailable",
+      "word_0284_0001: segment_fallback; F0 unavailable",
+      "word_0285_0001: segment_fallback; F0 unavailable",
+      "word_0289_0001: segment_fallback; F0 unavailable",
+      "word_0291_0001: segment_fallback; F0 unavailable",
+      "word_0304_0001: segment_fallback; F0 unavailable",
+      "word_0314_0001: segment_fallback; F0 unavailable",
+      "word_0350_0001: segment_fallback; F0 unavailable",
+      "word_0360_0001: segment_fallback; F0 unavailable",
+      "word_0366_0001: segment_fallback; F0 unavailable",
+      "word_0373_0001: segment_fallback; F0 unavailable",
+      "word_0374_0001: segment_fallback; F0 unavailable",
+      "word_0376_0001: segment_fallback; F0 unavailable",
+      "word_0380_0001: segment_fallback; F0 unavailable",
+      "word_0383_0001: segment_fallback; F0 unavailable",
+      "word_0392_0001: segment_fallback; F0 unavailable",
+      "word_0422_0001: segment_fallback; F0 unavailable",
+      "word_0426_0001: segment_fallback; F0 unavailable",
+      "word_0432_0001: segment_fallback; F0 unavailable",
+      "word_0460_0001: segment_fallback; F0 unavailable",
+      "word_0461_0001: segment_fallback; F0 unavailable",
+      "word_0470_0001: segment_fallback; F0 unavailable"
+    ],
+    "audio_features": {
+      "sample_rate": 16000,
+      "pitch_backend": "librosa_pyin",
+      "fmin_hz": 65.0,
+      "fmax_hz": 600.0,
+      "frame_size": 1024,
+      "hop_size": 160,
+      "voiced_probability_min": 0.5,
+      "silence_rms": 0.0,
+      "n_thresholds": 100,
+      "beta_parameters": [
+        2,
+        18
+      ],
+      "boltzmann_parameter": 2.0,
+      "resolution": 0.1,
+      "max_transition_rate": 35.92,
+      "switch_prob": 0.01,
+      "no_trough_prob": 0.01,
+      "backend_version": "0.11.0",
+      "analyzed_at": "2026-10-06T09:07:55.034518+00:00",
+      "numpy_version": "2.5.3",
+      "decoder": "PyAV",
+      "decoder_version": "16.0.1",
+      "source_sample_rate": 44100,
+      "source_channels": 2,
+      "decoded_analysis_duration": 1027.08825,
+      "mono_conversion": "arithmetic mean of all channels after float conversion and resampling",
+      "representative_f0": "median of reliable voiced frames within each interval",
+      "voiced_fraction_definition": "reliable voiced frames / complete frames; zero if no complete frames",
+      "center": false,
+      "padding": "none",
+      "sample_index_rule": "round(seconds * sample_rate), clipped",
+      "summary_population": "valid canonical word intervals; duration and gap in seconds, volume is raw RMS",
+      "summary_weighting": "one value per valid word; no duration or frame weighting"
+    },
+    "asr_segment_count": 471,
+    "asr_word_count": 1763,
+    "speech_style_analysis": {
+      "granularity": "word_proxy",
+      "scope": "full_recording",
+      "source_audio": "speech_full.wav",
+      "full_audio_duration": 1027.08825,
+      "analyzed_at": "2026-10-06T09:09:22.541658+00:00",
+      "thresholds": {
+        "extension_duration_per_syllable": 0.4899999999999963,
+        "extension_min_rms": 0.019491868422199507,
+        "emphasis_pitch_hz": 289.3236599107488,
+        "emphasis_rms": 0.06938726919145753,
+        "pause_gap_seconds": 0.4599999999999938
+      },
+      "strategies": {
+        "extension_duration_per_syllable": {
+          "strategy": "quantile",
+          "quantile": 0.95,
+          "value": null
+        },
+        "extension_min_rms": {
+          "strategy": "quantile",
+          "quantile": 0.1,
+          "value": null
+        },
+        "emphasis_pitch_hz": {
+          "strategy": "quantile",
+          "quantile": 0.9,
+          "value": null
+        },
+        "emphasis_rms": {
+          "strategy": "quantile",
+          "quantile": 0.9,
+          "value": null
+        },
+        "pause_gap_seconds": {
+          "strategy": "quantile",
+          "quantile": 0.9,
+          "value": null
+        }
+      },
+      "quantile_method": "linear",
+      "defaults_status": "PROVISIONAL DEVELOPMENT DEFAULTS; not paper-reported constants",
+      "total_timeline_words": 1629,
+      "total_analyzed_words": 1585,
+      "counts": {
+        "extension": {
+          "count": 61,
+          "percentage": 3.8485804416403786
+        },
+        "emphasis": {
+          "count": 14,
+          "percentage": 0.8832807570977917
+        },
+        "pause_before": {
+          "count": 1,
+          "percentage": 0.06309148264984228
+        }
+      },
+      "distributions": {
+        "extension_duration_per_syllable": {
+          "valid_count": 1519,
+          "quantiles": {
+            "0.0": 0.040000000000020464,
+            "0.1": 0.0800000000000125,
+            "0.25": 0.10500000000001108,
+            "0.5": 0.1449999999999818,
+            "0.75": 0.21999999999999886,
+            "0.9": 0.35999999999998805,
+            "0.95": 0.4899999999999963,
+            "1.0": 1.5799999999999272
+          }
+        },
+        "extension_min_rms": {
+          "valid_count": 1585,
+          "quantiles": {
+            "0.0": 0.0011635940481095175,
+            "0.1": 0.019491868422199507,
+            "0.25": 0.03056025307316603,
+            "0.5": 0.04354448548556751,
+            "0.75": 0.05761100526973704,
+            "0.9": 0.06938726919145753,
+            "0.95": 0.0779284589002585,
+            "1.0": 0.12329573070605578
+          }
+        },
+        "emphasis_pitch_hz": {
+          "valid_count": 721,
+          "quantiles": {
+            "0.0": 101.40847938173854,
+            "0.1": 150.77163148366395,
+            "0.25": 195.90826859169485,
+            "0.5": 226.34692241356368,
+            "0.75": 259.8223541114879,
+            "0.9": 289.3236599107488,
+            "0.95": 304.76227012983105,
+            "1.0": 400.97481460606457
+          }
+        },
+        "emphasis_rms": {
+          "valid_count": 1585,
+          "quantiles": {
+            "0.0": 0.0011635940481095175,
+            "0.1": 0.019491868422199507,
+            "0.25": 0.03056025307316603,
+            "0.5": 0.04354448548556751,
+            "0.75": 0.05761100526973704,
+            "0.9": 0.06938726919145753,
+            "0.95": 0.0779284589002585,
+            "1.0": 0.12329573070605578
+          }
+        },
+        "pause_gap_seconds": {
+          "valid_count": 7,
+          "quantiles": {
+            "0.0": 0.07999999999992724,
+            "0.1": 0.09199999999998454,
+            "0.25": 0.11000000000001364,
+            "0.5": 0.22000000000002728,
+            "0.75": 0.400000000000027,
+            "0.9": 0.4599999999999938,
+            "0.95": 0.4899999999999877,
+            "1.0": 0.5199999999999818
+          }
+        }
+      },
+      "gap_population": "strictly positive valid within-segment gaps",
+      "extension_proxy": "duration / NFC Hangul syllable blocks; mixed alphanumeric pronunciation is unavailable"
+    },
+    "visual_mapping_enabled": true,
+    "debug_clip": {
+      "source_start": 590.02,
+      "source_end": 635.08,
+      "partial_words_omitted": [],
+      "normalization_scope": "full_recording",
+      "threshold_scope": "full_recording",
+      "experimental_stimulus": false,
+      "first_word_gap_context": "retained from full speech, including context before the clip",
+      "source_timeline": "speech_full_timeline.json",
+      "source_timeline_sha256": "96ebe4739b4c71d2ccfd6ac5c692eb8001d0b01761edb9c19a1d320e8598dd20"
+    },
+    "visual_mapping": {
+      "granularity": "word",
+      "scope": "full_recording",
+      "source_audio": "speech_full.wav",
+      "full_audio_duration": 1027.08825,
+      "pitch": {
+        "min_hz": 101.40847938173854,
+        "median_hz": 226.34692241356368,
+        "max_hz": 400.97481460606457,
+        "valid_count": 721,
+        "low_color": "#83BF9A",
+        "neutral_color": "#FFFFFF",
+        "high_color": "#D35634",
+        "strategy": "piecewise_linear_rgb",
+        "missing": "neutral",
+        "rounding": "nearest_integer_ties_to_even"
+      },
+      "volume": {
+        "min_rms": 0.0011635940481095175,
+        "max_rms": 0.12329573070605578,
+        "valid_count": 1585,
+        "font_weights": [
+          300,
+          500,
+          700,
+          900
+        ],
+        "strategy": "equal_range_bins",
+        "bin_edges": [
+          0.031696628212596084,
+          0.06222966237708265,
+          0.09276269654156921
+        ],
+        "boundary_rule": "internal boundary belongs to upper bin; clamp outside range",
+        "missing_or_collapsed": 500
+      },
+      "punctuation": {
+        "extension": "~",
+        "emphasis": "!",
+        "pause_before": "…",
+        "suffix_order": [
+          "extension",
+          "emphasis"
+        ],
+        "ordering_status": "implementation convention; not paper-derived",
+        "canonical_text_modified": false
+      }
+    }
+  }
+}

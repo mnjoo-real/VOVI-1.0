@@ -1,0 +1,3706 @@
+{
+  "status": "PASS",
+  "scope": "recorded PCM, virtual 0.5s arrivals, serialized backend; no local microphone transport",
+  "requested_device": "cpu",
+  "accuracy_verified": false,
+  "browser_network_latency_verified": false,
+  "environment": {
+    "gpu": null,
+    "torch_cuda": false,
+    "ctranslate2_cuda_devices": 0,
+    "torch": "2.14.1",
+    "transformers": "4.57.6",
+    "faster_whisper": "1.2.1",
+    "ctranslate2": "4.8.2",
+    "torch_cuda_version": null,
+    "cudnn_version": null
+  },
+  "config": {
+    "chunk_seconds": 0.5,
+    "partial_interval_seconds": 3.0,
+    "max_utterance_seconds": 8.0,
+    "silence_seconds": 0.6,
+    "silence_rms": 0.008,
+    "history_units": 2000,
+    "warmup_units": 20,
+    "extension_quantile": 0.95,
+    "emphasis_quantile": 0.9,
+    "pause_quantile": 0.9,
+    "syllable_alignment": true,
+    "stt_beam_size": 1,
+    "cpu_threads": 4,
+    "pitch_backend": "yin",
+    "stt_model": "data/models/faster-whisper-base",
+    "emotion_enabled": true,
+    "stt_device": "cpu",
+    "stt_compute_type": "int8",
+    "alignment_device": "cpu"
+  },
+  "audio": {
+    "name": "korean_sample.wav",
+    "seconds": 15.872,
+    "requested_seconds": 15.872,
+    "requested_duration_available": true
+  },
+  "model_load_seconds": 43.965454700010014,
+  "observed_devices": {
+    "stt": "cpu",
+    "alignment": "cpu",
+    "ser": "cpu",
+    "ser_head": "cpu"
+  },
+  "emotion_metadata": {
+    "provider": "vovi_frozen_encoder_trained_softlabel_head",
+    "modality": "audio",
+    "device": "cpu",
+    "labels": [
+      "happiness",
+      "angry",
+      "disgust",
+      "fear",
+      "neutral",
+      "sadness",
+      "surprise"
+    ],
+    "encoder_revision": "6eba34a2485ea31cb03600241787c3a5edab8626",
+    "encoder_fine_tuned": false,
+    "trained_head": "fine tuning\\results\\embedding-7emotion-2026-10-15\\heads\\embedding_mlp64.pt",
+    "head_sha256": "9bbaedb64f19eb34ac071b133f270e276853ec3eb7e33151557bcebaa8d556fe",
+    "training_split_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+    "pooling": "last_hidden_state.mean(dim=1), full recording, no padding",
+    "selection_reason": "Dev-selected head within the predeclared embedding-only branch; chosen for a simple frozen 1024-D input without redundant raw VA features. This runtime choice does not reselect hyperparameters or claim a test-confirmed winner across feature modes.",
+    "head_kind": "1024→64 Tanh→7; train-only standardization",
+    "text_used_for_emotion": false,
+    "thresholds": {
+      "confidence": 0.65,
+      "margin": 0.15,
+      "calibrated": false
+    },
+    "emoji_policy": {
+      "version": "2026-10-15-provisional-v1",
+      "label_space": "vovi-seven-emotion-soft-labels",
+      "status": "provisional_engineering_mapping",
+      "human_suitability_validated": false,
+      "mapping": {
+        "happiness": "grinning_smiling_eyes",
+        "angry": "angry",
+        "disgust": null,
+        "fear": "anxious_sweat",
+        "neutral": "neutral",
+        "sadness": "crying",
+        "surprise": "open_mouth"
+      },
+      "rationale": "Semantic correspondence of seven corpus labels to six confirmed facial stimuli, with survey VA as descriptive context only. Disgust has no suitable confirmed stimulus. Relieved and heart_eyes require distinctions not learned by the current categorical head. Do not infer emotion intensity from class confidence or normalize away unsupported classes.",
+      "evaluation_note": "Existing internal holdout class metrics describe SER, not emoji suitability or live accuracy. Human general-listener and DHH evaluation is deferred to future work."
+    },
+    "raw_va_used_for_emoji_classification": false,
+    "human_evaluation_status": "deferred_future_work",
+    "emotion_ground_truth_for_recording": false
+  },
+  "warmup_seconds": 60.43008460001147,
+  "final_caption_emotions": [
+    {
+      "id": "utterance_0",
+      "text": "자기 발전에 대해서 또 질문해요. 그리고 그것을 설명을 하겠죠. 자기 발전 1단 어떻게 되는 거예요. 각자의 능력을 높이 발전시키기.",
+      "start": 0.0,
+      "end": 8.0,
+      "emotion": {
+        "status": "uncertain",
+        "label": null,
+        "candidate_label": "happiness",
+        "scores": {
+          "happiness": 0.39781299233436584,
+          "angry": 0.2186870276927948,
+          "disgust": 0.101775623857975,
+          "fear": 0.0719650387763977,
+          "neutral": 0.09795515984296799,
+          "sadness": 0.01876150444149971,
+          "surprise": 0.09304264187812805
+        },
+        "confidence": 0.39781299233436584,
+        "margin": 0.17912596464157104,
+        "label_space": "vovi-seven-emotion-soft-labels",
+        "mapping_version": "2026-10-15-provisional-v1",
+        "confidence_semantics": "uncalibrated softmax trained on five-rater categorical distributions; not intensity",
+        "human_suitability_validated": false,
+        "emoji": null,
+        "emoji_id": null,
+        "emoji_selection": {
+          "status": "suppressed",
+          "id": null,
+          "reason": "uncertain"
+        },
+        "provider": "vovi_frozen_encoder_trained_softlabel_head",
+        "modality": "audio",
+        "processing_ms": 10241.912299999967,
+        "audio_truncated": false,
+        "text_used": false,
+        "raw_va": {
+          "valence": 0.6167876720428467,
+          "arousal": 0.6917661428451538,
+          "dominance": 0.6834661364555359,
+          "coordinate_space": "audeering_raw_unmodified_not_survey_va"
+        },
+        "stage_metrics": {
+          "ser_ms": 10234.427100003813,
+          "ser_head_ms": 6.401099992217496
+        }
+      }
+    },
+    {
+      "id": "utterance_1",
+      "text": "맞네요. 적극적으로 활용하는 것이다. 자기 발절에 대한 설명. 이는 독일의 휴먼지즘처럼 흥불트가 그런 보세요.",
+      "start": 8.0,
+      "end": 15.872,
+      "emotion": {
+        "status": "uncertain",
+        "label": null,
+        "candidate_label": "neutral",
+        "scores": {
+          "happiness": 0.13501980900764465,
+          "angry": 0.22263067960739136,
+          "disgust": 0.15983323752880096,
+          "fear": 0.05684990808367729,
+          "neutral": 0.31502634286880493,
+          "sadness": 0.05973612144589424,
+          "surprise": 0.050903767347335815
+        },
+        "confidence": 0.31502634286880493,
+        "margin": 0.09239566326141357,
+        "label_space": "vovi-seven-emotion-soft-labels",
+        "mapping_version": "2026-10-15-provisional-v1",
+        "confidence_semantics": "uncalibrated softmax trained on five-rater categorical distributions; not intensity",
+        "human_suitability_validated": false,
+        "emoji": null,
+        "emoji_id": null,
+        "emoji_selection": {
+          "status": "suppressed",
+          "id": null,
+          "reason": "uncertain"
+        },
+        "provider": "vovi_frozen_encoder_trained_softlabel_head",
+        "modality": "audio",
+        "processing_ms": 82910.60450000805,
+        "audio_truncated": false,
+        "text_used": false,
+        "raw_va": {
+          "valence": 0.6151663064956665,
+          "arousal": 0.7198670506477356,
+          "dominance": 0.7037224769592285,
+          "coordinate_space": "audeering_raw_unmodified_not_survey_va"
+        },
+        "stage_metrics": {
+          "ser_ms": 82859.33429999568,
+          "ser_head_ms": 50.19340000580996
+        }
+      }
+    }
+  ],
+  "run_wall_seconds": 279.01931949998834,
+  "processing_seconds": 279.0181977000757,
+  "realtime_factor": 17.579271528482593,
+  "simulated_queue_seconds": {
+    "count": 33,
+    "median": 3.6561106000299333,
+    "p95": 9.072,
+    "max": 9.872
+  },
+  "simulated_chunk_wait_seconds": {
+    "count": 33,
+    "median": 75.48646860005101,
+    "p95": 107.77102520006301,
+    "max": 108.21046660006687
+  },
+  "backend_finalization_latency_seconds": {
+    "count": 2,
+    "median": 172.30970955005037,
+    "p95": 256.75810279507346,
+    "max": 266.141257600076
+  },
+  "final_drain_seconds": 266.141257600076,
+  "stage_ms": {
+    "asr_ms": {
+      "count": 2,
+      "median": 8289.543500002765,
+      "p95": 11024.197909999202,
+      "max": 11328.048399998806
+    },
+    "alignment_ms": {
+      "count": 2,
+      "median": 41292.26435000601,
+      "p95": 68028.76905500161,
+      "max": 70999.49180000112
+    },
+    "acoustic_mapping_ms": {
+      "count": 2,
+      "median": 117.94744999497198,
+      "p95": 136.22703499277122,
+      "max": 138.2580999925267
+    },
+    "ser_ms": {
+      "count": 2,
+      "median": 46546.88069999975,
+      "p95": 79228.08893999609,
+      "max": 82859.33429999568
+    },
+    "ser_head_ms": {
+      "count": 2,
+      "median": 28.29724999901373,
+      "p95": 48.00378500513034,
+      "max": 50.19340000580996
+    },
+    "nlp_ms": {
+      "count": 0,
+      "median": null,
+      "p95": null,
+      "max": null
+    },
+    "fusion_ms": {
+      "count": 0,
+      "median": null,
+      "p95": null,
+      "max": null
+    }
+  },
+  "emotion_ms": {
+    "count": 2,
+    "median": 46576.25840000401,
+    "p95": 79277.16989000764,
+    "max": 82910.60450000805
+  },
+  "final_utterances": 2,
+  "words": 33,
+  "syllable_words": 9,
+  "results": [
+    {
+      "arrival_seconds": 0.5,
+      "schedule": {
+        "start": 0.5,
+        "finish": 0.501081599999452,
+        "wait": 0,
+        "queued_audio_seconds": 0.0010815999994520098
+      },
+      "wall_processing_ms": 1.0815999994520098,
+      "response": {
+        "sequence": 0,
+        "next_sequence": 1,
+        "events": [],
+        "closed": false,
+        "received_seconds": 0.5,
+        "buffered_seconds": 0.5,
+        "metrics": {
+          "processing_ms": 0.98,
+          "realtime_factor": 0.001955399988219142
+        }
+      }
+    },
+    {
+      "arrival_seconds": 1.0,
+      "schedule": {
+        "start": 1.0,
+        "finish": 1.0011205000046175,
+        "wait": 0,
+        "queued_audio_seconds": 0.0011205000046174973
+      },
+      "wall_processing_ms": 1.1205000046174973,
+      "response": {
+        "sequence": 1,
+        "next_sequence": 2,
+        "events": [],
+        "closed": false,
+        "received_seconds": 1.0,
+        "buffered_seconds": 1.0,
+        "metrics": {
+          "processing_ms": 1.03,
+          "realtime_factor": 0.002062199986539781
+        }
+      }
+    },
+    {
+      "arrival_seconds": 1.5,
+      "schedule": {
+        "start": 1.5,
+        "finish": 1.5009468000062043,
+        "wait": 0,
+        "queued_audio_seconds": 0.0009468000062042847
+      },
+      "wall_processing_ms": 0.9468000062042847,
+      "response": {
+        "sequence": 2,
+        "next_sequence": 3,
+        "events": [],
+        "closed": false,
+        "received_seconds": 1.5,
+        "buffered_seconds": 1.5,
+        "metrics": {
+          "processing_ms": 0.86,
+          "realtime_factor": 0.0017216000123880804
+        }
+      }
+    },
+    {
+      "arrival_seconds": 2.0,
+      "schedule": {
+        "start": 2.0,
+        "finish": 2.000964099992416,
+        "wait": 0,
+        "queued_audio_seconds": 0.0009640999924158677
+      },
+      "wall_processing_ms": 0.9640999924158677,
+      "response": {
+        "sequence": 3,
+        "next_sequence": 4,
+        "events": [],
+        "closed": false,
+        "received_seconds": 2.0,
+        "buffered_seconds": 2.0,
+        "metrics": {
+          "processing_ms": 0.9,
+          "realtime_factor": 0.0017934000061359257
+        }
+      }
+    },
+    {
+      "arrival_seconds": 2.5,
+      "schedule": {
+        "start": 2.5,
+        "finish": 2.500827099996968,
+        "wait": 0,
+        "queued_audio_seconds": 0.0008270999969681725
+      },
+      "wall_processing_ms": 0.8270999969681725,
+      "response": {
+        "sequence": 4,
+        "next_sequence": 5,
+        "events": [],
+        "closed": false,
+        "received_seconds": 2.5,
+        "buffered_seconds": 2.5,
+        "metrics": {
+          "processing_ms": 0.76,
+          "realtime_factor": 0.0015138000017032027
+        }
+      }
+    },
+    {
+      "arrival_seconds": 3.0,
+      "schedule": {
+        "start": 3.0,
+        "finish": 8.153885300009279,
+        "wait": 0,
+        "queued_audio_seconds": 5.153885300009279
+      },
+      "wall_processing_ms": 5153.885300009279,
+      "response": {
+        "sequence": 5,
+        "next_sequence": 6,
+        "events": [
+          {
+            "id": "utterance_0",
+            "revision": 1,
+            "final": false,
+            "start": 0.0,
+            "end": 3.0,
+            "text": "자기 발전에 대해서 또 질문해요. 그리고 그것에 대해서 설명을 하겠죠.",
+            "words": [
+              {
+                "id": "utterance_0_word_0001_0001",
+                "text": "자기",
+                "start": 0.0,
+                "end": 0.18,
+                "pause_before": null,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.18,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0001_0002",
+                "text": "발전에",
+                "start": 0.18,
+                "end": 0.62,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.44,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0001_0003",
+                "text": "대해서",
+                "start": 0.62,
+                "end": 0.78,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.16000000000000003,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0001_0004",
+                "text": "또",
+                "start": 0.78,
+                "end": 1.0,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.21999999999999997,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0001_0005",
+                "text": "질문해요.",
+                "start": 1.0,
+                "end": 1.52,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.52,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0002_0001",
+                "text": "그리고",
+                "start": 1.8,
+                "end": 1.9,
+                "pause_before": 0.28,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.09999999999999987,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0002_0002",
+                "text": "그것에",
+                "start": 1.9,
+                "end": 2.16,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.26000000000000023,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0002_0003",
+                "text": "대해서",
+                "start": 2.16,
+                "end": 2.26,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.09999999999999964,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0002_0004",
+                "text": "설명을",
+                "start": 2.26,
+                "end": 2.6,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.3400000000000003,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0002_0005",
+                "text": "하겠죠.",
+                "start": 2.6,
+                "end": 2.84,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.23999999999999977,
+                "derived": null,
+                "overlap_before": null
+              }
+            ],
+            "warnings": [],
+            "processing_ms": 5153.231000003871
+          }
+        ],
+        "closed": false,
+        "received_seconds": 3.0,
+        "buffered_seconds": 3.0,
+        "metrics": {
+          "processing_ms": 5153.83,
+          "realtime_factor": 10.307659399986733
+        }
+      }
+    },
+    {
+      "arrival_seconds": 3.5,
+      "schedule": {
+        "start": 8.153885300009279,
+        "finish": 8.15463760001876,
+        "wait": 4.653885300009279,
+        "queued_audio_seconds": 4.654637600018759
+      },
+      "wall_processing_ms": 0.7523000094806775,
+      "response": {
+        "sequence": 6,
+        "next_sequence": 7,
+        "events": [],
+        "closed": false,
+        "received_seconds": 3.5,
+        "buffered_seconds": 3.5,
+        "metrics": {
+          "processing_ms": 0.6,
+          "realtime_factor": 0.001203199994051829
+        }
+      }
+    },
+    {
+      "arrival_seconds": 4.0,
+      "schedule": {
+        "start": 8.15463760001876,
+        "finish": 8.155368800027645,
+        "wait": 4.154637600018759,
+        "queued_audio_seconds": 4.155368800027645
+      },
+      "wall_processing_ms": 0.731200008885935,
+      "response": {
+        "sequence": 7,
+        "next_sequence": 8,
+        "events": [],
+        "closed": false,
+        "received_seconds": 4.0,
+        "buffered_seconds": 4.0,
+        "metrics": {
+          "processing_ms": 0.64,
+          "realtime_factor": 0.0012755999923683703
+        }
+      }
+    },
+    {
+      "arrival_seconds": 4.5,
+      "schedule": {
+        "start": 8.155368800027645,
+        "finish": 8.156110600029933,
+        "wait": 3.655368800027645,
+        "queued_audio_seconds": 3.6561106000299333
+      },
+      "wall_processing_ms": 0.7418000022880733,
+      "response": {
+        "sequence": 8,
+        "next_sequence": 9,
+        "events": [],
+        "closed": false,
+        "received_seconds": 4.5,
+        "buffered_seconds": 4.5,
+        "metrics": {
+          "processing_ms": 0.68,
+          "realtime_factor": 0.0013605999993160367
+        }
+      }
+    },
+    {
+      "arrival_seconds": 5.0,
+      "schedule": {
+        "start": 8.156110600029933,
+        "finish": 8.156792700028745,
+        "wait": 3.1561106000299333,
+        "queued_audio_seconds": 3.1567927000287455
+      },
+      "wall_processing_ms": 0.6820999988121912,
+      "response": {
+        "sequence": 9,
+        "next_sequence": 10,
+        "events": [],
+        "closed": false,
+        "received_seconds": 5.0,
+        "buffered_seconds": 5.0,
+        "metrics": {
+          "processing_ms": 0.58,
+          "realtime_factor": 0.0011512000055518001
+        }
+      }
+    },
+    {
+      "arrival_seconds": 5.5,
+      "schedule": {
+        "start": 8.156792700028745,
+        "finish": 8.157433300031698,
+        "wait": 2.6567927000287455,
+        "queued_audio_seconds": 2.6574333000316983
+      },
+      "wall_processing_ms": 0.6406000029528514,
+      "response": {
+        "sequence": 10,
+        "next_sequence": 11,
+        "events": [],
+        "closed": false,
+        "received_seconds": 5.5,
+        "buffered_seconds": 5.5,
+        "metrics": {
+          "processing_ms": 0.59,
+          "realtime_factor": 0.0011820000072475523
+        }
+      }
+    },
+    {
+      "arrival_seconds": 6.0,
+      "schedule": {
+        "start": 8.157433300031698,
+        "finish": 53.222417700031656,
+        "wait": 2.1574333000316983,
+        "queued_audio_seconds": 9.872
+      },
+      "wall_processing_ms": 45064.98439999996,
+      "response": {
+        "sequence": 11,
+        "next_sequence": 12,
+        "events": [
+          {
+            "id": "utterance_0",
+            "revision": 2,
+            "final": false,
+            "start": 0.0,
+            "end": 6.0,
+            "text": "자기 발전에 대해서 또 질문해요. 그리고 그것에 대해서 설명을 하겠죠. 자기 발전 1단 어떻게 되는 거예요. 각지.",
+            "words": [
+              {
+                "id": "utterance_0_word_0001_0001",
+                "text": "자기",
+                "start": 0.0,
+                "end": 0.18,
+                "pause_before": null,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.18,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0001_0002",
+                "text": "발전에",
+                "start": 0.18,
+                "end": 0.62,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.44,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0001_0003",
+                "text": "대해서",
+                "start": 0.62,
+                "end": 0.76,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.14,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0001_0004",
+                "text": "또",
+                "start": 0.76,
+                "end": 1.0,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.24,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0001_0005",
+                "text": "질문해요.",
+                "start": 1.0,
+                "end": 1.58,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.5800000000000001,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0002_0001",
+                "text": "그리고",
+                "start": 1.8,
+                "end": 1.9,
+                "pause_before": 0.21999999999999997,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.09999999999999987,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0002_0002",
+                "text": "그것에",
+                "start": 1.9,
+                "end": 2.16,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.26000000000000023,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0002_0003",
+                "text": "대해서",
+                "start": 2.16,
+                "end": 2.26,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.09999999999999964,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0002_0004",
+                "text": "설명을",
+                "start": 2.26,
+                "end": 2.6,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.3400000000000003,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0002_0005",
+                "text": "하겠죠.",
+                "start": 2.6,
+                "end": 2.9,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.2999999999999998,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0003_0001",
+                "text": "자기",
+                "start": 3.44,
+                "end": 3.62,
+                "pause_before": 0.54,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.18000000000000016,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0003_0002",
+                "text": "발전",
+                "start": 3.62,
+                "end": 4.12,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.5,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0003_0003",
+                "text": "1단",
+                "start": 4.12,
+                "end": 4.52,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.39999999999999947,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0003_0004",
+                "text": "어떻게",
+                "start": 4.52,
+                "end": 4.84,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.3200000000000003,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0003_0005",
+                "text": "되는",
+                "start": 4.84,
+                "end": 5.04,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.20000000000000018,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0003_0006",
+                "text": "거예요.",
+                "start": 5.04,
+                "end": 5.28,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.2400000000000002,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_0_word_0004_0001",
+                "text": "각지.",
+                "start": 5.6,
+                "end": 5.98,
+                "pause_before": 0.3199999999999994,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.3800000000000008,
+                "derived": null,
+                "overlap_before": null
+              }
+            ],
+            "warnings": [],
+            "processing_ms": 45064.31509999675
+          }
+        ],
+        "closed": false,
+        "received_seconds": 6.0,
+        "buffered_seconds": 6.0,
+        "metrics": {
+          "processing_ms": 45064.91,
+          "realtime_factor": 90.12982040000497
+        }
+      }
+    },
+    {
+      "arrival_seconds": 6.5,
+      "schedule": {
+        "start": 53.222417700031656,
+        "finish": 53.223279700032435,
+        "wait": 46.722417700031656,
+        "queued_audio_seconds": 9.372
+      },
+      "wall_processing_ms": 0.862000000779517,
+      "response": {
+        "sequence": 12,
+        "next_sequence": 13,
+        "events": [],
+        "closed": false,
+        "received_seconds": 6.5,
+        "buffered_seconds": 6.5,
+        "metrics": {
+          "processing_ms": 0.73,
+          "realtime_factor": 0.0014633999962825328
+        }
+      }
+    },
+    {
+      "arrival_seconds": 7.0,
+      "schedule": {
+        "start": 53.223279700032435,
+        "finish": 53.2238574000221,
+        "wait": 46.223279700032435,
+        "queued_audio_seconds": 8.872
+      },
+      "wall_processing_ms": 0.5776999896625057,
+      "response": {
+        "sequence": 13,
+        "next_sequence": 14,
+        "events": [],
+        "closed": false,
+        "received_seconds": 7.0,
+        "buffered_seconds": 7.0,
+        "metrics": {
+          "processing_ms": 0.51,
+          "realtime_factor": 0.0010223999852314591
+        }
+      }
+    },
+    {
+      "arrival_seconds": 7.5,
+      "schedule": {
+        "start": 53.2238574000221,
+        "finish": 53.22453890001634,
+        "wait": 45.7238574000221,
+        "queued_audio_seconds": 8.372
+      },
+      "wall_processing_ms": 0.6814999942434952,
+      "response": {
+        "sequence": 14,
+        "next_sequence": 15,
+        "events": [],
+        "closed": false,
+        "received_seconds": 7.5,
+        "buffered_seconds": 7.5,
+        "metrics": {
+          "processing_ms": 0.63,
+          "realtime_factor": 0.0012605999945662916
+        }
+      }
+    },
+    {
+      "arrival_seconds": 8.0,
+      "schedule": {
+        "start": 53.22453890001634,
+        "finish": 86.47816150002473,
+        "wait": 45.22453890001634,
+        "queued_audio_seconds": 7.872
+      },
+      "wall_processing_ms": 33253.622600008384,
+      "response": {
+        "sequence": 15,
+        "next_sequence": 16,
+        "events": [
+          {
+            "id": "utterance_0",
+            "revision": 3,
+            "final": true,
+            "start": 0.0,
+            "end": 8.0,
+            "text": "자기 발전에 대해서 또 질문해요. 그리고 그것을 설명을 하겠죠. 자기 발전 1단 어떻게 되는 거예요. 각자의 능력을 높이 발전시키기.",
+            "statistics": {
+              "warmup": false,
+              "counts": {
+                "pitch": 27,
+                "rms": 27,
+                "duration": 27,
+                "gap": 3
+              },
+              "thresholds": {
+                "duration": 0.2960000000000001,
+                "pitch": 316.85716801076387,
+                "rms": 0.4040271093646413,
+                "gap": 0.4880000000000001
+              },
+              "fallback_words": 14,
+              "total_words": 19,
+              "policy": "bounded session history including current finalized utterance; no future audio",
+              "fallback_detection": "word-duration-per-Hangul-syllable proxy; not syllable localization"
+            },
+            "metrics": {
+              "asr_ms": 11328.048399998806,
+              "alignment_ms": 11585.036900010891,
+              "acoustic_mapping_ms": 97.63679999741726,
+              "emotion_ms": 10241.971600000397
+            },
+            "pitch_backend": "yin",
+            "emotion": {
+              "status": "uncertain",
+              "label": null,
+              "candidate_label": "happiness",
+              "scores": {
+                "happiness": 0.39781299233436584,
+                "angry": 0.2186870276927948,
+                "disgust": 0.101775623857975,
+                "fear": 0.0719650387763977,
+                "neutral": 0.09795515984296799,
+                "sadness": 0.01876150444149971,
+                "surprise": 0.09304264187812805
+              },
+              "confidence": 0.39781299233436584,
+              "margin": 0.17912596464157104,
+              "label_space": "vovi-seven-emotion-soft-labels",
+              "mapping_version": "2026-10-15-provisional-v1",
+              "confidence_semantics": "uncalibrated softmax trained on five-rater categorical distributions; not intensity",
+              "human_suitability_validated": false,
+              "emoji": null,
+              "emoji_id": null,
+              "emoji_selection": {
+                "status": "suppressed",
+                "id": null,
+                "reason": "uncertain"
+              },
+              "provider": "vovi_frozen_encoder_trained_softlabel_head",
+              "modality": "audio",
+              "processing_ms": 10241.912299999967,
+              "audio_truncated": false,
+              "text_used": false,
+              "raw_va": {
+                "valence": 0.6167876720428467,
+                "arousal": 0.6917661428451538,
+                "dominance": 0.6834661364555359,
+                "coordinate_space": "audeering_raw_unmodified_not_survey_va"
+              },
+              "stage_metrics": {
+                "ser_ms": 10234.427100003813,
+                "ser_head_ms": 6.401099992217496
+              }
+            },
+            "words": [
+              {
+                "id": "utterance_0_word_0001_0001",
+                "text": "자기",
+                "start": 0.0,
+                "end": 0.18,
+                "pause_before": null,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.18,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "자기",
+                    "start": 0.0,
+                    "end": 0.18,
+                    "rms": 0.12379858533841456,
+                    "pitch": 229.54464246398177,
+                    "duration": 0.09,
+                    "measurement": "word_proxy",
+                    "color": "#FFFFFF",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0001_0002",
+                "text": "발전에",
+                "start": 0.18,
+                "end": 0.62,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.44,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "syllable",
+                "display_units": [
+                  {
+                    "text": "발",
+                    "start": 0.2625,
+                    "end": 0.4625,
+                    "rms": 0.40196075982162227,
+                    "pitch": 317.94937470166855,
+                    "duration": 0.2,
+                    "measurement": "syllable",
+                    "color": "#ECB6A7",
+                    "font_weight": 700,
+                    "extension": false
+                  },
+                  {
+                    "text": "전",
+                    "start": 0.4625,
+                    "end": 0.5425,
+                    "rms": 0.3286185194989102,
+                    "pitch": 309.64077536846355,
+                    "duration": 0.07999999999999996,
+                    "measurement": "syllable",
+                    "color": "#EEBDB0",
+                    "font_weight": 700,
+                    "extension": false
+                  },
+                  {
+                    "text": "에",
+                    "start": 0.5425,
+                    "end": 0.5825,
+                    "rms": 0.22750863300401095,
+                    "pitch": 281.5365088651774,
+                    "duration": 0.040000000000000036,
+                    "measurement": "syllable",
+                    "color": "#F4D4CB",
+                    "font_weight": 500,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0001_0003",
+                "text": "대해서",
+                "start": 0.62,
+                "end": 0.76,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.14,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "대해서",
+                    "start": 0.62,
+                    "end": 0.76,
+                    "rms": 0.19284856655006066,
+                    "pitch": 261.03346886040237,
+                    "duration": 0.04666666666666667,
+                    "measurement": "word_proxy",
+                    "color": "#F8E5E0",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0001_0004",
+                "text": "또",
+                "start": 0.76,
+                "end": 1.0,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.24,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "syllable",
+                "display_units": [
+                  {
+                    "text": "또",
+                    "start": 0.9425,
+                    "end": 0.9825,
+                    "rms": 0.5098716694022525,
+                    "pitch": 434.2191664705238,
+                    "duration": 0.040000000000000036,
+                    "measurement": "syllable",
+                    "color": "#D35634",
+                    "font_weight": 900,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": true
+              },
+              {
+                "id": "utterance_0_word_0001_0005",
+                "text": "질문해요.",
+                "start": 1.0,
+                "end": 1.54,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.54,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "질문해요.",
+                    "start": 1.0,
+                    "end": 1.54,
+                    "rms": 0.2176083767410401,
+                    "pitch": 249.08326137114855,
+                    "duration": 0.135,
+                    "measurement": "word_proxy",
+                    "color": "#FBEFEC",
+                    "font_weight": 500,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0002_0001",
+                "text": "그리고",
+                "start": 1.82,
+                "end": 1.9,
+                "pause_before": 0.28,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.07999999999999985,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0.28,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "그리고",
+                    "start": 1.82,
+                    "end": 1.9,
+                    "rms": 0.12350958837097273,
+                    "pitch": 286.7652823654622,
+                    "duration": 0.026666666666666616,
+                    "measurement": "word_proxy",
+                    "color": "#F3D0C6",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0002_0002",
+                "text": "그것을",
+                "start": 1.9,
+                "end": 2.14,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.2400000000000002,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "그것을",
+                    "start": 1.9,
+                    "end": 2.14,
+                    "rms": 0.33010144988636586,
+                    "pitch": 264.1927726948755,
+                    "duration": 0.08000000000000007,
+                    "measurement": "word_proxy",
+                    "color": "#F8E2DD",
+                    "font_weight": 700,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0002_0003",
+                "text": "설명을",
+                "start": 2.14,
+                "end": 2.6,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.45999999999999996,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "syllable",
+                "display_units": [
+                  {
+                    "text": "설",
+                    "start": 2.3125,
+                    "end": 2.4524999999999997,
+                    "rms": 0.40712663367916985,
+                    "pitch": 338.52175121021855,
+                    "duration": 0.13999999999999968,
+                    "measurement": "syllable",
+                    "color": "#E8A593",
+                    "font_weight": 700,
+                    "extension": false
+                  },
+                  {
+                    "text": "명",
+                    "start": 2.4524999999999997,
+                    "end": 2.5524999999999998,
+                    "rms": 0.34004011263225065,
+                    "pitch": 316.1290302168274,
+                    "duration": 0.10000000000000009,
+                    "measurement": "syllable",
+                    "color": "#ECB8A9",
+                    "font_weight": 700,
+                    "extension": false
+                  },
+                  {
+                    "text": "을",
+                    "start": 2.5524999999999998,
+                    "end": 2.5925,
+                    "rms": 0.35842604385263893,
+                    "pitch": 215.34103428274182,
+                    "duration": 0.040000000000000036,
+                    "measurement": "syllable",
+                    "color": "#DFEFE5",
+                    "font_weight": 700,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": true
+              },
+              {
+                "id": "utterance_0_word_0002_0004",
+                "text": "하겠죠.",
+                "start": 2.6,
+                "end": 2.92,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.31999999999999984,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "하겠죠.",
+                    "start": 2.6,
+                    "end": 2.92,
+                    "rms": 0.13888067042156652,
+                    "pitch": 218.5544018383369,
+                    "duration": 0.10666666666666662,
+                    "measurement": "word_proxy",
+                    "color": "#E7F2EB",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0003_0001",
+                "text": "자기",
+                "start": 3.44,
+                "end": 3.62,
+                "pause_before": 0.52,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.18000000000000016,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0.52,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "자기",
+                    "start": 3.44,
+                    "end": 3.62,
+                    "rms": 0.10769238889487621,
+                    "pitch": 211.28751187404413,
+                    "duration": 0.09000000000000008,
+                    "measurement": "word_proxy",
+                    "color": "#D6EADE",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": true,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0003_0002",
+                "text": "발전",
+                "start": 3.62,
+                "end": 4.1,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.47999999999999954,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "발전",
+                    "start": 3.62,
+                    "end": 4.1,
+                    "rms": 0.2983432605500307,
+                    "pitch": 232.93738693751982,
+                    "duration": 0.23999999999999977,
+                    "measurement": "word_proxy",
+                    "color": "#FEFCFC",
+                    "font_weight": 500,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0003_0003",
+                "text": "1단",
+                "start": 4.1,
+                "end": 4.54,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.4400000000000004,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "1단",
+                    "start": 4.1,
+                    "end": 4.54,
+                    "rms": 0.44327115381457505,
+                    "pitch": 307.42522034789226,
+                    "duration": 0.4400000000000004,
+                    "measurement": "word_proxy",
+                    "color": "#EEBFB2",
+                    "font_weight": 900,
+                    "extension": true
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0003_0004",
+                "text": "어떻게",
+                "start": 4.54,
+                "end": 4.84,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.2999999999999998,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "어떻게",
+                    "start": 4.54,
+                    "end": 4.84,
+                    "rms": 0.21411527819688872,
+                    "pitch": 240.41322826116544,
+                    "duration": 0.09999999999999994,
+                    "measurement": "word_proxy",
+                    "color": "#FDF6F4",
+                    "font_weight": 500,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0003_0005",
+                "text": "되는",
+                "start": 4.84,
+                "end": 5.04,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.20000000000000018,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "되는",
+                    "start": 4.84,
+                    "end": 5.04,
+                    "rms": 0.204772874311243,
+                    "pitch": 204.99936913079904,
+                    "duration": 0.10000000000000009,
+                    "measurement": "word_proxy",
+                    "color": "#C8E3D2",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0003_0006",
+                "text": "거예요.",
+                "start": 5.04,
+                "end": 5.26,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.21999999999999975,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "거예요.",
+                    "start": 5.04,
+                    "end": 5.26,
+                    "rms": 0.158439596240242,
+                    "pitch": 173.90948577634794,
+                    "duration": 0.07333333333333325,
+                    "measurement": "word_proxy",
+                    "color": "#83BF9A",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0004_0001",
+                "text": "각자의",
+                "start": 5.62,
+                "end": 6.24,
+                "pause_before": 0.3600000000000003,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.6200000000000001,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0.3600000000000003,
+                "granularity": "syllable",
+                "display_units": [
+                  {
+                    "text": "각",
+                    "start": 5.672499999999999,
+                    "end": 5.9925,
+                    "rms": 0.13789965873739352,
+                    "pitch": 202.0853440902302,
+                    "duration": 0.3200000000000003,
+                    "measurement": "syllable",
+                    "color": "#C2DFCD",
+                    "font_weight": 300,
+                    "extension": true
+                  },
+                  {
+                    "text": "자",
+                    "start": 5.9925,
+                    "end": 6.132499999999999,
+                    "rms": 0.3029455252097437,
+                    "pitch": 196.96527815217578,
+                    "duration": 0.13999999999999968,
+                    "measurement": "syllable",
+                    "color": "#B6DAC4",
+                    "font_weight": 500,
+                    "extension": false
+                  },
+                  {
+                    "text": "의",
+                    "start": 6.132499999999999,
+                    "end": 6.172499999999999,
+                    "rms": 0.2930403360089448,
+                    "pitch": 193.57918550478854,
+                    "duration": 0.040000000000000036,
+                    "measurement": "syllable",
+                    "color": "#AFD6BE",
+                    "font_weight": 500,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0004_0002",
+                "text": "능력을",
+                "start": 6.24,
+                "end": 6.74,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.5,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "syllable",
+                "display_units": [
+                  {
+                    "text": "능",
+                    "start": 6.3125,
+                    "end": 6.4925,
+                    "rms": 0.3039565037870953,
+                    "pitch": 223.5937015400622,
+                    "duration": 0.17999999999999972,
+                    "measurement": "syllable",
+                    "color": "#F2F8F4",
+                    "font_weight": 500,
+                    "extension": false
+                  },
+                  {
+                    "text": "력",
+                    "start": 6.4925,
+                    "end": 6.6325,
+                    "rms": 0.2905405361450619,
+                    "pitch": 217.59284396409967,
+                    "duration": 0.14000000000000057,
+                    "measurement": "syllable",
+                    "color": "#E4F1E9",
+                    "font_weight": 500,
+                    "extension": false
+                  },
+                  {
+                    "text": "을",
+                    "start": 6.6325,
+                    "end": 6.6925,
+                    "rms": 0.28073364618319474,
+                    "pitch": 209.72035343088874,
+                    "duration": 0.05999999999999961,
+                    "measurement": "syllable",
+                    "color": "#D3E8DB",
+                    "font_weight": 500,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0004_0003",
+                "text": "높이",
+                "start": 6.74,
+                "end": 7.18,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.4399999999999995,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "높이",
+                    "start": 6.74,
+                    "end": 7.18,
+                    "rms": 0.2593957097347466,
+                    "pitch": 221.878595883868,
+                    "duration": 0.21999999999999975,
+                    "measurement": "word_proxy",
+                    "color": "#EEF6F1",
+                    "font_weight": 500,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_0_word_0004_0004",
+                "text": "발전시키기.",
+                "start": 7.18,
+                "end": 7.98,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.8000000000000007,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "발전시키기.",
+                    "start": 7.18,
+                    "end": 7.98,
+                    "rms": 0.18795002956844267,
+                    "pitch": 218.4162858395914,
+                    "duration": 0.16000000000000014,
+                    "measurement": "word_proxy",
+                    "color": "#E6F2EB",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              }
+            ],
+            "warnings": [],
+            "processing_ms": 33252.90530000348
+          }
+        ],
+        "closed": false,
+        "received_seconds": 8.0,
+        "buffered_seconds": 0.0,
+        "metrics": {
+          "processing_ms": 33253.55,
+          "realtime_factor": 66.50709299999289
+        }
+      }
+    },
+    {
+      "arrival_seconds": 8.5,
+      "schedule": {
+        "start": 86.47816150002473,
+        "finish": 86.47951700002886,
+        "wait": 77.97816150002473,
+        "queued_audio_seconds": 7.372
+      },
+      "wall_processing_ms": 1.3555000041378662,
+      "response": {
+        "sequence": 16,
+        "next_sequence": 17,
+        "events": [],
+        "closed": false,
+        "received_seconds": 8.5,
+        "buffered_seconds": 0.5,
+        "metrics": {
+          "processing_ms": 0.64,
+          "realtime_factor": 0.0012778000091202557
+        }
+      }
+    },
+    {
+      "arrival_seconds": 9.0,
+      "schedule": {
+        "start": 86.47951700002886,
+        "finish": 86.48253760003718,
+        "wait": 77.47951700002886,
+        "queued_audio_seconds": 6.872
+      },
+      "wall_processing_ms": 3.0206000083126128,
+      "response": {
+        "sequence": 17,
+        "next_sequence": 18,
+        "events": [],
+        "closed": false,
+        "received_seconds": 9.0,
+        "buffered_seconds": 1.0,
+        "metrics": {
+          "processing_ms": 2.95,
+          "realtime_factor": 0.005898400006117299
+        }
+      }
+    },
+    {
+      "arrival_seconds": 9.5,
+      "schedule": {
+        "start": 86.48253760003718,
+        "finish": 86.4839969000459,
+        "wait": 76.98253760003718,
+        "queued_audio_seconds": 6.372
+      },
+      "wall_processing_ms": 1.4593000087188557,
+      "response": {
+        "sequence": 18,
+        "next_sequence": 19,
+        "events": [],
+        "closed": false,
+        "received_seconds": 9.5,
+        "buffered_seconds": 1.5,
+        "metrics": {
+          "processing_ms": 1.39,
+          "realtime_factor": 0.002779200003715232
+        }
+      }
+    },
+    {
+      "arrival_seconds": 10.0,
+      "schedule": {
+        "start": 86.4839969000459,
+        "finish": 86.4855671000405,
+        "wait": 76.4839969000459,
+        "queued_audio_seconds": 5.872
+      },
+      "wall_processing_ms": 1.570199994603172,
+      "response": {
+        "sequence": 19,
+        "next_sequence": 20,
+        "events": [],
+        "closed": false,
+        "received_seconds": 10.0,
+        "buffered_seconds": 2.0,
+        "metrics": {
+          "processing_ms": 1.51,
+          "realtime_factor": 0.0030169999809004366
+        }
+      }
+    },
+    {
+      "arrival_seconds": 10.5,
+      "schedule": {
+        "start": 86.4855671000405,
+        "finish": 86.48646860005101,
+        "wait": 75.9855671000405,
+        "queued_audio_seconds": 5.372
+      },
+      "wall_processing_ms": 0.9015000105137005,
+      "response": {
+        "sequence": 20,
+        "next_sequence": 21,
+        "events": [],
+        "closed": false,
+        "received_seconds": 10.5,
+        "buffered_seconds": 2.5,
+        "metrics": {
+          "processing_ms": 0.85,
+          "realtime_factor": 0.0016903999785427004
+        }
+      }
+    },
+    {
+      "arrival_seconds": 11.0,
+      "schedule": {
+        "start": 86.48646860005101,
+        "finish": 119.36075550004898,
+        "wait": 75.48646860005101,
+        "queued_audio_seconds": 4.872
+      },
+      "wall_processing_ms": 32874.28689999797,
+      "response": {
+        "sequence": 21,
+        "next_sequence": 22,
+        "events": [
+          {
+            "id": "utterance_1",
+            "revision": 1,
+            "final": false,
+            "start": 8.0,
+            "end": 11.0,
+            "text": "기곱 맞네요. 적극적으로 활용하는 것이다. 자기 발절은.",
+            "words": [
+              {
+                "id": "utterance_1_word_0001_0001",
+                "text": "기곱",
+                "start": 8.0,
+                "end": 8.18,
+                "pause_before": null,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.18,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0001_0002",
+                "text": "맞네요.",
+                "start": 8.18,
+                "end": 8.52,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.34,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0002_0001",
+                "text": "적극적으로",
+                "start": 8.86,
+                "end": 9.42,
+                "pause_before": 0.33999999999999997,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.5599999999999999,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0002_0002",
+                "text": "활용하는",
+                "start": 9.42,
+                "end": 9.96,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.54,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0002_0003",
+                "text": "것이다.",
+                "start": 9.96,
+                "end": 10.3,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.33999999999999986,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0003_0001",
+                "text": "자기",
+                "start": 10.42,
+                "end": 10.58,
+                "pause_before": 0.1200000000000001,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.16000000000000014,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0003_0002",
+                "text": "발절은.",
+                "start": 10.58,
+                "end": 10.98,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.3999999999999999,
+                "derived": null,
+                "overlap_before": null
+              }
+            ],
+            "warnings": [],
+            "processing_ms": 32873.621699996875
+          }
+        ],
+        "closed": false,
+        "received_seconds": 11.0,
+        "buffered_seconds": 3.0,
+        "metrics": {
+          "processing_ms": 32874.23,
+          "realtime_factor": 65.74846299999626
+        }
+      }
+    },
+    {
+      "arrival_seconds": 11.5,
+      "schedule": {
+        "start": 119.36075550004898,
+        "finish": 119.36142240004847,
+        "wait": 107.86075550004898,
+        "queued_audio_seconds": 4.372
+      },
+      "wall_processing_ms": 0.6668999994872138,
+      "response": {
+        "sequence": 22,
+        "next_sequence": 23,
+        "events": [],
+        "closed": false,
+        "received_seconds": 11.5,
+        "buffered_seconds": 3.5,
+        "metrics": {
+          "processing_ms": 0.57,
+          "realtime_factor": 0.0011446000135038048
+        }
+      }
+    },
+    {
+      "arrival_seconds": 12.0,
+      "schedule": {
+        "start": 119.36142240004847,
+        "finish": 119.36196080005902,
+        "wait": 107.36142240004847,
+        "queued_audio_seconds": 3.872
+      },
+      "wall_processing_ms": 0.5384000105550513,
+      "response": {
+        "sequence": 23,
+        "next_sequence": 24,
+        "events": [],
+        "closed": false,
+        "received_seconds": 12.0,
+        "buffered_seconds": 4.0,
+        "metrics": {
+          "processing_ms": 0.5,
+          "realtime_factor": 0.0009902000019792467
+        }
+      }
+    },
+    {
+      "arrival_seconds": 12.5,
+      "schedule": {
+        "start": 119.36196080005902,
+        "finish": 119.36251960006484,
+        "wait": 106.86196080005902,
+        "queued_audio_seconds": 3.372
+      },
+      "wall_processing_ms": 0.5588000058196485,
+      "response": {
+        "sequence": 24,
+        "next_sequence": 25,
+        "events": [],
+        "closed": false,
+        "received_seconds": 12.5,
+        "buffered_seconds": 4.5,
+        "metrics": {
+          "processing_ms": 0.52,
+          "realtime_factor": 0.0010436000011395663
+        }
+      }
+    },
+    {
+      "arrival_seconds": 13.0,
+      "schedule": {
+        "start": 119.36251960006484,
+        "finish": 119.36305780005932,
+        "wait": 106.36251960006484,
+        "queued_audio_seconds": 2.872
+      },
+      "wall_processing_ms": 0.5381999944802374,
+      "response": {
+        "sequence": 25,
+        "next_sequence": 26,
+        "events": [],
+        "closed": false,
+        "received_seconds": 13.0,
+        "buffered_seconds": 5.0,
+        "metrics": {
+          "processing_ms": 0.5,
+          "realtime_factor": 0.0009938000002875924
+        }
+      }
+    },
+    {
+      "arrival_seconds": 13.5,
+      "schedule": {
+        "start": 119.36305780005932,
+        "finish": 119.36358300005668,
+        "wait": 105.86305780005932,
+        "queued_audio_seconds": 2.372
+      },
+      "wall_processing_ms": 0.5251999973552302,
+      "response": {
+        "sequence": 26,
+        "next_sequence": 27,
+        "events": [],
+        "closed": false,
+        "received_seconds": 13.5,
+        "buffered_seconds": 5.5,
+        "metrics": {
+          "processing_ms": 0.49,
+          "realtime_factor": 0.000980199984041974
+        }
+      }
+    },
+    {
+      "arrival_seconds": 14.0,
+      "schedule": {
+        "start": 119.36358300005668,
+        "finish": 122.71046660006687,
+        "wait": 105.36358300005668,
+        "queued_audio_seconds": 1.8719999999999999
+      },
+      "wall_processing_ms": 3346.8836000101874,
+      "response": {
+        "sequence": 27,
+        "next_sequence": 28,
+        "events": [
+          {
+            "id": "utterance_1",
+            "revision": 2,
+            "final": false,
+            "start": 8.0,
+            "end": 14.0,
+            "text": "지구 맞네요 적극적으로 활용하는 것이다 자기 발절에 대한 설명 이는 독일의 희머지즘처럼",
+            "words": [
+              {
+                "id": "utterance_1_word_0001_0001",
+                "text": "지구",
+                "start": 8.0,
+                "end": 8.16,
+                "pause_before": null,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.16,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0001_0002",
+                "text": "맞네요",
+                "start": 8.16,
+                "end": 8.5,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.33999999999999997,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0001_0003",
+                "text": "적극적으로",
+                "start": 8.5,
+                "end": 9.42,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.9199999999999999,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0001_0004",
+                "text": "활용하는",
+                "start": 9.42,
+                "end": 9.96,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.54,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0001_0005",
+                "text": "것이다",
+                "start": 9.96,
+                "end": 10.3,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.33999999999999986,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0001_0006",
+                "text": "자기",
+                "start": 10.3,
+                "end": 10.56,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.26000000000000023,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0001_0007",
+                "text": "발절에",
+                "start": 10.56,
+                "end": 10.94,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.3799999999999999,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0001_0008",
+                "text": "대한",
+                "start": 10.94,
+                "end": 11.1,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.16000000000000014,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0001_0009",
+                "text": "설명",
+                "start": 11.1,
+                "end": 11.44,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.33999999999999986,
+                "derived": null,
+                "overlap_before": null
+              },
+              {
+                "id": "utterance_1_word_0002_0001",
+                "text": "이는 독일의 희머지즘처럼",
+                "start": 11.98,
+                "end": 13.66,
+                "pause_before": 0.54,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "segment_fallback",
+                "acoustic": null,
+                "duration": 1.6800000000000002,
+                "derived": null,
+                "overlap_before": null
+              }
+            ],
+            "warnings": [
+              "Segment 2: overlapping word timestamps; using segment_fallback (no word paint-on timing)"
+            ],
+            "processing_ms": 3346.338100003777
+          }
+        ],
+        "closed": false,
+        "received_seconds": 14.0,
+        "buffered_seconds": 6.0,
+        "metrics": {
+          "processing_ms": 3346.84,
+          "realtime_factor": 6.693676199996844
+        }
+      }
+    },
+    {
+      "arrival_seconds": 14.5,
+      "schedule": {
+        "start": 122.71046660006687,
+        "finish": 122.71120500007237,
+        "wait": 108.21046660006687,
+        "queued_audio_seconds": 1.3719999999999999
+      },
+      "wall_processing_ms": 0.7384000055026263,
+      "response": {
+        "sequence": 28,
+        "next_sequence": 29,
+        "events": [],
+        "closed": false,
+        "received_seconds": 14.5,
+        "buffered_seconds": 6.5,
+        "metrics": {
+          "processing_ms": 0.62,
+          "realtime_factor": 0.0012478000135160983
+        }
+      }
+    },
+    {
+      "arrival_seconds": 15.0,
+      "schedule": {
+        "start": 122.71120500007237,
+        "finish": 122.71180560007633,
+        "wait": 107.71120500007237,
+        "queued_audio_seconds": 0.8719999999999999
+      },
+      "wall_processing_ms": 0.6006000039633363,
+      "response": {
+        "sequence": 29,
+        "next_sequence": 30,
+        "events": [],
+        "closed": false,
+        "received_seconds": 15.0,
+        "buffered_seconds": 7.0,
+        "metrics": {
+          "processing_ms": 0.55,
+          "realtime_factor": 0.0011054000060539693
+        }
+      }
+    },
+    {
+      "arrival_seconds": 15.5,
+      "schedule": {
+        "start": 122.71180560007633,
+        "finish": 122.71239470008004,
+        "wait": 107.21180560007633,
+        "queued_audio_seconds": 0.3719999999999999
+      },
+      "wall_processing_ms": 0.589100003708154,
+      "response": {
+        "sequence": 30,
+        "next_sequence": 31,
+        "events": [],
+        "closed": false,
+        "received_seconds": 15.5,
+        "buffered_seconds": 7.5,
+        "metrics": {
+          "processing_ms": 0.55,
+          "realtime_factor": 0.0010972000018227845
+        }
+      }
+    },
+    {
+      "arrival_seconds": 15.872,
+      "schedule": {
+        "start": 122.71239470008004,
+        "finish": 122.71304410007724,
+        "wait": 106.84039470008004,
+        "queued_audio_seconds": 0
+      },
+      "wall_processing_ms": 0.6493999972008169,
+      "response": {
+        "sequence": 31,
+        "next_sequence": 32,
+        "events": [],
+        "closed": false,
+        "received_seconds": 15.872,
+        "buffered_seconds": 7.872,
+        "metrics": {
+          "processing_ms": 0.6,
+          "realtime_factor": 0.0016163978353267916
+        }
+      }
+    },
+    {
+      "arrival_seconds": 15.872,
+      "schedule": {
+        "start": 122.71304410007724,
+        "finish": 282.01325760007603,
+        "wait": 106.84104410007724,
+        "queued_audio_seconds": 0
+      },
+      "wall_processing_ms": 159300.2134999988,
+      "response": {
+        "sequence": 32,
+        "next_sequence": 33,
+        "events": [
+          {
+            "id": "utterance_1",
+            "revision": 3,
+            "final": true,
+            "start": 8.0,
+            "end": 15.872,
+            "text": "맞네요. 적극적으로 활용하는 것이다. 자기 발절에 대한 설명. 이는 독일의 휴먼지즘처럼 흥불트가 그런 보세요.",
+            "statistics": {
+              "warmup": false,
+              "counts": {
+                "pitch": 47,
+                "rms": 47,
+                "duration": 47,
+                "gap": 7
+              },
+              "thresholds": {
+                "duration": 0.25049999999999994,
+                "pitch": 318.4125406920875,
+                "rms": 0.39300662511657547,
+                "gap": 0.46
+              },
+              "fallback_words": 10,
+              "total_words": 14,
+              "policy": "bounded session history including current finalized utterance; no future audio",
+              "fallback_detection": "word-duration-per-Hangul-syllable proxy; not syllable localization"
+            },
+            "metrics": {
+              "asr_ms": 5251.038600006723,
+              "alignment_ms": 70999.49180000112,
+              "acoustic_mapping_ms": 138.2580999925267,
+              "emotion_ms": 82910.69289999723
+            },
+            "pitch_backend": "yin",
+            "emotion": {
+              "status": "uncertain",
+              "label": null,
+              "candidate_label": "neutral",
+              "scores": {
+                "happiness": 0.13501980900764465,
+                "angry": 0.22263067960739136,
+                "disgust": 0.15983323752880096,
+                "fear": 0.05684990808367729,
+                "neutral": 0.31502634286880493,
+                "sadness": 0.05973612144589424,
+                "surprise": 0.050903767347335815
+              },
+              "confidence": 0.31502634286880493,
+              "margin": 0.09239566326141357,
+              "label_space": "vovi-seven-emotion-soft-labels",
+              "mapping_version": "2026-10-15-provisional-v1",
+              "confidence_semantics": "uncalibrated softmax trained on five-rater categorical distributions; not intensity",
+              "human_suitability_validated": false,
+              "emoji": null,
+              "emoji_id": null,
+              "emoji_selection": {
+                "status": "suppressed",
+                "id": null,
+                "reason": "uncertain"
+              },
+              "provider": "vovi_frozen_encoder_trained_softlabel_head",
+              "modality": "audio",
+              "processing_ms": 82910.60450000805,
+              "audio_truncated": false,
+              "text_used": false,
+              "raw_va": {
+                "valence": 0.6151663064956665,
+                "arousal": 0.7198670506477356,
+                "dominance": 0.7037224769592285,
+                "coordinate_space": "audeering_raw_unmodified_not_survey_va"
+              },
+              "stage_metrics": {
+                "ser_ms": 82859.33429999568,
+                "ser_head_ms": 50.19340000580996
+              }
+            },
+            "words": [
+              {
+                "id": "utterance_1_word_0001_0001",
+                "text": "맞네요.",
+                "start": 8.0,
+                "end": 8.5,
+                "pause_before": null,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": "",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.5,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0.019999999999999574,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "맞네요.",
+                    "start": 8.0,
+                    "end": 8.5,
+                    "rms": 0.19994366824127607,
+                    "pitch": 208.36349660033446,
+                    "duration": 0.16666666666666666,
+                    "measurement": "word_proxy",
+                    "color": "#D0E7D9",
+                    "font_weight": 500,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0001_0002",
+                "text": "적극적으로",
+                "start": 8.86,
+                "end": 9.42,
+                "pause_before": 0.36,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.5599999999999999,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0.35999999999999943,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "적극적으로",
+                    "start": 8.86,
+                    "end": 9.42,
+                    "rms": 0.11246173989162396,
+                    "pitch": 194.13494794718264,
+                    "duration": 0.11199999999999999,
+                    "measurement": "word_proxy",
+                    "color": "#B0D6BF",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0001_0003",
+                "text": "활용하는",
+                "start": 9.42,
+                "end": 9.96,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.54,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "활용하는",
+                    "start": 9.42,
+                    "end": 9.96,
+                    "rms": 0.26615825137105154,
+                    "pitch": 302.11018722113374,
+                    "duration": 0.135,
+                    "measurement": "word_proxy",
+                    "color": "#EFC3B7",
+                    "font_weight": 700,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0001_0004",
+                "text": "것이다.",
+                "start": 9.96,
+                "end": 10.3,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.33999999999999986,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "syllable",
+                "display_units": [
+                  {
+                    "text": "것",
+                    "start": 10.0225,
+                    "end": 10.1225,
+                    "rms": 0.12138962822259956,
+                    "pitch": 178.43504844951661,
+                    "duration": 0.10000000000000009,
+                    "measurement": "syllable",
+                    "color": "#8DC4A2",
+                    "font_weight": 300,
+                    "extension": false
+                  },
+                  {
+                    "text": "이",
+                    "start": 10.1225,
+                    "end": 10.2225,
+                    "rms": 0.015616710874397316,
+                    "pitch": 187.72443764498456,
+                    "duration": 0.10000000000000009,
+                    "measurement": "syllable",
+                    "color": "#A2CFB3",
+                    "font_weight": 300,
+                    "extension": false
+                  },
+                  {
+                    "text": "다",
+                    "start": 10.2225,
+                    "end": 10.2825,
+                    "rms": 0.09311627567722038,
+                    "pitch": 184.87669690411454,
+                    "duration": 0.06000000000000005,
+                    "measurement": "syllable",
+                    "color": "#9BCCAE",
+                    "font_weight": 300,
+                    "extension": false
+                  },
+                  {
+                    "text": ".",
+                    "start": null,
+                    "end": null,
+                    "rms": null,
+                    "pitch": null,
+                    "duration": null,
+                    "measurement": "non_acoustic",
+                    "color": "#FFFFFF",
+                    "font_weight": 500,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0001_0005",
+                "text": "자기",
+                "start": 10.42,
+                "end": 10.58,
+                "pause_before": 0.1200000000000001,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.16000000000000014,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0.11999999999999922,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "자기",
+                    "start": 10.42,
+                    "end": 10.58,
+                    "rms": 0.10135461418200413,
+                    "pitch": 205.21892878878535,
+                    "duration": 0.08000000000000007,
+                    "measurement": "word_proxy",
+                    "color": "#C9E3D3",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0001_0006",
+                "text": "발절에",
+                "start": 10.58,
+                "end": 10.94,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.3599999999999999,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "발절에",
+                    "start": 10.58,
+                    "end": 10.94,
+                    "rms": 0.1255160842032284,
+                    "pitch": 192.47638663106628,
+                    "duration": 0.11999999999999995,
+                    "measurement": "word_proxy",
+                    "color": "#ACD4BC",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0001_0007",
+                "text": "대한",
+                "start": 10.94,
+                "end": 11.1,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.16000000000000014,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "대한",
+                    "start": 10.94,
+                    "end": 11.1,
+                    "rms": 0.12099189428064439,
+                    "pitch": 178.20406983609152,
+                    "duration": 0.08000000000000007,
+                    "measurement": "word_proxy",
+                    "color": "#8DC4A2",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0001_0008",
+                "text": "설명.",
+                "start": 11.1,
+                "end": 11.42,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.31999999999999984,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "syllable",
+                "display_units": [
+                  {
+                    "text": "설",
+                    "start": 11.2225,
+                    "end": 11.3625,
+                    "rms": 0.1788184698178522,
+                    "pitch": 291.43263157960666,
+                    "duration": 0.13999999999999968,
+                    "measurement": "syllable",
+                    "color": "#F2CCC2",
+                    "font_weight": 500,
+                    "extension": false
+                  },
+                  {
+                    "text": "명",
+                    "start": 11.3625,
+                    "end": 11.3825,
+                    "rms": 0.30510049902292,
+                    "pitch": 215.4261602100973,
+                    "duration": 0.020000000000000018,
+                    "measurement": "syllable",
+                    "color": "#E0EFE5",
+                    "font_weight": 700,
+                    "extension": false
+                  },
+                  {
+                    "text": ".",
+                    "start": null,
+                    "end": null,
+                    "rms": null,
+                    "pitch": null,
+                    "duration": null,
+                    "measurement": "non_acoustic",
+                    "color": "#FFFFFF",
+                    "font_weight": 500,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0002_0001",
+                "text": "이는",
+                "start": 11.84,
+                "end": 12.26,
+                "pause_before": 0.41999999999999993,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.41999999999999993,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0.41999999999999993,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "이는",
+                    "start": 11.84,
+                    "end": 12.26,
+                    "rms": 0.3870372019798776,
+                    "pitch": 319.1072896777159,
+                    "duration": 0.20999999999999996,
+                    "measurement": "word_proxy",
+                    "color": "#ECB5A6",
+                    "font_weight": 900,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0002_0002",
+                "text": "독일의",
+                "start": 12.26,
+                "end": 12.879999999999999,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.6200000000000001,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "syllable",
+                "display_units": [
+                  {
+                    "text": "독",
+                    "start": 12.4525,
+                    "end": 12.592500000000001,
+                    "rms": 0.20924169553460453,
+                    "pitch": 243.22263363272634,
+                    "duration": 0.14000000000000057,
+                    "measurement": "syllable",
+                    "color": "#FCF4F1",
+                    "font_weight": 500,
+                    "extension": false
+                  },
+                  {
+                    "text": "일",
+                    "start": 12.592500000000001,
+                    "end": 12.7325,
+                    "rms": 0.30488811280910133,
+                    "pitch": 303.3626508165378,
+                    "duration": 0.13999999999999968,
+                    "measurement": "syllable",
+                    "color": "#EFC2B6",
+                    "font_weight": 700,
+                    "extension": false
+                  },
+                  {
+                    "text": "의",
+                    "start": 12.7325,
+                    "end": 12.8125,
+                    "rms": 0.4492441177307834,
+                    "pitch": 300.6908602011601,
+                    "duration": 0.08000000000000007,
+                    "measurement": "syllable",
+                    "color": "#F0C4B8",
+                    "font_weight": 900,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0002_0003",
+                "text": "휴먼지즘처럼",
+                "start": 12.879999999999999,
+                "end": 13.68,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.7999999999999998,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "휴먼지즘처럼",
+                    "start": 12.879999999999999,
+                    "end": 13.68,
+                    "rms": 0.35662840369699234,
+                    "pitch": 324.45895457697185,
+                    "duration": 0.1333333333333333,
+                    "measurement": "word_proxy",
+                    "color": "#EBB1A1",
+                    "font_weight": 700,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0002_0004",
+                "text": "흥불트가",
+                "start": 13.68,
+                "end": 14.7,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 1.0200000000000005,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "흥불트가",
+                    "start": 13.68,
+                    "end": 14.7,
+                    "rms": 0.35961785494615806,
+                    "pitch": 364.2746346435823,
+                    "duration": 0.2550000000000001,
+                    "measurement": "word_proxy",
+                    "color": "#E29079",
+                    "font_weight": 700,
+                    "extension": true
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0002_0005",
+                "text": "그런",
+                "start": 14.7,
+                "end": 15.02,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.3199999999999994,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "syllable",
+                "display_units": [
+                  {
+                    "text": "그",
+                    "start": 14.932500000000001,
+                    "end": 14.9725,
+                    "rms": 0.021915947166963944,
+                    "pitch": 262.0124504467992,
+                    "duration": 0.040000000000000036,
+                    "measurement": "syllable",
+                    "color": "#F8E4DF",
+                    "font_weight": 300,
+                    "extension": false
+                  },
+                  {
+                    "text": "런",
+                    "start": 14.9725,
+                    "end": 15.0125,
+                    "rms": 0.2180957021358239,
+                    "pitch": 248.49818988171901,
+                    "duration": 0.03999999999999915,
+                    "measurement": "syllable",
+                    "color": "#FBEFEC",
+                    "font_weight": 500,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              },
+              {
+                "id": "utterance_1_word_0002_0006",
+                "text": "보세요.",
+                "start": 15.02,
+                "end": 15.24,
+                "pause_before": 0.0,
+                "style": {
+                  "emphasis": false,
+                  "extension": false,
+                  "pause_before": false
+                },
+                "visual": {
+                  "color": "#FFFFFF",
+                  "font_weight": 500
+                },
+                "separator": " ",
+                "timing_source": "word",
+                "acoustic": null,
+                "duration": 0.22000000000000064,
+                "derived": null,
+                "overlap_before": null,
+                "gap_before": 0,
+                "granularity": "word_fallback",
+                "display_units": [
+                  {
+                    "text": "보세요.",
+                    "start": 15.02,
+                    "end": 15.24,
+                    "rms": 0.09700249109702012,
+                    "pitch": 184.122238113653,
+                    "duration": 0.07333333333333354,
+                    "measurement": "word_proxy",
+                    "color": "#9ACBAD",
+                    "font_weight": 300,
+                    "extension": false
+                  }
+                ],
+                "pause": false,
+                "emphasis": false
+              }
+            ],
+            "warnings": [],
+            "processing_ms": 159299.9989999953
+          }
+        ],
+        "closed": true,
+        "received_seconds": 15.872,
+        "buffered_seconds": 0.0,
+        "metrics": {
+          "processing_ms": 159300.1,
+          "realtime_factor": null
+        }
+      }
+    }
+  ],
+  "backend_keeps_up_in_this_recording": false,
+  "full_realtime_acceptance": false,
+  "limitations": [
+    "Limited recorded input; not a physical microphone or network round trip",
+    "Final caption presentation adds utterance/endpoint/display delay",
+    "STT and emotion ground-truth quality have not been judged",
+    "Peak memory covers torch; CTranslate2 allocations are reported by nvidia-smi instead"
+  ]
+}

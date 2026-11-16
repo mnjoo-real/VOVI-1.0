@@ -1,0 +1,27 @@
+# Milestone 6.5 engineering diagnostics ONLY; never loaded by production preprocessing.
+tolerances_ms: [80, 100, 120, 150, 200]
+soft_max_deviations_ms: [120, 150, 200]
+padding_ms: [0, 150, 300]
+posterior_thresholds: [0.001, 0.005, 0.01, 0.02, 0.05]
+boundary_near_ms: 60
+short_ms: 40
+extreme_duration_ms: 1000
+agreement_epsilon_ms: 20
+review_words: 50
+review_quotas:
+  accepted_normal: 8
+  accepted_short: 8
+  accepted_boundary_near: 6
+  rejected_80_150ms: 8
+  rejected_over_150ms: 6
+  low_posterior: 8
+  partial_word: 6
+  unaligned_word: 4
+decision:
+  minimum_completion: 0.9
+  minimum_reviewed_recoverable_units: 5
+  minimum_plausible_rate: 0.8
+  maximum_accepted_quality_drop: 0.1
+  minimum_improvement_percentage_points: 5
+  maximum_new_neighbor_conflicts: 0
+  maximum_monotonicity_violations: 0

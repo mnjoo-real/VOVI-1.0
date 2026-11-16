@@ -1,0 +1,14 @@
+# PROVISIONAL DEVELOPMENT DEFAULTS, NOT values reported by Ahn et al.
+# Resolve on the full recording only; never tune using the selected debug subset.
+authoritative_source: "speech_full.wav"
+granularity: "word_proxy"
+thresholds:
+  extension_duration_per_syllable: {strategy: quantile, quantile: 0.95}
+  extension_min_rms: {strategy: quantile, quantile: 0.10}
+  emphasis_pitch_hz: {strategy: quantile, quantile: 0.90}
+  emphasis_rms: {strategy: quantile, quantile: 0.90}
+  pause_gap_seconds: {strategy: quantile, quantile: 0.90}
+diagnostic_quantiles: [0.0, 0.10, 0.25, 0.50, 0.75, 0.90, 0.95, 1.0]
+# Milestone 5.6 freezes the accepted M4/M5 pause threshold while correcting gaps.
+# Existing quantile strategy is retained as provenance, not re-resolved for pauses.
+pause_reference_seconds: 0.4599999999999938

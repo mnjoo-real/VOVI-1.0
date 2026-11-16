@@ -1,0 +1,132 @@
+{
+  "metrics": {
+    "unanimous_unweighted": {
+      "full_test": {
+        "distribution": {
+          "n": 6585,
+          "soft_cross_entropy": 1.7376645803451538,
+          "target_entropy": 0.548130452632904,
+          "kl_target_to_prediction": 1.1895339488983154,
+          "brier_sum_classes": 0.35871759057044983,
+          "expected_vote_agreement": 0.5266211032867432
+        },
+        "strict_majority": {
+          "n": 5481,
+          "macro_f1": 0.5083482421534263,
+          "uar_present_classes": 0.49573087243965686,
+          "n_present_classes": 7,
+          "accuracy": 0.6445904032110928
+        }
+      },
+      "unanimous_test": {
+        "distribution": {
+          "n": 2011,
+          "soft_cross_entropy": 0.4918913245201111,
+          "target_entropy": 0.0,
+          "kl_target_to_prediction": 0.4918913245201111,
+          "brier_sum_classes": 0.22980095446109772,
+          "expected_vote_agreement": 0.8453505635261536
+        },
+        "strict_majority": {
+          "n": 2011,
+          "macro_f1": 0.6812784952141829,
+          "uar_present_classes": 0.6645119262614312,
+          "n_present_classes": 7,
+          "accuracy": 0.8453505718547986
+        }
+      }
+    },
+    "unanimous_balanced": {
+      "full_test": {
+        "distribution": {
+          "n": 6585,
+          "soft_cross_entropy": 1.7881765365600586,
+          "target_entropy": 0.548130452632904,
+          "kl_target_to_prediction": 1.2400460243225098,
+          "brier_sum_classes": 0.37729591131210327,
+          "expected_vote_agreement": 0.5031131505966187
+        },
+        "strict_majority": {
+          "n": 5481,
+          "macro_f1": 0.5638235914925104,
+          "uar_present_classes": 0.5798470195439426,
+          "n_present_classes": 7,
+          "accuracy": 0.6219667943805874
+        }
+      },
+      "unanimous_test": {
+        "distribution": {
+          "n": 2011,
+          "soft_cross_entropy": 0.6579462289810181,
+          "target_entropy": 0.0,
+          "kl_target_to_prediction": 0.6579462289810181,
+          "brier_sum_classes": 0.30231669545173645,
+          "expected_vote_agreement": 0.7881650924682617
+        },
+        "strict_majority": {
+          "n": 2011,
+          "macro_f1": 0.6698975760350337,
+          "uar_present_classes": 0.746603953062348,
+          "n_present_classes": 7,
+          "accuracy": 0.7881650919940328
+        }
+      }
+    },
+    "existing_all_softlabel_head": {
+      "full_test": {
+        "distribution": {
+          "n": 6585,
+          "soft_cross_entropy": 1.199788212776184,
+          "target_entropy": 0.548130452632904,
+          "kl_target_to_prediction": 0.65165776014328,
+          "brier_sum_classes": 0.23183634877204895,
+          "expected_vote_agreement": 0.5699923634529114
+        },
+        "strict_majority": {
+          "n": 5481,
+          "macro_f1": 0.6414176335386247,
+          "uar_present_classes": 0.6109298024485028,
+          "n_present_classes": 7,
+          "accuracy": 0.7006020799124247
+        }
+      },
+      "unanimous_test": {
+        "distribution": {
+          "n": 2011,
+          "soft_cross_entropy": 0.5510761141777039,
+          "target_entropy": 0.0,
+          "kl_target_to_prediction": 0.5510761141777039,
+          "brier_sum_classes": 0.2500954270362854,
+          "expected_vote_agreement": 0.8582794666290283
+        },
+        "strict_majority": {
+          "n": 2011,
+          "macro_f1": 0.7713622816526965,
+          "uar_present_classes": 0.7835042458629561,
+          "n_present_classes": 7,
+          "accuracy": 0.8582794629537543
+        }
+      }
+    }
+  },
+  "selected": {
+    "unanimous_unweighted": {
+      "best_epoch": 137,
+      "epochs_run": 150,
+      "dev_macro_ce": 0.9427258968353271
+    },
+    "unanimous_balanced": {
+      "best_epoch": 105,
+      "epochs_run": 125,
+      "dev_macro_ce": 0.6578311920166016
+    }
+  },
+  "verification": {
+    "unanimous_unweighted": "checkpoint reloaded predictions match",
+    "unanimous_balanced": "checkpoint reloaded predictions match",
+    "existing_head": "reproduces existing saved test predictions"
+  },
+  "elapsed_seconds": 34.03051710000727,
+  "existing_head_sha256": "9bbaedb64f19eb34ac071b133f270e276853ec3eb7e33151557bcebaa8d556fe",
+  "production_updated": false
+}

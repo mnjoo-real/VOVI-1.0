@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연구자 청취 검증</title>
+<link rel="stylesheet" href="validation.css">
+</head>
+<body>
+<main>
+<h1>연구자 청취 검증</h1>
+<p>자동 분석 결과가 실제 음성과 타당하게 대응하는지 확인합니다. 이 검증은 DHH 사용자 연구가 아니라 시스템의 음향 분석을 점검하기 위한 연구자 검증입니다. 운영 분석과 시각화는 변경하지 않습니다.</p>
+<p id="validation-status" role="status">검증 항목을 불러오는 중입니다…</p>
+<section id="human-controls" hidden>
+<label for="review-mode">검증 모드</label>
+<select id="review-mode"><option value="blind">블라인드 모드 (권장)</option><option value="diagnostic">진단 모드</option></select>
+<p>먼저 음성을 듣고 판단하세요. F0 항목은 유성 발화 응답을 먼저 제출한 뒤 추정값과 기준음을 확인합니다. 임시 응답과 메모는 이 브라우저에 자동 저장됩니다.</p>
+<button id="reveal" type="button" disabled>자동 분석 결과 보기</button>
+<p id="human-position"></p>
+</section>
+<label for="category">검증 유형</label>
+<select id="category"></select>
+<label for="event">검증 항목</label>
+<select id="event"></select>
+<button id="previous" type="button">이전 항목</button>
+<button id="next" type="button">다음 항목</button>
+<article id="review" hidden>
+<h2 id="event-title"></h2>
+<p id="target-context"></p>
+<p id="event-context"></p>
+<p id="category-help"></p>
+<div id="comparison" aria-label="기본주파수 추정값 비교"></div>
+<section id="tone-panel" hidden></section>
+<button id="audio-toggle" type="button" hidden>재생</button>
+<audio id="event-audio" controls preload="metadata"></audio>
+<p id="clip-context"></p>
+<details open><summary>원시 측정값 및 진단 정보</summary><pre id="metrics"></pre></details>
+<fieldset id="legacy-judgment">
+<legend>청취 응답</legend>
+<label for="judgment">청취 판단</label>
+<select id="judgment"></select>
+<label for="note">메모 (선택)</label>
+<textarea id="note" rows="3"></textarea>
+<button id="save-judgment" type="button">응답 제출</button>
+<p id="annotation-status" role="status"></p>
+</fieldset>
+<fieldset id="human-judgment" hidden><legend>연구자 청취 응답</legend><div id="human-questions"></div><label for="note">메모 (선택)</label></fieldset>
+<details id="preview-panel">
+<summary>원본 시점의 자막 미리보기</summary>
+<p>기존 자막 화면과 전체 타임라인을 사용합니다. 청취 구간의 재생 시점에 맞춰 표시하며 다른 음성을 동시에 재생하지 않습니다.</p>
+<iframe id="prototype-preview" title="기존 자막 화면 미리보기"></iframe>
+</details>
+</article>
+<button id="export" type="button" disabled>검증 결과 JSON 내보내기</button>
+<p id="progress"></p>
+<p>검증을 마친 뒤 JSON을 내보내세요. 브라우저 저장 공간을 지우기 전에 파일을 저장하세요. 새 검증 버전에서는 이전 응답을 불러오지 않습니다.</p>
+</main>
+<script src="human_review.js"></script>
+<script src="human_review_ko.js"></script>
+<script src="validation.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+{
+  "label": "LEFT",
+  "split": "calibration",
+  "source": "hardware",
+  "distance_m": 0.5,
+  "angle_deg": null,
+  "note": "d0.5 t3 mic-height",
+  "gains": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "noise_power": [
+    2.6568225219847363e-07,
+    2.5287314731059496e-07,
+    2.3580658758959316e-07,
+    2.941570507175584e-07
+  ],
+  "floor": 0.0005149142389807639,
+  "threshold_db": 3,
+  "seconds": 10.0,
+  "warmup_s": 1,
+  "interval_s": 0.5,
+  "window_packets": 32,
+  "sample_rate": 16000,
+  "oled_updates": false,
+  "save_raw": false,
+  "stream": "energy",
+  "highpass_hz": 150.0,
+  "offset_db": 0.0,
+  "noise_profile": {
+    "path": "MIC\\data\\10sec_energy\\noise_profile.json",
+    "source_trial": "20261023T054246Z_noise_fe2446",
+    "floor": 0.0005149142389807639,
+    "noise_power": [
+      2.6568225219847363e-07,
+      2.5287314731059496e-07,
+      2.3580658758959316e-07,
+      2.941570507175584e-07
+    ]
+  },
+  "direction_frame": "wearer_mic12_right_mic34_left_v1",
+  "left_mics": [
+    3,
+    4
+  ],
+  "right_mics": [
+    1,
+    2
+  ],
+  "trial_id": "20261023T054628Z_left_43ec8d",
+  "status": "complete",
+  "rows": 19,
+  "started_utc": "2026-10-23T05:46:28.242791+00:00",
+  "gaps": [],
+  "gap_total_s": 0,
+  "ended_utc": "2026-10-23T05:46:39.330630+00:00"
+}

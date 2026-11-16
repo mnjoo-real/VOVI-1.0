@@ -1,0 +1,73 @@
+{
+  "selected_model": "mlp16",
+  "candidates": [
+    {
+      "model": "train_prior",
+      "dev_ce": 1.6762225426763089
+    },
+    {
+      "model": "linear",
+      "best_epoch": 226,
+      "epochs_run": 266,
+      "dev_ce": 1.6347527503967285,
+      "learning_rate": 0.03,
+      "weight_decay": 0.0001,
+      "batch": "full training set"
+    },
+    {
+      "model": "mlp16",
+      "best_epoch": 300,
+      "epochs_run": 300,
+      "dev_ce": 1.631844401359558,
+      "learning_rate": 0.01,
+      "weight_decay": 0.0001,
+      "batch": "full training set"
+    }
+  ],
+  "test": {
+    "train_prior": {
+      "distribution": {
+        "n": 6585,
+        "soft_cross_entropy": 1.6770043521768945,
+        "target_entropy": 0.548130452632904,
+        "kl_target_to_prediction": 1.1288738765982387,
+        "brier_sum_classes": 0.43279975863293885,
+        "expected_vote_agreement": 0.38639330863952637
+      },
+      "strict_majority": {
+        "n": 5481,
+        "macro_f1": 0.08491931199970693,
+        "uar_present_classes": 0.14285714285714285,
+        "n_present_classes": 7,
+        "accuracy": 0.42291552636380225
+      }
+    },
+    "selected": {
+      "distribution": {
+        "n": 6585,
+        "soft_cross_entropy": 1.6242228746414185,
+        "target_entropy": 0.548130452632904,
+        "kl_target_to_prediction": 1.07609224319458,
+        "brier_sum_classes": 0.4070044755935669,
+        "expected_vote_agreement": 0.3994229733943939
+      },
+      "strict_majority": {
+        "n": 5481,
+        "macro_f1": 0.12910955426946896,
+        "uar_present_classes": 0.16997299508084668,
+        "n_present_classes": 7,
+        "accuracy": 0.44718117131910234
+      }
+    }
+  },
+  "elapsed_seconds": 28.236950099999376,
+  "encoder_fine_tuned": false,
+  "emoji_training": false,
+  "limitations": [
+    "No speaker/session IDs; speaker-independent generalization unverified.",
+    "Prior whole-dataset inspection; exploratory internal test, not external validation.",
+    "Emotion vote targets are categorical distributions, not continuous VA truth.",
+    "Class/year imbalance retained; inspect stratified and per-class metrics.",
+    "This trains small heads only; the live provider is unchanged."
+  ]
+}

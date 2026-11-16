@@ -1,0 +1,5 @@
+{
+  "model_id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+  "revision": "6eba34a2485ea31cb03600241787c3a5edab8626",
+  "snapshot": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\cpu-pilot\\model"
+}

@@ -1,0 +1,9 @@
+# CPU/int8 works without CUDA. Use --device cuda --compute-type float16 for a compatible GPU.
+model: "small"
+language: "ko"
+device: "cpu"
+compute_type: "int8"
+beam_size: 5
+word_timestamps: true
+# Numerical tolerance, not a semantic pause threshold (seconds).
+timing_tolerance_seconds: 0.000001

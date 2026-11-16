@@ -1,0 +1,152 @@
+{
+  "seed": 20261015,
+  "labels": [
+    "happiness",
+    "angry",
+    "disgust",
+    "fear",
+    "neutral",
+    "sadness",
+    "surprise"
+  ],
+  "feature_order": [
+    "valence",
+    "arousal"
+  ],
+  "sources": [
+    {
+      "dataset": "4차년도",
+      "path": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\va-g4\\4차년도\\va_records.jsonl",
+      "sha256": "ed43e6eef8fa21963956b5464e281818e7195a479311057381d3e341de2fa38c"
+    },
+    {
+      "dataset": "5차년도",
+      "path": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\va-g4\\5차년도\\va_records.jsonl",
+      "sha256": "febc468b475aa2437e1fd58d78a7416cb17416a67b56d149239a377970c24e0d"
+    },
+    {
+      "dataset": "5차년도_2차",
+      "path": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\va-g4\\5차년도_2차\\va_records.jsonl",
+      "sha256": "913938061cfc45156f751c791950cf36f053ce3b7a1a43fd420fd1be5095d432"
+    }
+  ],
+  "counts": {
+    "test": 6585,
+    "train": 30805,
+    "dev": 6585
+  },
+  "excluded": [
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e2979c25807b852d9e018d5",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e298b9f5807b852d9e01a0f",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e298bc45807b852d9e01a10",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e298bdc5807b852d9e01a11",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e298c085807b852d9e01a12",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e2ad4145807b852d9e020d9",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e2ad43e5807b852d9e020dc",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e2998b85807b852d9e01b02",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e3161c65807b852d9e032af",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e31622f5807b852d9e032ba",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e32924e5807b852d9e03894",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e3292655807b852d9e03896",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e3292825807b852d9e0389a",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e315dca5807b852d9e03275",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e33a9d35807b852d9e050f4",
+      "status": "missing_audio"
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e33638b5807b852d9e04aeb",
+      "status": "missing_audio"
+    }
+  ],
+  "input_space": "Unmodified frozen audEERING regression outputs; no emoji targets",
+  "standardization": {
+    "mean": [
+      0.4156849682331085,
+      0.403469443321228
+    ],
+    "scale": [
+      0.08956922590732574,
+      0.1515471488237381
+    ],
+    "fit_split": "train",
+    "std_ddof": 0
+  },
+  "train_prior": [
+    0.0922071613139505,
+    0.17447032374339572,
+    0.07040619929100551,
+    0.07175003205602005,
+    0.17402507651154822,
+    0.388750139754413,
+    0.02839106732966698
+  ],
+  "split": "Within year x unique top label/tie, seeded SHA order; approximately 70/15/15",
+  "speaker_independent": false,
+  "test_status": "Exploratory internal holdout after prior whole-dataset descriptive inspection",
+  "selection": "Lowest dev soft CE among training prior, linear and mlp16; test not consulted",
+  "software": {
+    "python": "3.13.5",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.5.3",
+    "device": "cpu"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "seed": 20261015,
+  "labels": [
+    "happiness",
+    "angry",
+    "disgust",
+    "fear",
+    "neutral",
+    "sadness",
+    "surprise"
+  ],
+  "embedding_identity": {
+    "dimension": 1024,
+    "dtype": "float32",
+    "model_files_sha256": {
+      "config.json": "c0962c3d1f065972bbebbba0bbffb8016ef4e9aae4a9b07e5fec22f770d2cddb",
+      "model.safetensors": "efa5ac1a13b2d2f42182738e44794b1eb4c0cdd221a8b4ae11304c3a5f5fae95",
+      "preprocessor_config.json": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf"
+    },
+    "model_id": "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim",
+    "pooling": "last_hidden_state.mean(dim=1), full recording, no padding",
+    "processing": "mono mean; scipy resample_poly; official feature extractor normalization; eager attention",
+    "revision": "6eba34a2485ea31cb03600241787c3a5edab8626",
+    "sample_rate": 16000,
+    "split_manifest_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+    "va_consistency_max_abs_tolerance": 0.005
+  },
+  "baseline_split_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+  "baseline_protocol_sha256": "2adb928399db548d0abc2ea2af90fc60a1bb766b796fb53478df464b0c880be4",
+  "baseline_summary_sha256": "807106ae4444a308c3d2fb246a54d269db97c6b077958db4043765571f46f1c9",
+  "fixed_candidates": [
+    "embedding_linear",
+    "embedding_mlp64",
+    "embedding_va_linear",
+    "embedding_va_mlp64"
+  ],
+  "selection": "Per feature mode, choose lowest dev soft CE before any test evaluation. No test retuning.",
+  "max_epochs": 150,
+  "patience": 20,
+  "full_batch": true,
+  "device": "cuda",
+  "torch": "2.11.0+cu128",
+  "encoder_fine_tuned": false,
+  "feature_normalization": "train-only mean/std per dimension; std floor=1e-6",
+  "speaker_independent": false,
+  "external_validation": false
+}

@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "models": {
+    "D0_va_only": {
+      "checkpoint_sha256": "c2afeadc0390db1cc8343af5e472961e0363d59b2f112feecae65996a65a9d48",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 7.450580596923828e-09
+    },
+    "D0_embedding": {
+      "checkpoint_sha256": "9bbaedb64f19eb34ac071b133f270e276853ec3eb7e33151557bcebaa8d556fe",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 4.172325134277344e-07
+    },
+    "D0_embedding_va": {
+      "checkpoint_sha256": "087943b647a9ad10db41db78c314a4245153767122b0bcbee875964462cd6574",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 4.76837158203125e-07
+    },
+    "D1U_va_only": {
+      "checkpoint_sha256": "4541c0a0cdff7712364e27f7eccb49c10da832a50cbef3aa233e2177399a71ca",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 2.9802322387695312e-08
+    },
+    "D1U_embedding": {
+      "checkpoint_sha256": "1dc74899f5a97a8b819bdb71c78114b9ca814bc22e67379e5faa0206c35ada38",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 1.7881393432617188e-07
+    },
+    "D1U_embedding_va": {
+      "checkpoint_sha256": "9d6c5176659a5b0ed4b06ad89ef5549da2d6144b60bd0b41984429ff0ae4b12b",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 4.172325134277344e-07
+    },
+    "D1B_va_only": {
+      "checkpoint_sha256": "a1bdedf4f6d76ad243527b2276ccb8afabb38a7c9a475c077f1469978271bfc5",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 2.9802322387695312e-08
+    },
+    "D1B_embedding": {
+      "checkpoint_sha256": "1c8c0a67402a76b8f7445f1a7a77b73acc55fa697ea7c4858823e29dc1119ada",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 1.7881393432617188e-07
+    },
+    "D1B_embedding_va": {
+      "checkpoint_sha256": "1ef19b74b6e8798048b721a299b09181b2de1c4731f4dd65285c4ae008e3f2f0",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 2.682209014892578e-07
+    },
+    "D2_va_only": {
+      "checkpoint_sha256": "74c86e2d05edc390517a9754b39bcc5856881fcccea64d14217253db43bba377",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 1.4901161193847656e-08
+    },
+    "D2_embedding": {
+      "checkpoint_sha256": "aba9f6ccb70aa1db5eb64fe664bf070bc2a6d0c8797e02e66e31def00c0c48f3",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 1.7881393432617188e-07
+    },
+    "D2_embedding_va": {
+      "checkpoint_sha256": "4424c04af476566a2e2d86db43a9259fd23bdbbbf44df528a0e8233a840f5e64",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 1.4901161193847656e-07
+    },
+    "D3_va_only": {
+      "checkpoint_sha256": "ca2a7d6710dcc7c915048e99813ad562e2c9ee5e6d93425f6f93ac0720fa21cc",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 4.470348358154297e-08
+    },
+    "D3_embedding": {
+      "checkpoint_sha256": "6b1a55e77609a08ade1cfe13dbea05cd71ca83270142e9f25aae5b766819b6fc",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 2.980232238769531e-07
+    },
+    "D3_embedding_va": {
+      "checkpoint_sha256": "33ca1c63ccd19c007eee7f28a68f14dd1871c529301c76c55a0502498adb0f29",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 1.7881393432617188e-07
+    },
+    "D4_va_only": {
+      "checkpoint_sha256": "cabb4820d190ec5cb0fdf2908439b6730f764da64ed0bb2143eabd0ac97d4af9",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 1.4901161193847656e-08
+    },
+    "D4_embedding": {
+      "checkpoint_sha256": "6f11a5d9feee3c819de57c5219ea06523f332e6ad8bbd4ba64a54dc7b676dbed",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 1.7881393432617188e-07
+    },
+    "D4_embedding_va": {
+      "checkpoint_sha256": "039290533ff5b0ab9d84898bab51cdd6ca7ed6b367c98bb1f5a47425c4fafea1",
+      "saved_test_predictions_match": true,
+      "max_absolute_probability_difference": 1.4901161193847656e-07
+    }
+  },
+  "manifest_sha256": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+  "n_dev": 6585,
+  "n_test": 6585,
+  "encoder_inference": false,
+  "head_retraining": false
+}

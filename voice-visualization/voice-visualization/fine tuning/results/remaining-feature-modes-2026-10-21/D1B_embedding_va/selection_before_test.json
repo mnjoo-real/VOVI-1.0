@@ -1,0 +1,5 @@
+{
+  "best_epoch": 101,
+  "epochs_run": 121,
+  "dev_balanced_soft_ce": 0.6672922968864441
+}

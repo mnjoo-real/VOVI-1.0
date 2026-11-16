@@ -1,0 +1,1339 @@
+{
+  "version": "milestone_6_5r",
+  "tested_url": "http://127.0.0.1:49776/frontend/alignment.html?review=milestone_6_5r&debug=1",
+  "passed": true,
+  "structural_items_checked": 50,
+  "first_10_automated_browser_checks": "PASS",
+  "category_automated_browser_checks": {
+    "accepted_normal": {
+      "item": 1,
+      "status": "PASS"
+    },
+    "accepted_short": {
+      "item": 9,
+      "status": "PASS"
+    },
+    "accepted_boundary_near": {
+      "item": 17,
+      "status": "PASS"
+    },
+    "rejected_80_150ms": {
+      "item": 23,
+      "status": "PASS"
+    },
+    "partial_word": {
+      "item": 23,
+      "status": "PASS"
+    },
+    "low_posterior": {
+      "item": 24,
+      "status": "PASS"
+    },
+    "unaligned_word": {
+      "item": 27,
+      "status": "PASS"
+    },
+    "rejected_over_150ms": {
+      "item": 31,
+      "status": "PASS"
+    }
+  },
+  "sample_exact_chrome_decode_and_requested_intervals": "PASS",
+  "native_rendered_pcm_source_position": "PASS",
+  "old_version_blocked": "PASS",
+  "new_storage_isolated": "PASS",
+  "initial_completed": 0,
+  "initial_judgments_blank": true,
+  "export_autosave": "PASS",
+  "events": [
+    {
+      "index": 1,
+      "canonical_id": "word_0160_0001",
+      "text": "향후의",
+      "categories": [
+        "accepted_normal"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0160_0001",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0160_0001.wav",
+        "start": 2.2675736943256197e-05,
+        "end": 1.8000226757370115,
+        "absoluteStart": 440.15999999999997,
+        "absoluteEnd": 441.96000000000004,
+        "currentTime": 2.2e-05,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0160_0001.wav"
+      },
+      "word": {
+        "canonical_id": "word_0160_0001",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0160_0001.wav",
+        "start": 0.600022675736966,
+        "end": 1.2000226757369887,
+        "absoluteStart": 440.76,
+        "absoluteEnd": 441.36,
+        "currentTime": 0.600022,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0160_0001.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0160_0001",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0160_0001.wav",
+          "start": 0.7525226757369978,
+          "end": 0.9525226757369865,
+          "absoluteStart": 440.9125,
+          "absoluteEnd": 441.1125,
+          "currentTime": 0.752522,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0160_0001.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0160_0001",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0160_0001.wav",
+          "start": 0.7525226757369978,
+          "end": 0.9525226757369865,
+          "absoluteStart": 440.9125,
+          "absoluteEnd": 441.1125,
+          "currentTime": 0.752522,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0160_0001.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.8604267502619648,
+            "source_position_error_seconds": 0.00011337868482541591,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.834512606389337,
+            "source_position_error_seconds": -0.00013605442175051996,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.9158216461800642,
+            "source_position_error_seconds": 9.070294786395205e-05,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.7946845135623201,
+            "source_position_error_seconds": -0.00013605442175057547,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.935343256323837,
+            "source_position_error_seconds": 9.070294786395205e-05,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 2,
+      "canonical_id": "word_0327_0001",
+      "text": "그",
+      "categories": [
+        "accepted_normal"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0327_0001",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0327_0001.wav",
+        "start": 2.2675737000099616e-05,
+        "end": 1.3600226757370137,
+        "absoluteStart": 725.22,
+        "absoluteEnd": 726.58,
+        "currentTime": 0.098707,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0327_0001.wav"
+      },
+      "word": {
+        "canonical_id": "word_0327_0001",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0327_0001.wav",
+        "start": 0.6000226757370228,
+        "end": 0.760022675736991,
+        "absoluteStart": 725.82,
+        "absoluteEnd": 725.98,
+        "currentTime": 0.698707,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0327_0001.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0327_0001",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0327_0001.wav",
+          "start": 0.7125226757369774,
+          "end": 0.752522675736941,
+          "absoluteStart": 725.9325,
+          "absoluteEnd": 725.9725,
+          "currentTime": 0.712522,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0327_0001.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0327_0001",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0327_0001.wav",
+          "start": 0.7125226757369774,
+          "end": 0.752522675736941,
+          "absoluteStart": 725.9325,
+          "absoluteEnd": 725.9725,
+          "currentTime": 0.71946,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0327_0001.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.8665373533459961,
+            "source_position_error_seconds": -0.008503401360582863,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.9932733081730738,
+            "source_position_error_seconds": -0.008752834467158854,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.8702610379948896,
+            "source_position_error_seconds": -0.008526077097544382,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.9954454447884082,
+            "source_position_error_seconds": -0.008752834467158799,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.9393282932301832,
+            "source_position_error_seconds": -0.008526077097544271,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 3,
+      "canonical_id": "word_0338_0005",
+      "text": "모습",
+      "categories": [
+        "accepted_normal"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0338_0005",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0338_0005.wav",
+        "start": 2.267573688641278e-05,
+        "end": 1.4200226757369592,
+        "absoluteStart": 741.1999999999999,
+        "absoluteEnd": 742.62,
+        "currentTime": 0.097057,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0338_0005.wav"
+      },
+      "word": {
+        "canonical_id": "word_0338_0005",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0338_0005.wav",
+        "start": 0.6000226757369092,
+        "end": 0.8200226757369364,
+        "absoluteStart": 741.8,
+        "absoluteEnd": 742.02,
+        "currentTime": 0.701609,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0338_0005.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0338_0005",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0338_0005.wav",
+          "start": 0.6125226757369546,
+          "end": 0.752522675736941,
+          "absoluteStart": 741.8125,
+          "absoluteEnd": 741.9525,
+          "currentTime": 0.714109,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0338_0005.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0338_0005",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0338_0005.wav",
+          "start": 0.6125226757369546,
+          "end": 0.752522675736941,
+          "absoluteStart": 741.8125,
+          "absoluteEnd": 741.9525,
+          "currentTime": 0.722817,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0338_0005.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.9768481678355143,
+            "source_position_error_seconds": -0.04342403628110414,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.9363815008064224,
+            "source_position_error_seconds": -0.043673469387680075,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.9735578231832588,
+            "source_position_error_seconds": -0.0434467120180656,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.9609471045774916,
+            "source_position_error_seconds": -0.04367346938768013,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.9820611685807171,
+            "source_position_error_seconds": -0.0434467120180656,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 4,
+      "canonical_id": "word_0308_0002",
+      "text": "이루고",
+      "categories": [
+        "accepted_normal"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0308_0002",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0308_0002.wav",
+        "start": 2.267573688641278e-05,
+        "end": 1.6400226757369865,
+        "absoluteStart": 688.9599999999999,
+        "absoluteEnd": 690.6,
+        "currentTime": 0.089999,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0308_0002.wav"
+      },
+      "word": {
+        "canonical_id": "word_0308_0002",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0308_0002.wav",
+        "start": 0.6000226757369092,
+        "end": 1.0400226757369637,
+        "absoluteStart": 689.56,
+        "absoluteEnd": 690,
+        "currentTime": 0.700983,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0308_0002.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0308_0002",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0308_0002.wav",
+          "start": 0.7925226757370183,
+          "end": 0.9125226757369092,
+          "absoluteStart": 689.7525,
+          "absoluteEnd": 689.8725,
+          "currentTime": 0.891207,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0308_0002.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0308_0002",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0308_0002.wav",
+          "start": 0.7925226757370183,
+          "end": 0.9125226757369092,
+          "absoluteStart": 689.7525,
+          "absoluteEnd": 689.8725,
+          "currentTime": 0.897977,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0308_0002.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.9902615962093555,
+            "source_position_error_seconds": -0.03480725623575265,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.8237293383439399,
+            "source_position_error_seconds": -0.034603174603099585,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.9999837925355611,
+            "source_position_error_seconds": -0.03482993197271411,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.6440277894123341,
+            "source_position_error_seconds": -0.034603174603099585,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.9991868088898209,
+            "source_position_error_seconds": -0.03482993197271411,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 5,
+      "canonical_id": "word_0014_0001",
+      "text": "인정도",
+      "categories": [
+        "accepted_normal"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0014_0001",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0014_0001.wav",
+        "start": 2.2675736957467052e-05,
+        "end": 2.140022675736944,
+        "absoluteStart": 66.78,
+        "absoluteEnd": 68.91999999999999,
+        "currentTime": 0.098707,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0014_0001.wav"
+      },
+      "word": {
+        "canonical_id": "word_0014_0001",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0014_0001.wav",
+        "start": 0.6000226757369518,
+        "end": 1.5400226757369495,
+        "absoluteStart": 67.38,
+        "absoluteEnd": 68.32,
+        "currentTime": 0.698707,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0014_0001.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0014_0001",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0014_0001.wav",
+          "start": 1.172522675736957,
+          "end": 1.3125226757369575,
+          "absoluteStart": 67.9525,
+          "absoluteEnd": 68.0925,
+          "currentTime": 1.280347,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0014_0001.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0014_0001",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0014_0001.wav",
+          "start": 1.172522675736957,
+          "end": 1.3125226757369575,
+          "absoluteStart": 67.9525,
+          "absoluteEnd": 68.0925,
+          "currentTime": 1.271207,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0014_0001.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.9825991021843187,
+            "source_position_error_seconds": -0.01167800453514345,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.926636719780945,
+            "source_position_error_seconds": -0.011473922902490385,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.967360724550635,
+            "source_position_error_seconds": -0.011700680272104913,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.9454510665818945,
+            "source_position_error_seconds": -0.011473922902490385,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.9666333481703839,
+            "source_position_error_seconds": -0.011700680272104913,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 6,
+      "canonical_id": "word_0027_0007",
+      "text": "갖다",
+      "categories": [
+        "accepted_normal"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0027_0007",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0007.wav",
+        "start": 2.2675736971677907e-05,
+        "end": 1.7000226757369603,
+        "absoluteStart": 112.62,
+        "absoluteEnd": 114.32,
+        "currentTime": 0.098707,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0007.wav"
+      },
+      "word": {
+        "canonical_id": "word_0027_0007",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0007.wav",
+        "start": 0.600022675736966,
+        "end": 1.100022675736966,
+        "absoluteStart": 113.22,
+        "absoluteEnd": 113.72,
+        "currentTime": 0.707923,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0007.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0027_0007",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0007.wav",
+          "start": 0.7525226757369694,
+          "end": 1.0125226757369603,
+          "absoluteStart": 113.3725,
+          "absoluteEnd": 113.6325,
+          "currentTime": 0.851207,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0007.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0027_0007",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0007.wav",
+          "start": 0.7525226757369694,
+          "end": 1.0125226757369603,
+          "absoluteStart": 113.3725,
+          "absoluteEnd": 113.6325,
+          "currentTime": 0.851207,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0007.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.9645207577321763,
+            "source_position_error_seconds": -0.01167800453515766,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.944158028557626,
+            "source_position_error_seconds": -0.011473922902504596,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.9771642707932472,
+            "source_position_error_seconds": -0.011700680272119124,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.8328636298465719,
+            "source_position_error_seconds": -0.011473922902504596,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.9260321806657741,
+            "source_position_error_seconds": -0.011700680272119124,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 7,
+      "canonical_id": "word_0027_0004",
+      "text": "결과문을",
+      "categories": [
+        "accepted_normal"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0027_0004",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0004.wav",
+        "start": 2.2675736957467052e-05,
+        "end": 1.9400226757369552,
+        "absoluteStart": 110.72,
+        "absoluteEnd": 112.66,
+        "currentTime": 0.101609,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0004.wav"
+      },
+      "word": {
+        "canonical_id": "word_0027_0004",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0004.wav",
+        "start": 0.6000226757369518,
+        "end": 1.3400226757369609,
+        "absoluteStart": 111.32,
+        "absoluteEnd": 112.06,
+        "currentTime": 0.707589,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0004.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0027_0004",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0004.wav",
+          "start": 0.7925226757369614,
+          "end": 0.9725226757369541,
+          "absoluteStart": 111.5125,
+          "absoluteEnd": 111.6925,
+          "currentTime": 0.891207,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0004.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0027_0004",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0004.wav",
+          "start": 0.7925226757369614,
+          "end": 0.9725226757369541,
+          "absoluteStart": 111.5125,
+          "absoluteEnd": 111.6925,
+          "currentTime": 0.801499,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0027_0004.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.8946804897052656,
+            "source_position_error_seconds": -0.03208616780044954,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.9785655938201075,
+            "source_position_error_seconds": -0.031882086167796475,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.9176619450997963,
+            "source_position_error_seconds": -0.02848072562357884,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.9803061112005859,
+            "source_position_error_seconds": -0.03188208616779653,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.6760963227650265,
+            "source_position_error_seconds": -0.03210884353741095,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 8,
+      "canonical_id": "word_0456_0006",
+      "text": "게",
+      "categories": [
+        "accepted_normal"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0456_0006",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0456_0006.wav",
+        "start": 2.2675737000099616e-05,
+        "end": 1.4800226757370183,
+        "absoluteStart": 950.47,
+        "absoluteEnd": 951.95,
+        "currentTime": 0.10828,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0456_0006.wav"
+      },
+      "word": {
+        "canonical_id": "word_0456_0006",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0456_0006.wav",
+        "start": 0.6000226757370228,
+        "end": 0.8800226757369956,
+        "absoluteStart": 951.07,
+        "absoluteEnd": 951.35,
+        "currentTime": 0.698707,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0456_0006.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0456_0006",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0456_0006.wav",
+          "start": 0.8325226757368682,
+          "end": 0.8725226757369455,
+          "absoluteStart": 951.3024999999999,
+          "absoluteEnd": 951.3425,
+          "currentTime": 0.873157,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0456_0006.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0456_0006",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0456_0006.wav",
+          "start": 0.8325226757368682,
+          "end": 0.8725226757369455,
+          "absoluteStart": 951.3024999999999,
+          "absoluteEnd": 951.3425,
+          "currentTime": 0.881864,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0456_0006.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.8108649011191198,
+            "source_position_error_seconds": -0.0375283446712405,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.8257230536001774,
+            "source_position_error_seconds": -0.03505668934244227,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.9999952170515751,
+            "source_position_error_seconds": -0.0348299319728278,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.8907946854865977,
+            "source_position_error_seconds": -0.04231292517010665,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.9988506318619532,
+            "source_position_error_seconds": -0.0348299319728278,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 9,
+      "canonical_id": "word_0122_0004",
+      "text": "취업을",
+      "categories": [
+        "accepted_short"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0122_0004",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0122_0004.wav",
+        "start": 2.2675736943256197e-05,
+        "end": 2.3000226757370115,
+        "absoluteStart": 355.84,
+        "absoluteEnd": 358.14000000000004,
+        "currentTime": 0.107672,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0122_0004.wav"
+      },
+      "word": {
+        "canonical_id": "word_0122_0004",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0122_0004.wav",
+        "start": 0.600022675736966,
+        "end": 1.7000226757369887,
+        "absoluteStart": 356.44,
+        "absoluteEnd": 357.54,
+        "currentTime": 0.701609,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0122_0004.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0122_0004",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0122_0004.wav",
+          "start": 1.3125226757369433,
+          "end": 1.4325226757369478,
+          "absoluteStart": 357.1525,
+          "absoluteEnd": 357.2725,
+          "currentTime": 1.414109,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0122_0004.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0122_0004",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0122_0004.wav",
+          "start": 1.3125226757369433,
+          "end": 1.4325226757369478,
+          "absoluteStart": 357.1525,
+          "absoluteEnd": 357.2725,
+          "currentTime": 1.414036,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0122_0004.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.7738398594283484,
+            "source_position_error_seconds": -0.00850340136052602,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.9879123575982898,
+            "source_position_error_seconds": -0.00875283446710201,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.9373379671131904,
+            "source_position_error_seconds": -0.008526077097487539,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.993751521457111,
+            "source_position_error_seconds": -0.008752834467101955,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.9244276867213805,
+            "source_position_error_seconds": -0.008526077097487428,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 10,
+      "canonical_id": "word_0442_0002",
+      "text": "하는",
+      "categories": [
+        "accepted_short"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0442_0002",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0442_0002.wav",
+        "start": 2.2675737000099616e-05,
+        "end": 1.4200226757370729,
+        "absoluteStart": 921.87,
+        "absoluteEnd": 923.2900000000001,
+        "currentTime": 0.098161,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0442_0002.wav"
+      },
+      "word": {
+        "canonical_id": "word_0442_0002",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0442_0002.wav",
+        "start": 0.6000226757370228,
+        "end": 0.8200226757370501,
+        "absoluteStart": 922.47,
+        "absoluteEnd": 922.69,
+        "currentTime": 0.701609,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0442_0002.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0442_0002",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0442_0002.wav",
+          "start": 0.6125226757369546,
+          "end": 0.7325226757369592,
+          "absoluteStart": 922.4825,
+          "absoluteEnd": 922.6025,
+          "currentTime": 0.713668,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0442_0002.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0442_0002",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0442_0002.wav",
+          "start": 0.6125226757369546,
+          "end": 0.7325226757369592,
+          "absoluteStart": 922.4825,
+          "absoluteEnd": 922.6025,
+          "currentTime": 0.612522,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0442_0002.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.7458375108108029,
+            "source_position_error_seconds": -0.05204081632656926,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.9861971888359251,
+            "source_position_error_seconds": -0.05229024943314525,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.920991429498321,
+            "source_position_error_seconds": -0.05206349206353078,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.9918362384640107,
+            "source_position_error_seconds": -0.0522902494331452,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.9523344501312406,
+            "source_position_error_seconds": -0.05795918367350805,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 17,
+      "canonical_id": "word_0270_0001",
+      "text": "바로",
+      "categories": [
+        "accepted_boundary_near"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0270_0001",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0270_0001.wav",
+        "start": 2.2675737000099616e-05,
+        "end": 1.892522675737041,
+        "absoluteStart": 619.52,
+        "absoluteEnd": 621.4125,
+        "currentTime": 0.101609,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0270_0001.wav"
+      },
+      "word": {
+        "canonical_id": "word_0270_0001",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0270_0001.wav",
+        "start": 0.6000226757370228,
+        "end": 1.2200226757370274,
+        "absoluteStart": 620.12,
+        "absoluteEnd": 620.74,
+        "currentTime": 0.701609,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0270_0001.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0270_0001",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0270_0001.wav",
+          "start": 1.0525226757370092,
+          "end": 1.212522675737091,
+          "absoluteStart": 620.5725,
+          "absoluteEnd": 620.7325000000001,
+          "currentTime": 1.151207,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0270_0001.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0270_0001",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0270_0001.wav",
+          "start": 1.0525226757370092,
+          "end": 1.212522675737091,
+          "absoluteStart": 620.5725,
+          "absoluteEnd": 620.7325000000001,
+          "currentTime": 1.151207,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0270_0001.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.9092337764515487,
+            "source_position_error_seconds": -0.007142857142895809,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.991368341791164,
+            "source_position_error_seconds": -0.002857142857181527,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.8678493582599761,
+            "source_position_error_seconds": -0.0030839002267960547,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.9928939375714302,
+            "source_position_error_seconds": -0.002857142857181527,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.730718443247457,
+            "source_position_error_seconds": -0.0030839002267960547,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 23,
+      "canonical_id": "word_0015_0007",
+      "text": "거예요",
+      "categories": [
+        "rejected_80_150ms",
+        "partial_word"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0015_0007",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0015_0007.wav",
+        "start": 0,
+        "end": 1.4924999999999926,
+        "absoluteStart": 71.9,
+        "absoluteEnd": 73.3925,
+        "currentTime": 0.098561,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0015_0007.wav"
+      },
+      "word": {
+        "canonical_id": "word_0015_0007",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0015_0007.wav",
+        "start": 0.5999999999999943,
+        "end": 0.7599999999999909,
+        "absoluteStart": 72.5,
+        "absoluteEnd": 72.66,
+        "currentTime": 0.701586,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0015_0007.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0015_0007",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0015_0007.wav",
+          "start": 0.7524999999999977,
+          "end": 0.8725000000000023,
+          "absoluteStart": 72.6525,
+          "absoluteEnd": 72.77250000000001,
+          "currentTime": 0.854086,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0015_0007.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0015_0007",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0015_0007.wav",
+          "start": 0.6724999999999994,
+          "end": 0.7524999999999977,
+          "absoluteStart": 72.5725,
+          "absoluteEnd": 72.6525,
+          "currentTime": 0.762476,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0015_0007.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.9431767473888579,
+            "source_position_error_seconds": -0.03206349206349207,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.9717909222669721,
+            "source_position_error_seconds": -0.03185941043083901,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.8640868231540317,
+            "source_position_error_seconds": -0.03798185941043086,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.9820683086406851,
+            "source_position_error_seconds": -0.031859410430839064,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.9138193284102946,
+            "source_position_error_seconds": -0.03208616780045348,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 24,
+      "canonical_id": "word_0047_0003",
+      "text": "100원입니다",
+      "categories": [
+        "rejected_80_150ms",
+        "low_posterior",
+        "partial_word"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0047_0003",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0047_0003.wav",
+        "start": 2.2675736971677907e-05,
+        "end": 2.3725226757369455,
+        "absoluteStart": 163.46,
+        "absoluteEnd": 165.83249999999998,
+        "currentTime": 0.098707,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0047_0003.wav"
+      },
+      "word": {
+        "canonical_id": "word_0047_0003",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0047_0003.wav",
+        "start": 0.600022675736966,
+        "end": 1.640022675736958,
+        "absoluteStart": 164.06,
+        "absoluteEnd": 165.1,
+        "currentTime": 0.707809,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0047_0003.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0047_0003",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0047_0003.wav",
+          "start": 1.2525226757369694,
+          "end": 1.3525226757369637,
+          "absoluteStart": 164.7125,
+          "absoluteEnd": 164.8125,
+          "currentTime": 1.351207,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0047_0003.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0047_0003",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0047_0003.wav",
+          "start": 1.3525226757369637,
+          "end": 1.452522675736958,
+          "absoluteStart": 164.8125,
+          "absoluteEnd": 164.9125,
+          "currentTime": 1.454109,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0047_0003.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.9970850213714029,
+            "source_position_error_seconds": -0.03480725623583791,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.7298145234009827,
+            "source_position_error_seconds": -0.03913832199547507,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.9997378708913897,
+            "source_position_error_seconds": -0.03482993197279938,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.9215143858453436,
+            "source_position_error_seconds": -0.03460317460318485,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.9974508999301087,
+            "source_position_error_seconds": -0.03482993197279938,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 27,
+      "canonical_id": "word_0126_0001",
+      "text": "제가",
+      "categories": [
+        "rejected_80_150ms",
+        "unaligned_word"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0126_0001",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0126_0001.wav",
+        "start": 5.668934193181485e-06,
+        "end": 1.607505668934266,
+        "absoluteStart": 365.6525,
+        "absoluteEnd": 367.26000000000005,
+        "currentTime": 0.101592,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0126_0001.wav"
+      },
+      "word": {
+        "canonical_id": "word_0126_0001",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0126_0001.wav",
+        "start": 0.7475056689341955,
+        "end": 1.0075056689342432,
+        "absoluteStart": 366.4,
+        "absoluteEnd": 366.66,
+        "currentTime": 0.84619,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0126_0001.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0126_0001",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0126_0001.wav",
+          "start": 0.6000056689342159,
+          "end": 0.6600056689342182,
+          "absoluteStart": 366.2525,
+          "absoluteEnd": 366.3125,
+          "currentTime": 0.669665,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0126_0001.wav"
+        }
+      ],
+      "accepted": [],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.9318177690251211,
+            "source_position_error_seconds": -0.01755668934235649,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.9673138697995457,
+            "source_position_error_seconds": -0.01735260770970337,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.9329642597606522,
+            "source_position_error_seconds": -0.0175793650793179,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.9662579408874984,
+            "source_position_error_seconds": -0.01735260770970337,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.7838839565130423,
+            "source_position_error_seconds": -0.0175793650793179,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    },
+    {
+      "index": 31,
+      "canonical_id": "word_0207_0001",
+      "text": "가장",
+      "categories": [
+        "accepted_boundary_near",
+        "rejected_over_150ms",
+        "partial_word"
+      ],
+      "chrome_decoded_source_samples": "PASS",
+      "context": {
+        "canonical_id": "word_0207_0001",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0207_0001.wav",
+        "start": 2.267573688641278e-05,
+        "end": 2.1325226757369364,
+        "absoluteStart": 517.28,
+        "absoluteEnd": 519.4125,
+        "currentTime": 0.101609,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0207_0001.wav"
+      },
+      "word": {
+        "canonical_id": "word_0207_0001",
+        "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0207_0001.wav",
+        "start": 0.6000226757369092,
+        "end": 1.3800226757368819,
+        "absoluteStart": 517.88,
+        "absoluteEnd": 518.66,
+        "currentTime": 0.697212,
+        "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0207_0001.wav"
+      },
+      "candidate": [
+        {
+          "canonical_id": "word_0207_0001",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0207_0001.wav",
+          "start": 1.4525226757369865,
+          "end": 1.5325226757369137,
+          "absoluteStart": 518.7325000000001,
+          "absoluteEnd": 518.8125,
+          "currentTime": 1.452522,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0207_0001.wav"
+        }
+      ],
+      "accepted": [
+        {
+          "canonical_id": "word_0207_0001",
+          "audio_source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0207_0001.wav",
+          "start": 1.3125226757368864,
+          "end": 1.4525226757369865,
+          "absoluteStart": 518.5925,
+          "absoluteEnd": 518.7325000000001,
+          "currentTime": 1.414109,
+          "source": "http://127.0.0.1:49776/data/validation/milestone_6_5r_clips/word_0207_0001.wav"
+        }
+      ],
+      "manual_listening": "NOT PERFORMED",
+      "native_context_pcm": {
+        "status": "PASS",
+        "probes": [
+          {
+            "normalized_correlation": 0.8929391816297357,
+            "source_position_error_seconds": -0.017573696145049722,
+            "probe_offset_seconds": 0.34997732426303857
+          },
+          {
+            "normalized_correlation": 0.8381724499209988,
+            "source_position_error_seconds": -0.010566893423961277,
+            "probe_offset_seconds": 0.45
+          },
+          {
+            "normalized_correlation": 0.9498164734271152,
+            "source_position_error_seconds": -0.014421768707407967,
+            "probe_offset_seconds": 0.55
+          },
+          {
+            "normalized_correlation": 0.8535383546032992,
+            "source_position_error_seconds": -0.014648526077022495,
+            "probe_offset_seconds": 0.65
+          },
+          {
+            "normalized_correlation": 0.9821875615673261,
+            "source_position_error_seconds": -0.014421768707407967,
+            "probe_offset_seconds": 0.75
+          }
+        ],
+        "capture_latency_allowance_seconds": 0.3,
+        "note": "ScriptProcessor capture latency allowance only; production alignment tolerance remains 80 ms."
+      }
+    }
+  ],
+  "first_10_manual_listening": "PENDING",
+  "category_manual_listening": "PENDING",
+  "human_annotations_written": false,
+  "interpretation": "Automated source/sample and seek checks only. Does not prove that canonical transcript words are audible."
+}

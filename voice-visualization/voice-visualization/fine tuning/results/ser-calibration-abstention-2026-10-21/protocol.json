@@ -1,0 +1,42 @@
+{
+  "method": "Scalar positive temperature scaling, soft-label NLL, unweighted natural calibration frequency.",
+  "bounds": {
+    "min_temperature": 0.049787068367863944,
+    "max_temperature": 20.085536923187668
+  },
+  "n_calibration": 3285,
+  "n_policy_dev": 3300,
+  "n_test": 6585,
+  "split": "Original dev stratified by year and original stratum label, deterministic SHA order halves.",
+  "fixed_policy": {
+    "confidence": 0.65,
+    "margin": 0.15,
+    "force_abstain": false
+  },
+  "tuned_policy": {
+    "target_dev_hard_accuracy": 0.8,
+    "min_dev_hard_accepted": 100,
+    "confidence_grid": "0.20..0.95 step0.05",
+    "margin_grid": "0.00..0.50 step0.05",
+    "selection": "Maximize all-recording policy-dev coverage; ties: higher majority accuracy, lower thresholds; no feasible choice => hold all."
+  },
+  "ece_bins": 15,
+  "labels": [
+    "happiness",
+    "angry",
+    "disgust",
+    "fear",
+    "neutral",
+    "sadness",
+    "surprise"
+  ],
+  "limitations": [
+    "Original dev was already used for checkpoint selection: calibration subset is not fresh independent validation.",
+    "Test previously inspected in earlier experiments; results remain exploratory.",
+    "Soft calibration models a randomly selected rater label, not majority-label correctness; report both soft and hard ECE.",
+    "80% dev accuracy is an engineering comparison target, not a test guarantee or statistical risk bound.",
+    "Temperature preserves argmax: unrestricted WA/UA/F1 and confusion matrices remain unchanged.",
+    "All 18 heads stay frozen; no production provider or threshold setting is updated.",
+    "Audio gating and final emoji suitability are not evaluated; display means emotion-head eligibility only."
+  ]
+}

@@ -1,0 +1,1208 @@
+{
+  "version": "milestone_6_5r",
+  "status": "PASS",
+  "checked": 50,
+  "sample_exact_audio_check": true,
+  "events": [
+    {
+      "canonical_id": "word_0160_0001",
+      "text": "향후의",
+      "word_abs": [
+        440.76,
+        441.36
+      ],
+      "word_local": [
+        0.600022675736966,
+        1.2000226757369887
+      ],
+      "context_abs": [
+        440.15999999999997,
+        441.96000000000004
+      ],
+      "context_local": [
+        2.2675736943256197e-05,
+        1.8000226757370115
+      ],
+      "clip_source_origin_abs": 440.159977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0160_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0327_0001",
+      "text": "그",
+      "word_abs": [
+        725.82,
+        725.98
+      ],
+      "word_local": [
+        0.6000226757370228,
+        0.760022675736991
+      ],
+      "context_abs": [
+        725.22,
+        726.58
+      ],
+      "context_local": [
+        2.2675737000099616e-05,
+        1.3600226757370137
+      ],
+      "clip_source_origin_abs": 725.219977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0327_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0338_0005",
+      "text": "모습",
+      "word_abs": [
+        741.8,
+        742.02
+      ],
+      "word_local": [
+        0.6000226757369092,
+        0.8200226757369364
+      ],
+      "context_abs": [
+        741.1999999999999,
+        742.62
+      ],
+      "context_local": [
+        2.267573688641278e-05,
+        1.4200226757369592
+      ],
+      "clip_source_origin_abs": 741.199977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0338_0005.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0308_0002",
+      "text": "이루고",
+      "word_abs": [
+        689.56,
+        690.0
+      ],
+      "word_local": [
+        0.6000226757369092,
+        1.0400226757369637
+      ],
+      "context_abs": [
+        688.9599999999999,
+        690.6
+      ],
+      "context_local": [
+        2.267573688641278e-05,
+        1.6400226757369865
+      ],
+      "clip_source_origin_abs": 688.959977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0308_0002.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0014_0001",
+      "text": "인정도",
+      "word_abs": [
+        67.38,
+        68.32
+      ],
+      "word_local": [
+        0.6000226757369518,
+        1.5400226757369495
+      ],
+      "context_abs": [
+        66.78,
+        68.91999999999999
+      ],
+      "context_local": [
+        2.2675736957467052e-05,
+        2.140022675736944
+      ],
+      "clip_source_origin_abs": 66.77997732426304,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0014_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0027_0007",
+      "text": "갖다",
+      "word_abs": [
+        113.22,
+        113.72
+      ],
+      "word_local": [
+        0.600022675736966,
+        1.100022675736966
+      ],
+      "context_abs": [
+        112.62,
+        114.32
+      ],
+      "context_local": [
+        2.2675736971677907e-05,
+        1.7000226757369603
+      ],
+      "clip_source_origin_abs": 112.61997732426303,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0027_0007.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0027_0004",
+      "text": "결과문을",
+      "word_abs": [
+        111.32,
+        112.06
+      ],
+      "word_local": [
+        0.6000226757369518,
+        1.3400226757369609
+      ],
+      "context_abs": [
+        110.72,
+        112.66
+      ],
+      "context_local": [
+        2.2675736957467052e-05,
+        1.9400226757369552
+      ],
+      "clip_source_origin_abs": 110.71997732426304,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0027_0004.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0456_0006",
+      "text": "게",
+      "word_abs": [
+        951.07,
+        951.35
+      ],
+      "word_local": [
+        0.6000226757370228,
+        0.8800226757369956
+      ],
+      "context_abs": [
+        950.47,
+        951.95
+      ],
+      "context_local": [
+        2.2675737000099616e-05,
+        1.4800226757370183
+      ],
+      "clip_source_origin_abs": 950.469977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0456_0006.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0122_0004",
+      "text": "취업을",
+      "word_abs": [
+        356.44,
+        357.54
+      ],
+      "word_local": [
+        0.600022675736966,
+        1.7000226757369887
+      ],
+      "context_abs": [
+        355.84,
+        358.14000000000004
+      ],
+      "context_local": [
+        2.2675736943256197e-05,
+        2.3000226757370115
+      ],
+      "clip_source_origin_abs": 355.83997732426303,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0122_0004.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0442_0002",
+      "text": "하는",
+      "word_abs": [
+        922.47,
+        922.69
+      ],
+      "word_local": [
+        0.6000226757370228,
+        0.8200226757370501
+      ],
+      "context_abs": [
+        921.87,
+        923.2900000000001
+      ],
+      "context_local": [
+        2.2675737000099616e-05,
+        1.4200226757370729
+      ],
+      "clip_source_origin_abs": 921.869977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0442_0002.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0280_0003",
+      "text": "받았고",
+      "word_abs": [
+        636.04,
+        636.56
+      ],
+      "word_local": [
+        0.6000226757369092,
+        1.120022675736891
+      ],
+      "context_abs": [
+        635.4399999999999,
+        637.16
+      ],
+      "context_local": [
+        2.267573688641278e-05,
+        1.7200226757369137
+      ],
+      "clip_source_origin_abs": 635.439977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0280_0003.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0277_0003",
+      "text": "해서",
+      "word_abs": [
+        632.44,
+        632.76
+      ],
+      "word_local": [
+        0.6000226757370228,
+        0.9200226757369592
+      ],
+      "context_abs": [
+        631.84,
+        633.36
+      ],
+      "context_local": [
+        2.2675737000099616e-05,
+        1.520022675736982
+      ],
+      "clip_source_origin_abs": 631.839977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0277_0003.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0160_0002",
+      "text": "부장",
+      "word_abs": [
+        441.36,
+        441.7
+      ],
+      "word_local": [
+        0.600022675736966,
+        0.940022675736941
+      ],
+      "context_abs": [
+        440.76,
+        442.3
+      ],
+      "context_local": [
+        2.2675736943256197e-05,
+        1.5400226757369637
+      ],
+      "clip_source_origin_abs": 440.75997732426305,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0160_0002.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0319_0001",
+      "text": "세계적으로",
+      "word_abs": [
+        708.88,
+        710.2
+      ],
+      "word_local": [
+        0.6000226757369092,
+        1.9200226757369592
+      ],
+      "context_abs": [
+        708.28,
+        710.8125
+      ],
+      "context_local": [
+        2.267573688641278e-05,
+        2.5325226757369137
+      ],
+      "clip_source_origin_abs": 708.2799773242631,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0319_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0222_0003",
+      "text": "전",
+      "word_abs": [
+        540.92,
+        541.16
+      ],
+      "word_local": [
+        0.6000226757369092,
+        0.8400226757369182
+      ],
+      "context_abs": [
+        540.3199999999999,
+        541.76
+      ],
+      "context_local": [
+        2.267573688641278e-05,
+        1.440022675736941
+      ],
+      "clip_source_origin_abs": 540.319977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0222_0003.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0037_0005",
+      "text": "생활은",
+      "word_abs": [
+        140.82,
+        141.38
+      ],
+      "word_local": [
+        0.600022675736966,
+        1.1600226757369683
+      ],
+      "context_abs": [
+        140.22,
+        141.98
+      ],
+      "context_local": [
+        2.2675736971677907e-05,
+        1.7600226757369626
+      ],
+      "clip_source_origin_abs": 140.21997732426303,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0037_0005.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0270_0001",
+      "text": "바로",
+      "word_abs": [
+        620.12,
+        620.74
+      ],
+      "word_local": [
+        0.6000226757370228,
+        1.2200226757370274
+      ],
+      "context_abs": [
+        619.52,
+        621.4125
+      ],
+      "context_local": [
+        2.2675737000099616e-05,
+        1.892522675737041
+      ],
+      "clip_source_origin_abs": 619.519977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0270_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0002_0001",
+      "text": "이종서",
+      "word_abs": [
+        18.22,
+        18.56
+      ],
+      "word_local": [
+        0.6000226757369589,
+        0.9400226757369587
+      ],
+      "context_abs": [
+        17.619999999999997,
+        19.2325
+      ],
+      "context_local": [
+        2.2675736957467052e-05,
+        1.6125226757369617
+      ],
+      "clip_source_origin_abs": 17.61997732426304,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0002_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0070_0001",
+      "text": "그러면",
+      "word_abs": [
+        216.02,
+        216.88
+      ],
+      "word_local": [
+        0.600022675736966,
+        1.4600226757369512
+      ],
+      "context_abs": [
+        215.42000000000002,
+        217.5525
+      ],
+      "context_local": [
+        2.2675736971677907e-05,
+        2.132522675736965
+      ],
+      "clip_source_origin_abs": 215.41997732426304,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0070_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0147_0002",
+      "text": "되는",
+      "word_abs": [
+        413.12,
+        413.34
+      ],
+      "word_local": [
+        0.600022675736966,
+        0.8200226757369364
+      ],
+      "context_abs": [
+        412.52,
+        414.01250000000005
+      ],
+      "context_local": [
+        2.2675736943256197e-05,
+        1.492522675737007
+      ],
+      "clip_source_origin_abs": 412.51997732426304,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0147_0002.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0007_0006",
+      "text": "여러분한테",
+      "word_abs": [
+        40.56,
+        41.12
+      ],
+      "word_local": [
+        0.600022675736966,
+        1.1600226757369612
+      ],
+      "context_abs": [
+        39.96,
+        41.7925
+      ],
+      "context_local": [
+        2.267573696457248e-05,
+        1.8325226757369606
+      ],
+      "clip_source_origin_abs": 39.959977324263036,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0007_0006.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0441_0003",
+      "text": "어떻게",
+      "word_abs": [
+        920.89,
+        921.09
+      ],
+      "word_local": [
+        0.6000226757369092,
+        0.8000226757369546
+      ],
+      "context_abs": [
+        920.29,
+        921.7625
+      ],
+      "context_local": [
+        2.267573688641278e-05,
+        1.4725226757369683
+      ],
+      "clip_source_origin_abs": 920.2899773242631,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0441_0003.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0015_0007",
+      "text": "거예요",
+      "word_abs": [
+        72.5,
+        72.66
+      ],
+      "word_local": [
+        0.5999999999999943,
+        0.7599999999999909
+      ],
+      "context_abs": [
+        71.9,
+        73.3925
+      ],
+      "context_local": [
+        0.0,
+        1.4924999999999926
+      ],
+      "clip_source_origin_abs": 71.9,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0015_0007.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0047_0003",
+      "text": "100원입니다",
+      "word_abs": [
+        164.06,
+        165.1
+      ],
+      "word_local": [
+        0.600022675736966,
+        1.640022675736958
+      ],
+      "context_abs": [
+        163.46,
+        165.83249999999998
+      ],
+      "context_local": [
+        2.2675736971677907e-05,
+        2.3725226757369455
+      ],
+      "clip_source_origin_abs": 163.45997732426304,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0047_0003.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0424_0002",
+      "text": "먹고",
+      "word_abs": [
+        886.11,
+        886.29
+      ],
+      "word_local": [
+        0.6000226757370228,
+        0.7800226757369728
+      ],
+      "context_abs": [
+        885.51,
+        887.0225
+      ],
+      "context_local": [
+        2.2675737000099616e-05,
+        1.5125226757370456
+      ],
+      "clip_source_origin_abs": 885.509977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0424_0002.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0434_0005",
+      "text": "걸어나갑니다",
+      "word_abs": [
+        906.63,
+        907.55
+      ],
+      "word_local": [
+        0.6000226757369092,
+        1.5200226757368682
+      ],
+      "context_abs": [
+        906.03,
+        908.2825
+      ],
+      "context_local": [
+        2.267573688641278e-05,
+        2.252522675736941
+      ],
+      "clip_source_origin_abs": 906.0299773242631,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0434_0005.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0126_0001",
+      "text": "제가",
+      "word_abs": [
+        366.4,
+        366.66
+      ],
+      "word_local": [
+        0.7475056689341955,
+        1.0075056689342432
+      ],
+      "context_abs": [
+        365.6525,
+        367.26000000000005
+      ],
+      "context_local": [
+        5.668934193181485e-06,
+        1.607505668934266
+      ],
+      "clip_source_origin_abs": 365.6524943310658,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0126_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0115_0001",
+      "text": "또 창업을 한 사람들을 많이 만나봤습니다",
+      "word_abs": [
+        336.22,
+        339.18
+      ],
+      "word_local": [
+        0.600022675736966,
+        3.5600226757369455
+      ],
+      "context_abs": [
+        335.62,
+        339.9125
+      ],
+      "context_local": [
+        2.2675736943256197e-05,
+        4.2925226757369614
+      ],
+      "clip_source_origin_abs": 335.61997732426306,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0115_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0091_0007",
+      "text": "계십니다",
+      "word_abs": [
+        276.84,
+        277.38
+      ],
+      "word_local": [
+        0.6000226757369092,
+        1.1400226757369296
+      ],
+      "context_abs": [
+        276.23999999999995,
+        278.1125
+      ],
+      "context_local": [
+        2.267573688641278e-05,
+        1.8725226757369455
+      ],
+      "clip_source_origin_abs": 276.23997732426307,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0091_0007.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0245_0001",
+      "text": "그걸",
+      "word_abs": [
+        579.18,
+        579.58
+      ],
+      "word_local": [
+        0.7475056689341955,
+        1.1475056689342864
+      ],
+      "context_abs": [
+        578.4325,
+        580.1800000000001
+      ],
+      "context_local": [
+        5.668934250024904e-06,
+        1.7475056689343091
+      ],
+      "clip_source_origin_abs": 578.4324943310658,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0245_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0207_0001",
+      "text": "가장",
+      "word_abs": [
+        517.88,
+        518.66
+      ],
+      "word_local": [
+        0.6000226757369092,
+        1.3800226757368819
+      ],
+      "context_abs": [
+        517.28,
+        519.4125
+      ],
+      "context_local": [
+        2.267573688641278e-05,
+        2.1325226757369364
+      ],
+      "clip_source_origin_abs": 517.2799773242631,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0207_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0001_0001",
+      "text": "네",
+      "word_abs": [
+        13.74,
+        14.4
+      ],
+      "word_local": [
+        0.6000226757369624,
+        1.2600226757369626
+      ],
+      "context_abs": [
+        13.14,
+        15.3725
+      ],
+      "context_local": [
+        2.2675736962796122e-05,
+        2.2325226757369627
+      ],
+      "clip_source_origin_abs": 13.139977324263038,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0001_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0303_0001",
+      "text": "완전",
+      "word_abs": [
+        678.94,
+        679.58
+      ],
+      "word_local": [
+        0.6000226757370228,
+        1.2400226757370092
+      ],
+      "context_abs": [
+        678.34,
+        680.3325
+      ],
+      "context_local": [
+        2.2675737000099616e-05,
+        1.99252267573695
+      ],
+      "clip_source_origin_abs": 678.339977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0303_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0180_0001",
+      "text": "그럼",
+      "word_abs": [
+        479.44,
+        479.6
+      ],
+      "word_local": [
+        0.600022675736966,
+        0.760022675736991
+      ],
+      "context_abs": [
+        478.84,
+        480.3525
+      ],
+      "context_local": [
+        2.2675736943256197e-05,
+        1.5125226757369887
+      ],
+      "clip_source_origin_abs": 478.83997732426303,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0180_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0222_0001",
+      "text": "약",
+      "word_abs": [
+        539.94,
+        540.5
+      ],
+      "word_local": [
+        0.6000226757370228,
+        1.1600226757369683
+      ],
+      "context_abs": [
+        539.34,
+        541.2925
+      ],
+      "context_local": [
+        2.2675737000099616e-05,
+        1.9525226757369865
+      ],
+      "clip_source_origin_abs": 539.339977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0222_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0456_0005",
+      "text": "중요한",
+      "word_abs": [
+        950.61,
+        951.07
+      ],
+      "word_local": [
+        0.6000226757370228,
+        1.0600226757370592
+      ],
+      "context_abs": [
+        950.01,
+        951.8225
+      ],
+      "context_local": [
+        2.2675737000099616e-05,
+        1.812522675737
+      ],
+      "clip_source_origin_abs": 950.009977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0456_0005.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0394_0001",
+      "text": "네",
+      "word_abs": [
+        826.88,
+        828.18
+      ],
+      "word_local": [
+        0.6000226757369092,
+        1.9000226757368637
+      ],
+      "context_abs": [
+        826.28,
+        828.78
+      ],
+      "context_local": [
+        2.267573688641278e-05,
+        2.5000226757368864
+      ],
+      "clip_source_origin_abs": 826.2799773242631,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0394_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0368_0002",
+      "text": "또",
+      "word_abs": [
+        783.92,
+        784.12
+      ],
+      "word_local": [
+        0.6000226757369092,
+        0.8000226757369546
+      ],
+      "context_abs": [
+        783.3199999999999,
+        784.7325
+      ],
+      "context_local": [
+        2.267573688641278e-05,
+        1.4125226757369092
+      ],
+      "clip_source_origin_abs": 783.319977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0368_0002.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0413_0003",
+      "text": "좋아하는",
+      "word_abs": [
+        867.36,
+        867.68
+      ],
+      "word_local": [
+        0.6000226757370228,
+        0.9200226757369592
+      ],
+      "context_abs": [
+        866.76,
+        868.3125
+      ],
+      "context_local": [
+        2.2675737000099616e-05,
+        1.5525226757370092
+      ],
+      "clip_source_origin_abs": 866.759977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0413_0003.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0170_0001",
+      "text": "사기꾼이",
+      "word_abs": [
+        459.68,
+        460.82
+      ],
+      "word_local": [
+        0.600022675736966,
+        1.7400226757369524
+      ],
+      "context_abs": [
+        459.08,
+        461.42
+      ],
+      "context_local": [
+        2.2675736943256197e-05,
+        2.340022675736975
+      ],
+      "clip_source_origin_abs": 459.07997732426304,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0170_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0019_0002",
+      "text": "자네한테",
+      "word_abs": [
+        81.62,
+        82.04
+      ],
+      "word_local": [
+        0.6000000000000085,
+        1.0200000000000102
+      ],
+      "context_abs": [
+        81.02000000000001,
+        82.65249999999999
+      ],
+      "context_local": [
+        1.4210854715202004e-14,
+        1.6324999999999932
+      ],
+      "clip_source_origin_abs": 81.02,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0019_0002.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0145_0003",
+      "text": "있거든요",
+      "word_abs": [
+        410.06,
+        410.06
+      ],
+      "word_local": [
+        0.9475056689342409,
+        0.9475056689342409
+      ],
+      "context_abs": [
+        409.11249999999995,
+        410.7925
+      ],
+      "context_local": [
+        5.668934193181485e-06,
+        1.6800056689342568
+      ],
+      "clip_source_origin_abs": 409.11249433106576,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0145_0003.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": false
+    },
+    {
+      "canonical_id": "word_0018_0006",
+      "text": "것",
+      "word_abs": [
+        80.62,
+        80.68
+      ],
+      "word_local": [
+        0.6000000000000085,
+        0.6600000000000108
+      ],
+      "context_abs": [
+        80.02000000000001,
+        81.28
+      ],
+      "context_local": [
+        1.4210854715202004e-14,
+        1.2600000000000051
+      ],
+      "clip_source_origin_abs": 80.02,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0018_0006.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0049_0004",
+      "text": "수",
+      "word_abs": [
+        170.62,
+        170.68
+      ],
+      "word_local": [
+        0.600022675736966,
+        0.6600226757369683
+      ],
+      "context_abs": [
+        170.02,
+        171.3125
+      ],
+      "context_local": [
+        2.2675736971677907e-05,
+        1.2925226757369614
+      ],
+      "clip_source_origin_abs": 170.01997732426304,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0049_0004.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0023_0001",
+      "text": "여러분이 이 자료를 받으면 자기 자리에 일단 앉아서 30분 동안 하늘을 쳐다보게 되죠",
+      "word_abs": [
+        92.72,
+        98.88
+      ],
+      "word_local": [
+        0.600022675736966,
+        6.760022675736963
+      ],
+      "context_abs": [
+        92.12,
+        99.61249999999998
+      ],
+      "context_local": [
+        2.2675736971677907e-05,
+        7.49252267573695
+      ],
+      "clip_source_origin_abs": 92.11997732426303,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0023_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0020_0001",
+      "text": "이 자료를 한국어로 2시간 안에 번역해와",
+      "word_abs": [
+        83.72,
+        86.64
+      ],
+      "word_local": [
+        0.600022675736966,
+        3.5200226757369677
+      ],
+      "context_abs": [
+        83.12,
+        87.24
+      ],
+      "context_local": [
+        2.2675736971677907e-05,
+        4.120022675736962
+      ],
+      "clip_source_origin_abs": 83.11997732426303,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0020_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0113_0004",
+      "text": "투자",
+      "word_abs": [
+        332.9,
+        333.3
+      ],
+      "word_local": [
+        0.600022675736966,
+        1.000022675737
+      ],
+      "context_abs": [
+        332.29999999999995,
+        333.9125
+      ],
+      "context_local": [
+        2.2675736943256197e-05,
+        1.6125226757370115
+      ],
+      "clip_source_origin_abs": 332.299977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0113_0004.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0028_0001",
+      "text": "갖다",
+      "word_abs": [
+        114.18,
+        115.16
+      ],
+      "word_local": [
+        0.6000000000000085,
+        1.5799999999999983
+      ],
+      "context_abs": [
+        113.58000000000001,
+        115.75999999999999
+      ],
+      "context_local": [
+        1.4210854715202004e-14,
+        2.1799999999999926
+      ],
+      "clip_source_origin_abs": 113.58,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0028_0001.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0174_0002",
+      "text": "이번에",
+      "word_abs": [
+        468.54,
+        469.04
+      ],
+      "word_local": [
+        0.600022675736966,
+        1.100022675736966
+      ],
+      "context_abs": [
+        467.94,
+        469.69250000000005
+      ],
+      "context_local": [
+        2.2675736943256197e-05,
+        1.7525226757369978
+      ],
+      "clip_source_origin_abs": 467.93997732426305,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0174_0002.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    },
+    {
+      "canonical_id": "word_0401_0003",
+      "text": "보는",
+      "word_abs": [
+        842.98,
+        843.14
+      ],
+      "word_local": [
+        0.6000226757370228,
+        0.760022675736991
+      ],
+      "context_abs": [
+        842.38,
+        843.74
+      ],
+      "context_local": [
+        2.2675737000099616e-05,
+        1.3600226757370137
+      ],
+      "clip_source_origin_abs": 842.379977324263,
+      "audio_src": "../data/validation/milestone_6_5r_clips/word_0401_0003.wav",
+      "all_coordinates_and_source_samples": "PASS",
+      "word_playable": true
+    }
+  ]
+}

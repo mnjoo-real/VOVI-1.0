@@ -1,0 +1,2350 @@
+{
+  "study_id": "1c0bb69b4e223b4464a1",
+  "schema_version": 1,
+  "condition": "audio_only_usual_hearing_devices_allowed",
+  "groups": [
+    {
+      "id": "general",
+      "label": "일반 청취 집단"
+    },
+    {
+      "id": "dhh",
+      "label": "DHH 집단"
+    }
+  ],
+  "emojis": [
+    {
+      "id": "crying",
+      "glyph": "😢",
+      "asset": "assets/1f622.svg"
+    },
+    {
+      "id": "neutral",
+      "glyph": "😐",
+      "asset": "assets/1f610.svg"
+    },
+    {
+      "id": "relieved",
+      "glyph": "😌",
+      "asset": "assets/1f60c.svg"
+    },
+    {
+      "id": "anxious_sweat",
+      "glyph": "😰",
+      "asset": "assets/1f630.svg"
+    },
+    {
+      "id": "grinning_smiling_eyes",
+      "glyph": "😄",
+      "asset": "assets/1f604.svg"
+    },
+    {
+      "id": "angry",
+      "glyph": "😡",
+      "asset": "assets/1f621.svg"
+    },
+    {
+      "id": "open_mouth",
+      "glyph": "😮",
+      "asset": "assets/1f62e.svg"
+    },
+    {
+      "id": "heart_eyes",
+      "glyph": "😍",
+      "asset": "assets/1f60d.svg"
+    }
+  ],
+  "items": [
+    {
+      "id": "E001",
+      "audio": "audio/E001.wav"
+    },
+    {
+      "id": "E002",
+      "audio": "audio/E002.wav"
+    },
+    {
+      "id": "E003",
+      "audio": "audio/E003.wav"
+    },
+    {
+      "id": "E004",
+      "audio": "audio/E004.wav"
+    },
+    {
+      "id": "E005",
+      "audio": "audio/E005.wav"
+    },
+    {
+      "id": "E006",
+      "audio": "audio/E006.wav"
+    },
+    {
+      "id": "E007",
+      "audio": "audio/E007.wav"
+    },
+    {
+      "id": "E008",
+      "audio": "audio/E008.wav"
+    },
+    {
+      "id": "E009",
+      "audio": "audio/E009.wav"
+    },
+    {
+      "id": "E010",
+      "audio": "audio/E010.wav"
+    },
+    {
+      "id": "E011",
+      "audio": "audio/E011.wav"
+    },
+    {
+      "id": "E012",
+      "audio": "audio/E012.wav"
+    },
+    {
+      "id": "E013",
+      "audio": "audio/E013.wav"
+    },
+    {
+      "id": "E014",
+      "audio": "audio/E014.wav"
+    },
+    {
+      "id": "E015",
+      "audio": "audio/E015.wav"
+    },
+    {
+      "id": "E016",
+      "audio": "audio/E016.wav"
+    },
+    {
+      "id": "E017",
+      "audio": "audio/E017.wav"
+    },
+    {
+      "id": "E018",
+      "audio": "audio/E018.wav"
+    },
+    {
+      "id": "E019",
+      "audio": "audio/E019.wav"
+    },
+    {
+      "id": "E020",
+      "audio": "audio/E020.wav"
+    },
+    {
+      "id": "E021",
+      "audio": "audio/E021.wav"
+    },
+    {
+      "id": "E022",
+      "audio": "audio/E022.wav"
+    },
+    {
+      "id": "E023",
+      "audio": "audio/E023.wav"
+    },
+    {
+      "id": "E024",
+      "audio": "audio/E024.wav"
+    },
+    {
+      "id": "E025",
+      "audio": "audio/E025.wav"
+    },
+    {
+      "id": "E026",
+      "audio": "audio/E026.wav"
+    },
+    {
+      "id": "E027",
+      "audio": "audio/E027.wav"
+    },
+    {
+      "id": "E028",
+      "audio": "audio/E028.wav"
+    },
+    {
+      "id": "E029",
+      "audio": "audio/E029.wav"
+    },
+    {
+      "id": "E030",
+      "audio": "audio/E030.wav"
+    },
+    {
+      "id": "E031",
+      "audio": "audio/E031.wav"
+    },
+    {
+      "id": "E032",
+      "audio": "audio/E032.wav"
+    },
+    {
+      "id": "E033",
+      "audio": "audio/E033.wav"
+    },
+    {
+      "id": "E034",
+      "audio": "audio/E034.wav"
+    },
+    {
+      "id": "E035",
+      "audio": "audio/E035.wav"
+    },
+    {
+      "id": "E036",
+      "audio": "audio/E036.wav"
+    },
+    {
+      "id": "E037",
+      "audio": "audio/E037.wav"
+    },
+    {
+      "id": "E038",
+      "audio": "audio/E038.wav"
+    },
+    {
+      "id": "E039",
+      "audio": "audio/E039.wav"
+    },
+    {
+      "id": "E040",
+      "audio": "audio/E040.wav"
+    },
+    {
+      "id": "E041",
+      "audio": "audio/E041.wav"
+    },
+    {
+      "id": "E042",
+      "audio": "audio/E042.wav"
+    },
+    {
+      "id": "E043",
+      "audio": "audio/E043.wav"
+    },
+    {
+      "id": "E044",
+      "audio": "audio/E044.wav"
+    },
+    {
+      "id": "E045",
+      "audio": "audio/E045.wav"
+    },
+    {
+      "id": "E046",
+      "audio": "audio/E046.wav"
+    },
+    {
+      "id": "E047",
+      "audio": "audio/E047.wav"
+    },
+    {
+      "id": "E048",
+      "audio": "audio/E048.wav"
+    },
+    {
+      "id": "E049",
+      "audio": "audio/E049.wav"
+    },
+    {
+      "id": "E050",
+      "audio": "audio/E050.wav"
+    },
+    {
+      "id": "E051",
+      "audio": "audio/E051.wav"
+    },
+    {
+      "id": "E052",
+      "audio": "audio/E052.wav"
+    },
+    {
+      "id": "E053",
+      "audio": "audio/E053.wav"
+    },
+    {
+      "id": "E054",
+      "audio": "audio/E054.wav"
+    },
+    {
+      "id": "E055",
+      "audio": "audio/E055.wav"
+    },
+    {
+      "id": "E056",
+      "audio": "audio/E056.wav"
+    },
+    {
+      "id": "E057",
+      "audio": "audio/E057.wav"
+    },
+    {
+      "id": "E058",
+      "audio": "audio/E058.wav"
+    },
+    {
+      "id": "E059",
+      "audio": "audio/E059.wav"
+    },
+    {
+      "id": "E060",
+      "audio": "audio/E060.wav"
+    },
+    {
+      "id": "E061",
+      "audio": "audio/E061.wav"
+    },
+    {
+      "id": "E062",
+      "audio": "audio/E062.wav"
+    },
+    {
+      "id": "E063",
+      "audio": "audio/E063.wav"
+    },
+    {
+      "id": "E064",
+      "audio": "audio/E064.wav"
+    },
+    {
+      "id": "E065",
+      "audio": "audio/E065.wav"
+    },
+    {
+      "id": "E066",
+      "audio": "audio/E066.wav"
+    },
+    {
+      "id": "E067",
+      "audio": "audio/E067.wav"
+    },
+    {
+      "id": "E068",
+      "audio": "audio/E068.wav"
+    },
+    {
+      "id": "E069",
+      "audio": "audio/E069.wav"
+    },
+    {
+      "id": "E070",
+      "audio": "audio/E070.wav"
+    },
+    {
+      "id": "E071",
+      "audio": "audio/E071.wav"
+    },
+    {
+      "id": "E072",
+      "audio": "audio/E072.wav"
+    },
+    {
+      "id": "E073",
+      "audio": "audio/E073.wav"
+    },
+    {
+      "id": "E074",
+      "audio": "audio/E074.wav"
+    },
+    {
+      "id": "E075",
+      "audio": "audio/E075.wav"
+    },
+    {
+      "id": "E076",
+      "audio": "audio/E076.wav"
+    },
+    {
+      "id": "E077",
+      "audio": "audio/E077.wav"
+    },
+    {
+      "id": "E078",
+      "audio": "audio/E078.wav"
+    },
+    {
+      "id": "E079",
+      "audio": "audio/E079.wav"
+    },
+    {
+      "id": "E080",
+      "audio": "audio/E080.wav"
+    },
+    {
+      "id": "E081",
+      "audio": "audio/E081.wav"
+    },
+    {
+      "id": "E082",
+      "audio": "audio/E082.wav"
+    },
+    {
+      "id": "E083",
+      "audio": "audio/E083.wav"
+    },
+    {
+      "id": "E084",
+      "audio": "audio/E084.wav"
+    }
+  ],
+  "batches": [
+    {
+      "id": "B01",
+      "trials": [
+        {
+          "trial_id": "705cab5b93cc4634",
+          "item_id": "E063"
+        },
+        {
+          "trial_id": "d9fdda11d3898960",
+          "item_id": "E027"
+        },
+        {
+          "trial_id": "a4c6eb6c97e9779a",
+          "item_id": "E061"
+        },
+        {
+          "trial_id": "f88338618f324ebd",
+          "item_id": "E041"
+        },
+        {
+          "trial_id": "548e7366c2925959",
+          "item_id": "E069"
+        },
+        {
+          "trial_id": "004ca699b495d01b",
+          "item_id": "E010"
+        },
+        {
+          "trial_id": "92b25f96c58cdbd4",
+          "item_id": "E017"
+        },
+        {
+          "trial_id": "fb6870c74d0fb1ef",
+          "item_id": "E033"
+        },
+        {
+          "trial_id": "3c746e0ea654de8d",
+          "item_id": "E036"
+        },
+        {
+          "trial_id": "cc7d230e684061e0",
+          "item_id": "E021"
+        },
+        {
+          "trial_id": "7d17b80d7be540af",
+          "item_id": "E027"
+        },
+        {
+          "trial_id": "7e0c39bf1aa1b3c2",
+          "item_id": "E076"
+        },
+        {
+          "trial_id": "c076ce519e45225a",
+          "item_id": "E007"
+        },
+        {
+          "trial_id": "bb7f4c7279ccdbe9",
+          "item_id": "E082"
+        },
+        {
+          "trial_id": "becb854b5178de51",
+          "item_id": "E056"
+        },
+        {
+          "trial_id": "a2b6f7a27fad24cc",
+          "item_id": "E048"
+        },
+        {
+          "trial_id": "5b5c000ceba5d046",
+          "item_id": "E047"
+        },
+        {
+          "trial_id": "36f428fdbf4bc137",
+          "item_id": "E020"
+        },
+        {
+          "trial_id": "37cb60542c6acf8e",
+          "item_id": "E034"
+        },
+        {
+          "trial_id": "86cca4f156e4b771",
+          "item_id": "E058"
+        },
+        {
+          "trial_id": "dc9ad38364413cc1",
+          "item_id": "E077"
+        },
+        {
+          "trial_id": "8444212e3de0bad2",
+          "item_id": "E017"
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "trials": [
+        {
+          "trial_id": "bfbccc05b3367ac2",
+          "item_id": "E013"
+        },
+        {
+          "trial_id": "3c7c893a076b1eb2",
+          "item_id": "E078"
+        },
+        {
+          "trial_id": "ebac23a685be03ef",
+          "item_id": "E037"
+        },
+        {
+          "trial_id": "95e23ec32e9f8c6b",
+          "item_id": "E079"
+        },
+        {
+          "trial_id": "f87f37d8fb02ccc6",
+          "item_id": "E031"
+        },
+        {
+          "trial_id": "7bc7cf1495f0f46e",
+          "item_id": "E081"
+        },
+        {
+          "trial_id": "b529d23a36243ac5",
+          "item_id": "E023"
+        },
+        {
+          "trial_id": "3f812fafed0663a3",
+          "item_id": "E038"
+        },
+        {
+          "trial_id": "8f6573a84df2b13d",
+          "item_id": "E015"
+        },
+        {
+          "trial_id": "24109202f98f9bb7",
+          "item_id": "E022"
+        },
+        {
+          "trial_id": "5ba5a5e6a2575044",
+          "item_id": "E078"
+        },
+        {
+          "trial_id": "1a714158075f4ada",
+          "item_id": "E046"
+        },
+        {
+          "trial_id": "e79f182bf95dd3fa",
+          "item_id": "E053"
+        },
+        {
+          "trial_id": "41ecd8240a722ab0",
+          "item_id": "E050"
+        },
+        {
+          "trial_id": "0fa9c669d38a8edc",
+          "item_id": "E065"
+        },
+        {
+          "trial_id": "0697853951a8fe98",
+          "item_id": "E054"
+        },
+        {
+          "trial_id": "49554aaf4853fde6",
+          "item_id": "E014"
+        },
+        {
+          "trial_id": "43f2a8d0ed68b55e",
+          "item_id": "E067"
+        },
+        {
+          "trial_id": "00378c9bc71cf229",
+          "item_id": "E019"
+        },
+        {
+          "trial_id": "d600a5c9bdca9085",
+          "item_id": "E039"
+        },
+        {
+          "trial_id": "d7d47f356d8c5920",
+          "item_id": "E005"
+        },
+        {
+          "trial_id": "6d5d80127ad611a6",
+          "item_id": "E023"
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "trials": [
+        {
+          "trial_id": "e47fdc88a979fadb",
+          "item_id": "E040"
+        },
+        {
+          "trial_id": "55259f26d4d7fe0c",
+          "item_id": "E073"
+        },
+        {
+          "trial_id": "5d006223340f4097",
+          "item_id": "E032"
+        },
+        {
+          "trial_id": "a5490e4df26d50c3",
+          "item_id": "E011"
+        },
+        {
+          "trial_id": "e59c4a8771dab3ac",
+          "item_id": "E080"
+        },
+        {
+          "trial_id": "f457b2f3a438d5c5",
+          "item_id": "E084"
+        },
+        {
+          "trial_id": "d5e1be3c6846281b",
+          "item_id": "E012"
+        },
+        {
+          "trial_id": "d2838a2b693f985e",
+          "item_id": "E029"
+        },
+        {
+          "trial_id": "886592fd862ea3bf",
+          "item_id": "E071"
+        },
+        {
+          "trial_id": "87a54564c0f7eede",
+          "item_id": "E049"
+        },
+        {
+          "trial_id": "ce2e757761262718",
+          "item_id": "E073"
+        },
+        {
+          "trial_id": "c8167bc8b866fa6a",
+          "item_id": "E018"
+        },
+        {
+          "trial_id": "f4ea9970a456690c",
+          "item_id": "E003"
+        },
+        {
+          "trial_id": "12c18e82994839c7",
+          "item_id": "E042"
+        },
+        {
+          "trial_id": "cd2110fec5c4c8a0",
+          "item_id": "E083"
+        },
+        {
+          "trial_id": "47b78edcee0ba71b",
+          "item_id": "E075"
+        },
+        {
+          "trial_id": "248ebc60ea74083b",
+          "item_id": "E043"
+        },
+        {
+          "trial_id": "fdd64351768b3cdc",
+          "item_id": "E059"
+        },
+        {
+          "trial_id": "0e082d378665c758",
+          "item_id": "E001"
+        },
+        {
+          "trial_id": "ccac53d32197e1b5",
+          "item_id": "E052"
+        },
+        {
+          "trial_id": "c750d7c31ac9b5f8",
+          "item_id": "E066"
+        },
+        {
+          "trial_id": "e45343e97dc15ed1",
+          "item_id": "E012"
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "trials": [
+        {
+          "trial_id": "716f774dfcbb27c7",
+          "item_id": "E035"
+        },
+        {
+          "trial_id": "87d2138be79b8b51",
+          "item_id": "E006"
+        },
+        {
+          "trial_id": "9d449489ecc5052f",
+          "item_id": "E025"
+        },
+        {
+          "trial_id": "1b1fe5487dad6375",
+          "item_id": "E045"
+        },
+        {
+          "trial_id": "a751dae9f7ae1efd",
+          "item_id": "E060"
+        },
+        {
+          "trial_id": "22b8a4c3f131d4ec",
+          "item_id": "E074"
+        },
+        {
+          "trial_id": "96ac985a93419d15",
+          "item_id": "E009"
+        },
+        {
+          "trial_id": "3338c4c201c5925c",
+          "item_id": "E072"
+        },
+        {
+          "trial_id": "ce7d26671fe47b4d",
+          "item_id": "E002"
+        },
+        {
+          "trial_id": "478ebb499723f3ed",
+          "item_id": "E016"
+        },
+        {
+          "trial_id": "604e4296fb61164e",
+          "item_id": "E006"
+        },
+        {
+          "trial_id": "6b8f62ca36a5d6ee",
+          "item_id": "E070"
+        },
+        {
+          "trial_id": "f747bac6d9507e28",
+          "item_id": "E051"
+        },
+        {
+          "trial_id": "31245163a282a087",
+          "item_id": "E004"
+        },
+        {
+          "trial_id": "6919e15efe1cc3ef",
+          "item_id": "E055"
+        },
+        {
+          "trial_id": "c843e68d4a4b42fb",
+          "item_id": "E068"
+        },
+        {
+          "trial_id": "8f48de72030eb9df",
+          "item_id": "E044"
+        },
+        {
+          "trial_id": "6d5a30957e97ea03",
+          "item_id": "E024"
+        },
+        {
+          "trial_id": "2b3ebf0d1ccbae43",
+          "item_id": "E008"
+        },
+        {
+          "trial_id": "c1a8636e0f64b18f",
+          "item_id": "E064"
+        },
+        {
+          "trial_id": "1f17e600de3fe4ab",
+          "item_id": "E030"
+        },
+        {
+          "trial_id": "557e8f5141ae8638",
+          "item_id": "E009"
+        }
+      ]
+    },
+    {
+      "id": "B05",
+      "trials": [
+        {
+          "trial_id": "057fa6fb5429493f",
+          "item_id": "E048"
+        },
+        {
+          "trial_id": "012324e82d1f160d",
+          "item_id": "E033"
+        },
+        {
+          "trial_id": "a5165c7a5b1d4d9e",
+          "item_id": "E069"
+        },
+        {
+          "trial_id": "1b6105c0fda4fa37",
+          "item_id": "E047"
+        },
+        {
+          "trial_id": "1b6e9d19c88d5cbb",
+          "item_id": "E076"
+        },
+        {
+          "trial_id": "bb88d2b935e2a005",
+          "item_id": "E058"
+        },
+        {
+          "trial_id": "573d4581ac3d49c1",
+          "item_id": "E077"
+        },
+        {
+          "trial_id": "db639b30ddef397a",
+          "item_id": "E062"
+        },
+        {
+          "trial_id": "0d5b2e2480de0a35",
+          "item_id": "E027"
+        },
+        {
+          "trial_id": "4c2000b6b2b2a66b",
+          "item_id": "E021"
+        },
+        {
+          "trial_id": "12497db83a04531d",
+          "item_id": "E033"
+        },
+        {
+          "trial_id": "7597f3b61b6ce273",
+          "item_id": "E026"
+        },
+        {
+          "trial_id": "0c53ab6a3150103c",
+          "item_id": "E007"
+        },
+        {
+          "trial_id": "db125adc28ba5bf8",
+          "item_id": "E082"
+        },
+        {
+          "trial_id": "83806450565d8e32",
+          "item_id": "E036"
+        },
+        {
+          "trial_id": "989811056a0dbe6e",
+          "item_id": "E017"
+        },
+        {
+          "trial_id": "caee9905b66b2dbe",
+          "item_id": "E020"
+        },
+        {
+          "trial_id": "423f934c2470480a",
+          "item_id": "E061"
+        },
+        {
+          "trial_id": "ffbeda89e1d6d43b",
+          "item_id": "E057"
+        },
+        {
+          "trial_id": "8702b9f1677978a8",
+          "item_id": "E028"
+        },
+        {
+          "trial_id": "5691d99d7519d9c3",
+          "item_id": "E041"
+        },
+        {
+          "trial_id": "5512c161f991f760",
+          "item_id": "E077"
+        }
+      ]
+    },
+    {
+      "id": "B06",
+      "trials": [
+        {
+          "trial_id": "a3516ea3cc227e5b",
+          "item_id": "E022"
+        },
+        {
+          "trial_id": "28b17235a5a18cc4",
+          "item_id": "E038"
+        },
+        {
+          "trial_id": "a678269d585148e0",
+          "item_id": "E079"
+        },
+        {
+          "trial_id": "55b0124ba35adb7d",
+          "item_id": "E015"
+        },
+        {
+          "trial_id": "302890aa0734d6a7",
+          "item_id": "E065"
+        },
+        {
+          "trial_id": "65d67598cf12e5e3",
+          "item_id": "E054"
+        },
+        {
+          "trial_id": "58a336a8183ba640",
+          "item_id": "E039"
+        },
+        {
+          "trial_id": "8d4c3826a0ebf999",
+          "item_id": "E019"
+        },
+        {
+          "trial_id": "edf2bc3ff5a32058",
+          "item_id": "E053"
+        },
+        {
+          "trial_id": "9440fa5c62531a18",
+          "item_id": "E046"
+        },
+        {
+          "trial_id": "a51f517a3f31bc2f",
+          "item_id": "E038"
+        },
+        {
+          "trial_id": "d24f1dc784c3df56",
+          "item_id": "E034"
+        },
+        {
+          "trial_id": "0f6dc9a002642ec7",
+          "item_id": "E037"
+        },
+        {
+          "trial_id": "48427e8acb06cd16",
+          "item_id": "E014"
+        },
+        {
+          "trial_id": "5e766c31887607b9",
+          "item_id": "E031"
+        },
+        {
+          "trial_id": "103fce7550e60da2",
+          "item_id": "E063"
+        },
+        {
+          "trial_id": "27f02e705f53ab32",
+          "item_id": "E023"
+        },
+        {
+          "trial_id": "2604eeb35d0f862b",
+          "item_id": "E056"
+        },
+        {
+          "trial_id": "8f3fd5792e12a770",
+          "item_id": "E081"
+        },
+        {
+          "trial_id": "2ed5cf87858a5d00",
+          "item_id": "E010"
+        },
+        {
+          "trial_id": "d9c718311c628746",
+          "item_id": "E050"
+        },
+        {
+          "trial_id": "30ea51504891da0d",
+          "item_id": "E039"
+        }
+      ]
+    },
+    {
+      "id": "B07",
+      "trials": [
+        {
+          "trial_id": "c587aaf91930c428",
+          "item_id": "E049"
+        },
+        {
+          "trial_id": "a29fbb9e0a80f89c",
+          "item_id": "E043"
+        },
+        {
+          "trial_id": "41c1a2527a0f39db",
+          "item_id": "E066"
+        },
+        {
+          "trial_id": "fc789bef951f2a72",
+          "item_id": "E011"
+        },
+        {
+          "trial_id": "0b3fcea4ac7fc36a",
+          "item_id": "E084"
+        },
+        {
+          "trial_id": "cfaa05281593921a",
+          "item_id": "E001"
+        },
+        {
+          "trial_id": "33404e37d72a9238",
+          "item_id": "E052"
+        },
+        {
+          "trial_id": "54079138a5bf414a",
+          "item_id": "E013"
+        },
+        {
+          "trial_id": "b673dd1d27b30703",
+          "item_id": "E071"
+        },
+        {
+          "trial_id": "cd9eb16c566a1f60",
+          "item_id": "E029"
+        },
+        {
+          "trial_id": "a9d34ee37220c442",
+          "item_id": "E043"
+        },
+        {
+          "trial_id": "caa494b69f865869",
+          "item_id": "E067"
+        },
+        {
+          "trial_id": "df57283f8539062f",
+          "item_id": "E078"
+        },
+        {
+          "trial_id": "1124bd09f7730c1d",
+          "item_id": "E080"
+        },
+        {
+          "trial_id": "f8b6ca2fa7fca230",
+          "item_id": "E059"
+        },
+        {
+          "trial_id": "307c223e3a434df3",
+          "item_id": "E075"
+        },
+        {
+          "trial_id": "3a6c9a4096a2ebce",
+          "item_id": "E003"
+        },
+        {
+          "trial_id": "b54794836c9d5ff1",
+          "item_id": "E005"
+        },
+        {
+          "trial_id": "e3d623295c5cd646",
+          "item_id": "E032"
+        },
+        {
+          "trial_id": "86637e73d64de6ea",
+          "item_id": "E073"
+        },
+        {
+          "trial_id": "f1a4d8da397e2e3e",
+          "item_id": "E042"
+        },
+        {
+          "trial_id": "a3551427ce4e3687",
+          "item_id": "E052"
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "trials": [
+        {
+          "trial_id": "28076f330aa42c60",
+          "item_id": "E074"
+        },
+        {
+          "trial_id": "f02ad782419e8b59",
+          "item_id": "E070"
+        },
+        {
+          "trial_id": "a87f01c88ea99fe2",
+          "item_id": "E064"
+        },
+        {
+          "trial_id": "2592a3aa1255e3da",
+          "item_id": "E060"
+        },
+        {
+          "trial_id": "04707e7f761c15f7",
+          "item_id": "E012"
+        },
+        {
+          "trial_id": "5a8e5e5a1c599cb2",
+          "item_id": "E040"
+        },
+        {
+          "trial_id": "ed488aefbe157d06",
+          "item_id": "E044"
+        },
+        {
+          "trial_id": "e9bb64b126194c6f",
+          "item_id": "E030"
+        },
+        {
+          "trial_id": "273417172ce0ec4e",
+          "item_id": "E072"
+        },
+        {
+          "trial_id": "396d9945003093e9",
+          "item_id": "E051"
+        },
+        {
+          "trial_id": "a9f913e670d9f8c0",
+          "item_id": "E070"
+        },
+        {
+          "trial_id": "8b30c98a33a92ed5",
+          "item_id": "E024"
+        },
+        {
+          "trial_id": "c099766846184f48",
+          "item_id": "E018"
+        },
+        {
+          "trial_id": "ec4396bdf9ca7a8b",
+          "item_id": "E045"
+        },
+        {
+          "trial_id": "3bf0b1cdad7d9850",
+          "item_id": "E068"
+        },
+        {
+          "trial_id": "b9d18d7e700fc9cc",
+          "item_id": "E055"
+        },
+        {
+          "trial_id": "436a4d33bae60fac",
+          "item_id": "E009"
+        },
+        {
+          "trial_id": "06ff292cdbab7b16",
+          "item_id": "E016"
+        },
+        {
+          "trial_id": "f3bbeefbfa7835b3",
+          "item_id": "E035"
+        },
+        {
+          "trial_id": "a7e97bcf6689ea37",
+          "item_id": "E083"
+        },
+        {
+          "trial_id": "27681b410acb3d7d",
+          "item_id": "E008"
+        },
+        {
+          "trial_id": "cdecc2c549d7a123",
+          "item_id": "E044"
+        }
+      ]
+    },
+    {
+      "id": "B09",
+      "trials": [
+        {
+          "trial_id": "1a4ea879428cd632",
+          "item_id": "E047"
+        },
+        {
+          "trial_id": "95d35c1fad62829f",
+          "item_id": "E026"
+        },
+        {
+          "trial_id": "083f6570de92de95",
+          "item_id": "E062"
+        },
+        {
+          "trial_id": "7d985a5659ee7911",
+          "item_id": "E025"
+        },
+        {
+          "trial_id": "4b64be4a337fcd2d",
+          "item_id": "E041"
+        },
+        {
+          "trial_id": "18188783fb899309",
+          "item_id": "E033"
+        },
+        {
+          "trial_id": "e4f14ab9e3164d0c",
+          "item_id": "E002"
+        },
+        {
+          "trial_id": "57859b636ae8b947",
+          "item_id": "E082"
+        },
+        {
+          "trial_id": "304634b59c023389",
+          "item_id": "E004"
+        },
+        {
+          "trial_id": "fbf44266cd2f5b09",
+          "item_id": "E036"
+        },
+        {
+          "trial_id": "3bb3952abd05bae1",
+          "item_id": "E026"
+        },
+        {
+          "trial_id": "febbc6612818ef42",
+          "item_id": "E057"
+        },
+        {
+          "trial_id": "681b9bfb494ab1e2",
+          "item_id": "E027"
+        },
+        {
+          "trial_id": "d09172a9afa303e0",
+          "item_id": "E076"
+        },
+        {
+          "trial_id": "ee17d07eb96d1542",
+          "item_id": "E028"
+        },
+        {
+          "trial_id": "5364f122c6a9166e",
+          "item_id": "E007"
+        },
+        {
+          "trial_id": "6bbe0a1b7e4d1ee8",
+          "item_id": "E021"
+        },
+        {
+          "trial_id": "d6ae58685eeaa430",
+          "item_id": "E017"
+        },
+        {
+          "trial_id": "a14e4e139f0d34c5",
+          "item_id": "E061"
+        },
+        {
+          "trial_id": "7518f05bf0203461",
+          "item_id": "E006"
+        },
+        {
+          "trial_id": "4ec2dc9a74733908",
+          "item_id": "E069"
+        },
+        {
+          "trial_id": "f3bf3176e897a6be",
+          "item_id": "E002"
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "trials": [
+        {
+          "trial_id": "9f4332cacfcf22fb",
+          "item_id": "E019"
+        },
+        {
+          "trial_id": "8bef08431975103a",
+          "item_id": "E038"
+        },
+        {
+          "trial_id": "57640e235b4a6f04",
+          "item_id": "E023"
+        },
+        {
+          "trial_id": "861a8c3d2ebeba56",
+          "item_id": "E010"
+        },
+        {
+          "trial_id": "d00632940e323874",
+          "item_id": "E046"
+        },
+        {
+          "trial_id": "c8d5cff5e8293e20",
+          "item_id": "E048"
+        },
+        {
+          "trial_id": "19c98cee2de13cef",
+          "item_id": "E022"
+        },
+        {
+          "trial_id": "9b3ef651ce4c160a",
+          "item_id": "E039"
+        },
+        {
+          "trial_id": "5eb330bb4d7656db",
+          "item_id": "E020"
+        },
+        {
+          "trial_id": "07eb10b1c0e45c4f",
+          "item_id": "E015"
+        },
+        {
+          "trial_id": "d282cde04238d3c8",
+          "item_id": "E038"
+        },
+        {
+          "trial_id": "b9516e9bf72be9cb",
+          "item_id": "E079"
+        },
+        {
+          "trial_id": "326f0ce1afc87d76",
+          "item_id": "E065"
+        },
+        {
+          "trial_id": "5675d8fcc466f76d",
+          "item_id": "E034"
+        },
+        {
+          "trial_id": "892f968348020c42",
+          "item_id": "E058"
+        },
+        {
+          "trial_id": "8a506507f4fb09cb",
+          "item_id": "E031"
+        },
+        {
+          "trial_id": "73625c5787302869",
+          "item_id": "E056"
+        },
+        {
+          "trial_id": "89d56f7367ccd6d9",
+          "item_id": "E063"
+        },
+        {
+          "trial_id": "e4cbe0ba15a6cc75",
+          "item_id": "E037"
+        },
+        {
+          "trial_id": "8e13ae7333d790e5",
+          "item_id": "E077"
+        },
+        {
+          "trial_id": "62c963f945e1e3f5",
+          "item_id": "E081"
+        },
+        {
+          "trial_id": "a2d9124829e88e3b",
+          "item_id": "E022"
+        }
+      ]
+    },
+    {
+      "id": "B11",
+      "trials": [
+        {
+          "trial_id": "5d712998ba4bb068",
+          "item_id": "E043"
+        },
+        {
+          "trial_id": "87428a78170453f9",
+          "item_id": "E013"
+        },
+        {
+          "trial_id": "ed05527bab220841",
+          "item_id": "E005"
+        },
+        {
+          "trial_id": "fe700b02527aa954",
+          "item_id": "E032"
+        },
+        {
+          "trial_id": "a09398b05e17db17",
+          "item_id": "E014"
+        },
+        {
+          "trial_id": "5f5ebc0674d25f2b",
+          "item_id": "E059"
+        },
+        {
+          "trial_id": "b4f1001bd1fd366a",
+          "item_id": "E050"
+        },
+        {
+          "trial_id": "9f426beba3c86a57",
+          "item_id": "E078"
+        },
+        {
+          "trial_id": "1490acd65d5668bb",
+          "item_id": "E053"
+        },
+        {
+          "trial_id": "43a31c768d921c85",
+          "item_id": "E049"
+        },
+        {
+          "trial_id": "30240db5ded7aa0f",
+          "item_id": "E013"
+        },
+        {
+          "trial_id": "7d19014d3504bae4",
+          "item_id": "E054"
+        },
+        {
+          "trial_id": "82a472f82ee9c43e",
+          "item_id": "E084"
+        },
+        {
+          "trial_id": "cdbde777a8549bf8",
+          "item_id": "E029"
+        },
+        {
+          "trial_id": "f7e7debdc9796b3d",
+          "item_id": "E011"
+        },
+        {
+          "trial_id": "37e5b71d72afbc13",
+          "item_id": "E073"
+        },
+        {
+          "trial_id": "8f4cec74e2da1a96",
+          "item_id": "E067"
+        },
+        {
+          "trial_id": "1b2fbde6a07c8f77",
+          "item_id": "E066"
+        },
+        {
+          "trial_id": "a91b472b4a54a6c6",
+          "item_id": "E042"
+        },
+        {
+          "trial_id": "5b5b5d2604f30963",
+          "item_id": "E001"
+        },
+        {
+          "trial_id": "40af9bc48ec2588e",
+          "item_id": "E052"
+        },
+        {
+          "trial_id": "f9791b4240551c1a",
+          "item_id": "E050"
+        }
+      ]
+    },
+    {
+      "id": "B12",
+      "trials": [
+        {
+          "trial_id": "757398f5ce8783a2",
+          "item_id": "E009"
+        },
+        {
+          "trial_id": "e3ef410f94870b6d",
+          "item_id": "E024"
+        },
+        {
+          "trial_id": "22e4dca39d25b088",
+          "item_id": "E080"
+        },
+        {
+          "trial_id": "0c1ded2f723fc79a",
+          "item_id": "E083"
+        },
+        {
+          "trial_id": "53d8cf297573790a",
+          "item_id": "E035"
+        },
+        {
+          "trial_id": "c27bb75477898cc4",
+          "item_id": "E012"
+        },
+        {
+          "trial_id": "c8c29f2db3dd02a0",
+          "item_id": "E018"
+        },
+        {
+          "trial_id": "e6216871bddedfb1",
+          "item_id": "E044"
+        },
+        {
+          "trial_id": "3c821d9154f0fc52",
+          "item_id": "E030"
+        },
+        {
+          "trial_id": "950c37157b0f7f66",
+          "item_id": "E008"
+        },
+        {
+          "trial_id": "1eb6dae35ad4316b",
+          "item_id": "E024"
+        },
+        {
+          "trial_id": "f7962ed7d9c53b49",
+          "item_id": "E064"
+        },
+        {
+          "trial_id": "f847bffe1ecc43d5",
+          "item_id": "E071"
+        },
+        {
+          "trial_id": "a89e1c3458157e6c",
+          "item_id": "E072"
+        },
+        {
+          "trial_id": "b942e02bd1213723",
+          "item_id": "E003"
+        },
+        {
+          "trial_id": "9aaffd9c25db04da",
+          "item_id": "E045"
+        },
+        {
+          "trial_id": "6ca12b47c490166c",
+          "item_id": "E070"
+        },
+        {
+          "trial_id": "aa62994e1a6d60d8",
+          "item_id": "E016"
+        },
+        {
+          "trial_id": "8c8060603213c06d",
+          "item_id": "E040"
+        },
+        {
+          "trial_id": "3f3623c726959480",
+          "item_id": "E075"
+        },
+        {
+          "trial_id": "f7de539ce2782cdc",
+          "item_id": "E060"
+        },
+        {
+          "trial_id": "378fa8d78b3c97bb",
+          "item_id": "E018"
+        }
+      ]
+    },
+    {
+      "id": "B13",
+      "trials": [
+        {
+          "trial_id": "7cac1d061a0b30c6",
+          "item_id": "E021"
+        },
+        {
+          "trial_id": "c75235f1987167ec",
+          "item_id": "E041"
+        },
+        {
+          "trial_id": "2c95b911977a5d87",
+          "item_id": "E028"
+        },
+        {
+          "trial_id": "30b949299d6f34e6",
+          "item_id": "E026"
+        },
+        {
+          "trial_id": "4a00adff64aa0b84",
+          "item_id": "E069"
+        },
+        {
+          "trial_id": "a863b5a2493dd9f9",
+          "item_id": "E006"
+        },
+        {
+          "trial_id": "7db7fb6e417c0a53",
+          "item_id": "E025"
+        },
+        {
+          "trial_id": "610c6f65b6357daf",
+          "item_id": "E055"
+        },
+        {
+          "trial_id": "54b3eec2dfff180c",
+          "item_id": "E033"
+        },
+        {
+          "trial_id": "2a95f4092b889fd9",
+          "item_id": "E062"
+        },
+        {
+          "trial_id": "0ee9e964ea7d157d",
+          "item_id": "E041"
+        },
+        {
+          "trial_id": "ea7e5ae2d3861ffc",
+          "item_id": "E082"
+        },
+        {
+          "trial_id": "3b233aeafa3a4f52",
+          "item_id": "E057"
+        },
+        {
+          "trial_id": "99d270c04486c346",
+          "item_id": "E061"
+        },
+        {
+          "trial_id": "4eec0fa55990fbf7",
+          "item_id": "E036"
+        },
+        {
+          "trial_id": "aebc308079a522a6",
+          "item_id": "E002"
+        },
+        {
+          "trial_id": "2201f4c1b24f5ed6",
+          "item_id": "E068"
+        },
+        {
+          "trial_id": "8776e8b1e4471c9a",
+          "item_id": "E017"
+        },
+        {
+          "trial_id": "660ca9efcac1a2c3",
+          "item_id": "E004"
+        },
+        {
+          "trial_id": "e4e221e788c82324",
+          "item_id": "E074"
+        },
+        {
+          "trial_id": "92828586bd68fede",
+          "item_id": "E051"
+        },
+        {
+          "trial_id": "a7352f3cfcc5fdcc",
+          "item_id": "E025"
+        }
+      ]
+    },
+    {
+      "id": "B14",
+      "trials": [
+        {
+          "trial_id": "621b3673cbd2e152",
+          "item_id": "E034"
+        },
+        {
+          "trial_id": "301e7e1e0fe0ecfc",
+          "item_id": "E037"
+        },
+        {
+          "trial_id": "eaf500a8c18801c8",
+          "item_id": "E027"
+        },
+        {
+          "trial_id": "bd0782746f8dba68",
+          "item_id": "E047"
+        },
+        {
+          "trial_id": "ce37c010e327c842",
+          "item_id": "E065"
+        },
+        {
+          "trial_id": "f87cac87af721e6a",
+          "item_id": "E076"
+        },
+        {
+          "trial_id": "be16eea7a511fa47",
+          "item_id": "E056"
+        },
+        {
+          "trial_id": "340080f0f81d4d79",
+          "item_id": "E019"
+        },
+        {
+          "trial_id": "0173fc8af0aea92c",
+          "item_id": "E038"
+        },
+        {
+          "trial_id": "a2f3467d825f1d8d",
+          "item_id": "E010"
+        },
+        {
+          "trial_id": "6fe02b32ffc490ce",
+          "item_id": "E037"
+        },
+        {
+          "trial_id": "8124108f6527ee90",
+          "item_id": "E007"
+        },
+        {
+          "trial_id": "0a4b2b2a8e4426fa",
+          "item_id": "E058"
+        },
+        {
+          "trial_id": "3d9b4f247b62a529",
+          "item_id": "E022"
+        },
+        {
+          "trial_id": "0da295cee87a6a96",
+          "item_id": "E079"
+        },
+        {
+          "trial_id": "ef0ba472c0e03ef7",
+          "item_id": "E077"
+        },
+        {
+          "trial_id": "8dcc321a645d8481",
+          "item_id": "E039"
+        },
+        {
+          "trial_id": "7def291013adffea",
+          "item_id": "E020"
+        },
+        {
+          "trial_id": "3790f976321f5662",
+          "item_id": "E063"
+        },
+        {
+          "trial_id": "d9322ee8c7fffa6a",
+          "item_id": "E048"
+        },
+        {
+          "trial_id": "6b5f158651b21633",
+          "item_id": "E023"
+        },
+        {
+          "trial_id": "e974993f1778d587",
+          "item_id": "E056"
+        }
+      ]
+    },
+    {
+      "id": "B15",
+      "trials": [
+        {
+          "trial_id": "18f02c363f30fdc9",
+          "item_id": "E011"
+        },
+        {
+          "trial_id": "32c25d920f1c49b4",
+          "item_id": "E059"
+        },
+        {
+          "trial_id": "da2971e80295699b",
+          "item_id": "E032"
+        },
+        {
+          "trial_id": "b4e410bddb1089ad",
+          "item_id": "E015"
+        },
+        {
+          "trial_id": "5cb5ba57487ebca7",
+          "item_id": "E078"
+        },
+        {
+          "trial_id": "de9f836550683b78",
+          "item_id": "E013"
+        },
+        {
+          "trial_id": "7755d62077aaa2d4",
+          "item_id": "E014"
+        },
+        {
+          "trial_id": "13732bc7f0261174",
+          "item_id": "E046"
+        },
+        {
+          "trial_id": "899f474b460a2ca9",
+          "item_id": "E042"
+        },
+        {
+          "trial_id": "784a177f0dcdad22",
+          "item_id": "E081"
+        },
+        {
+          "trial_id": "c8706ae8c194c06a",
+          "item_id": "E059"
+        },
+        {
+          "trial_id": "96b2d65cf5da35ab",
+          "item_id": "E050"
+        },
+        {
+          "trial_id": "279ba4c00f0237b7",
+          "item_id": "E049"
+        },
+        {
+          "trial_id": "ff0dfebd2f4c6717",
+          "item_id": "E084"
+        },
+        {
+          "trial_id": "314403f185e4c30f",
+          "item_id": "E054"
+        },
+        {
+          "trial_id": "e740b84aee395250",
+          "item_id": "E005"
+        },
+        {
+          "trial_id": "abbe1fc1760c4e8a",
+          "item_id": "E031"
+        },
+        {
+          "trial_id": "d6b9c18a4b926d2e",
+          "item_id": "E067"
+        },
+        {
+          "trial_id": "ca317e30de1e3fad",
+          "item_id": "E073"
+        },
+        {
+          "trial_id": "a39c250c2a7dd32a",
+          "item_id": "E053"
+        },
+        {
+          "trial_id": "9a192b56f5dbfd71",
+          "item_id": "E043"
+        },
+        {
+          "trial_id": "36424b99a81cc36c",
+          "item_id": "E014"
+        }
+      ]
+    },
+    {
+      "id": "B16",
+      "trials": [
+        {
+          "trial_id": "e82f2bae6a135612",
+          "item_id": "E003"
+        },
+        {
+          "trial_id": "6c29a6a8334f6b4c",
+          "item_id": "E001"
+        },
+        {
+          "trial_id": "eb7642db3fef8756",
+          "item_id": "E035"
+        },
+        {
+          "trial_id": "83c83eac21738b0f",
+          "item_id": "E083"
+        },
+        {
+          "trial_id": "fba68f6b67753791",
+          "item_id": "E075"
+        },
+        {
+          "trial_id": "39f21d3df0717c5f",
+          "item_id": "E070"
+        },
+        {
+          "trial_id": "ace367fc5af52446",
+          "item_id": "E040"
+        },
+        {
+          "trial_id": "6edbfb347ccaa0c0",
+          "item_id": "E052"
+        },
+        {
+          "trial_id": "0077792c720cfa18",
+          "item_id": "E018"
+        },
+        {
+          "trial_id": "f484c1eaf3d6b0e7",
+          "item_id": "E029"
+        },
+        {
+          "trial_id": "c96afeeef7f06ec9",
+          "item_id": "E001"
+        },
+        {
+          "trial_id": "655a84704f1aeb4e",
+          "item_id": "E080"
+        },
+        {
+          "trial_id": "dab233070a714578",
+          "item_id": "E009"
+        },
+        {
+          "trial_id": "431508fa443b9300",
+          "item_id": "E060"
+        },
+        {
+          "trial_id": "7ebebc65c7ab400e",
+          "item_id": "E066"
+        },
+        {
+          "trial_id": "3c295a4d6545601e",
+          "item_id": "E045"
+        },
+        {
+          "trial_id": "1d2e489a2217f2ac",
+          "item_id": "E024"
+        },
+        {
+          "trial_id": "1d23db96c58d674c",
+          "item_id": "E016"
+        },
+        {
+          "trial_id": "17769e0cbb32c1d3",
+          "item_id": "E044"
+        },
+        {
+          "trial_id": "1880fd9f2113c78c",
+          "item_id": "E071"
+        },
+        {
+          "trial_id": "4b18b6c0b990a209",
+          "item_id": "E012"
+        },
+        {
+          "trial_id": "2ac6a2e9c40f6cf9",
+          "item_id": "E040"
+        }
+      ]
+    },
+    {
+      "id": "B17",
+      "trials": [
+        {
+          "trial_id": "146a4d43ab7f4bdd",
+          "item_id": "E002"
+        },
+        {
+          "trial_id": "55878e0e5a66ae38",
+          "item_id": "E082"
+        },
+        {
+          "trial_id": "b8b7853d1c7c915b",
+          "item_id": "E021"
+        },
+        {
+          "trial_id": "2eb26d5e3bba17e9",
+          "item_id": "E026"
+        },
+        {
+          "trial_id": "bd870191231046c8",
+          "item_id": "E028"
+        },
+        {
+          "trial_id": "e56b7bd37409315c",
+          "item_id": "E074"
+        },
+        {
+          "trial_id": "522108eeab96a5ad",
+          "item_id": "E006"
+        },
+        {
+          "trial_id": "97df19f98cdc50c4",
+          "item_id": "E057"
+        },
+        {
+          "trial_id": "8733b1d7ad9ee2fe",
+          "item_id": "E004"
+        },
+        {
+          "trial_id": "3d51f285d3ca661c",
+          "item_id": "E025"
+        },
+        {
+          "trial_id": "97ac02ca163b15ad",
+          "item_id": "E082"
+        },
+        {
+          "trial_id": "c594945a3ecb956a",
+          "item_id": "E072"
+        },
+        {
+          "trial_id": "edaa10ac270c91d0",
+          "item_id": "E068"
+        },
+        {
+          "trial_id": "86ce013892ac0fa9",
+          "item_id": "E051"
+        },
+        {
+          "trial_id": "8e848e799071aeb3",
+          "item_id": "E055"
+        },
+        {
+          "trial_id": "468d7fa8600dd608",
+          "item_id": "E064"
+        },
+        {
+          "trial_id": "150db4c0ac8ce46c",
+          "item_id": "E008"
+        },
+        {
+          "trial_id": "478e42d8d9947da5",
+          "item_id": "E061"
+        },
+        {
+          "trial_id": "17e22ae928fb95a5",
+          "item_id": "E033"
+        },
+        {
+          "trial_id": "f1cdd9665fbc513d",
+          "item_id": "E062"
+        },
+        {
+          "trial_id": "84cddd4488fdfd40",
+          "item_id": "E030"
+        },
+        {
+          "trial_id": "64224127b4605bea",
+          "item_id": "E006"
+        }
+      ]
+    },
+    {
+      "id": "B18",
+      "trials": [
+        {
+          "trial_id": "41d4d3a137898f0b",
+          "item_id": "E063"
+        },
+        {
+          "trial_id": "6696ed2b0b49d961",
+          "item_id": "E048"
+        },
+        {
+          "trial_id": "16d887285fadaad0",
+          "item_id": "E039"
+        },
+        {
+          "trial_id": "e7a286b08dbba230",
+          "item_id": "E037"
+        },
+        {
+          "trial_id": "b75713f4a74a25e3",
+          "item_id": "E076"
+        },
+        {
+          "trial_id": "83603dd7c2be45f1",
+          "item_id": "E069"
+        },
+        {
+          "trial_id": "4a6c1ef7d6734d32",
+          "item_id": "E007"
+        },
+        {
+          "trial_id": "c5d1a4da7459ca3f",
+          "item_id": "E041"
+        },
+        {
+          "trial_id": "78eaa9644eb76c17",
+          "item_id": "E020"
+        },
+        {
+          "trial_id": "14e792763dce8bb8",
+          "item_id": "E058"
+        },
+        {
+          "trial_id": "bc005111d371d77f",
+          "item_id": "E048"
+        },
+        {
+          "trial_id": "1105007ac1316ca6",
+          "item_id": "E056"
+        },
+        {
+          "trial_id": "22145c11f84c9e6f",
+          "item_id": "E077"
+        },
+        {
+          "trial_id": "3c5e75e3bf61ebad",
+          "item_id": "E010"
+        },
+        {
+          "trial_id": "74b702c90193e285",
+          "item_id": "E038"
+        },
+        {
+          "trial_id": "57f3f531744f7503",
+          "item_id": "E034"
+        },
+        {
+          "trial_id": "74ab1b4662b38ff3",
+          "item_id": "E022"
+        },
+        {
+          "trial_id": "adf6e72f47106293",
+          "item_id": "E047"
+        },
+        {
+          "trial_id": "0e41475d79792070",
+          "item_id": "E036"
+        },
+        {
+          "trial_id": "b93fe5888278d929",
+          "item_id": "E027"
+        },
+        {
+          "trial_id": "0a0d56546567477c",
+          "item_id": "E017"
+        },
+        {
+          "trial_id": "bee6eed5cc7abb29",
+          "item_id": "E007"
+        }
+      ]
+    },
+    {
+      "id": "B19",
+      "trials": [
+        {
+          "trial_id": "06cefc4d9f70e32e",
+          "item_id": "E081"
+        },
+        {
+          "trial_id": "6bb3f318e3148764",
+          "item_id": "E053"
+        },
+        {
+          "trial_id": "0699053a48251061",
+          "item_id": "E078"
+        },
+        {
+          "trial_id": "a57d38fed0b24f03",
+          "item_id": "E005"
+        },
+        {
+          "trial_id": "7ac54fa9d8f974ac",
+          "item_id": "E049"
+        },
+        {
+          "trial_id": "a430a545fe3ebac9",
+          "item_id": "E059"
+        },
+        {
+          "trial_id": "38dc77b1ae87636a",
+          "item_id": "E043"
+        },
+        {
+          "trial_id": "74fb5ff0e6a9f091",
+          "item_id": "E015"
+        },
+        {
+          "trial_id": "dfe4b5dcdfe08047",
+          "item_id": "E013"
+        },
+        {
+          "trial_id": "b58ee5ab32b7ad1f",
+          "item_id": "E050"
+        },
+        {
+          "trial_id": "c90840bd36545847",
+          "item_id": "E053"
+        },
+        {
+          "trial_id": "7f4683f1f7f889bf",
+          "item_id": "E065"
+        },
+        {
+          "trial_id": "87fd060410bb35b0",
+          "item_id": "E079"
+        },
+        {
+          "trial_id": "303f4601a1752266",
+          "item_id": "E019"
+        },
+        {
+          "trial_id": "bfd64940068bbcd9",
+          "item_id": "E014"
+        },
+        {
+          "trial_id": "cf8fe40b6d84e1fc",
+          "item_id": "E032"
+        },
+        {
+          "trial_id": "6e916c62c7599eab",
+          "item_id": "E031"
+        },
+        {
+          "trial_id": "f41b53795b6e8ee5",
+          "item_id": "E054"
+        },
+        {
+          "trial_id": "24ff5f44243b671b",
+          "item_id": "E067"
+        },
+        {
+          "trial_id": "4144049551a7d455",
+          "item_id": "E046"
+        },
+        {
+          "trial_id": "18d8a75d0abcf6fe",
+          "item_id": "E023"
+        },
+        {
+          "trial_id": "94f08fcaa81175ed",
+          "item_id": "E043"
+        }
+      ]
+    },
+    {
+      "id": "B20",
+      "trials": [
+        {
+          "trial_id": "4214cefd6db7299c",
+          "item_id": "E071"
+        },
+        {
+          "trial_id": "72706efa07287f82",
+          "item_id": "E011"
+        },
+        {
+          "trial_id": "2ee94e8b13af1957",
+          "item_id": "E073"
+        },
+        {
+          "trial_id": "a64024df3b5da22e",
+          "item_id": "E084"
+        },
+        {
+          "trial_id": "3017482d7eef033f",
+          "item_id": "E045"
+        },
+        {
+          "trial_id": "3e05c520626d182e",
+          "item_id": "E018"
+        },
+        {
+          "trial_id": "25b09a3abb344a68",
+          "item_id": "E001"
+        },
+        {
+          "trial_id": "dc09e463f399faee",
+          "item_id": "E044"
+        },
+        {
+          "trial_id": "d91f9dcd86675ce5",
+          "item_id": "E075"
+        },
+        {
+          "trial_id": "241856da767988e0",
+          "item_id": "E040"
+        },
+        {
+          "trial_id": "628674d8daec9f84",
+          "item_id": "E011"
+        },
+        {
+          "trial_id": "7a21435ab2b1bb4b",
+          "item_id": "E052"
+        },
+        {
+          "trial_id": "4bb5c06eb4ab48d2",
+          "item_id": "E016"
+        },
+        {
+          "trial_id": "bb2a3b42a095b87c",
+          "item_id": "E012"
+        },
+        {
+          "trial_id": "992704eea6a70b70",
+          "item_id": "E080"
+        },
+        {
+          "trial_id": "b9edd6f5f11aa553",
+          "item_id": "E029"
+        },
+        {
+          "trial_id": "c106fe5a2d1fe124",
+          "item_id": "E042"
+        },
+        {
+          "trial_id": "2d2e05b961a5276c",
+          "item_id": "E003"
+        },
+        {
+          "trial_id": "04ae6dd9a6a98fc6",
+          "item_id": "E060"
+        },
+        {
+          "trial_id": "e03c9e34abba86f7",
+          "item_id": "E066"
+        },
+        {
+          "trial_id": "e6e375671a3b584f",
+          "item_id": "E083"
+        },
+        {
+          "trial_id": "75e1283239343666",
+          "item_id": "E001"
+        }
+      ]
+    },
+    {
+      "id": "B21",
+      "trials": [
+        {
+          "trial_id": "b805cccf2a96a96f",
+          "item_id": "E070"
+        },
+        {
+          "trial_id": "56930b57af505389",
+          "item_id": "E068"
+        },
+        {
+          "trial_id": "2890487a2bd22588",
+          "item_id": "E025"
+        },
+        {
+          "trial_id": "2225be06329594da",
+          "item_id": "E072"
+        },
+        {
+          "trial_id": "2a6014a28828155c",
+          "item_id": "E028"
+        },
+        {
+          "trial_id": "dc663d508ac0494b",
+          "item_id": "E026"
+        },
+        {
+          "trial_id": "b94003cdada72ac4",
+          "item_id": "E064"
+        },
+        {
+          "trial_id": "350bfe653647f1c4",
+          "item_id": "E055"
+        },
+        {
+          "trial_id": "d79c070f7a3f4b43",
+          "item_id": "E035"
+        },
+        {
+          "trial_id": "fdad79b69cc8f174",
+          "item_id": "E074"
+        },
+        {
+          "trial_id": "028ea900473d7e41",
+          "item_id": "E068"
+        },
+        {
+          "trial_id": "a7118e7c50509eed",
+          "item_id": "E002"
+        },
+        {
+          "trial_id": "6d90fae814baf734",
+          "item_id": "E030"
+        },
+        {
+          "trial_id": "2253bb3e2793934e",
+          "item_id": "E051"
+        },
+        {
+          "trial_id": "cb07768e4396acfd",
+          "item_id": "E057"
+        },
+        {
+          "trial_id": "aaa2624a6e1fd09b",
+          "item_id": "E008"
+        },
+        {
+          "trial_id": "51d68e11e34c6a93",
+          "item_id": "E006"
+        },
+        {
+          "trial_id": "4644bab962fed481",
+          "item_id": "E024"
+        },
+        {
+          "trial_id": "feca0521cbd7deb9",
+          "item_id": "E004"
+        },
+        {
+          "trial_id": "0e7eb406e2a01acc",
+          "item_id": "E062"
+        },
+        {
+          "trial_id": "a4004dc13b683bfe",
+          "item_id": "E009"
+        },
+        {
+          "trial_id": "06d19fbffac8fdad",
+          "item_id": "E064"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "seed": 20261015,
+  "inventory": [
+    {
+      "dataset": "4차년도",
+      "csv_sha256": "aac01ba935561d1eacce91bfa4b7961163439b9fc1f8535fee3f8389e85ebd6b",
+      "csv_rows": 14606,
+      "audio_rows": 14590,
+      "duration_seconds": 84718.464,
+      "min_seconds": 0.896,
+      "max_seconds": 44.117333333333335
+    },
+    {
+      "dataset": "5차년도",
+      "csv_sha256": "ae1e757db7e01e9ecbe3ccbaffe4688f695c96e785f56e1d1a0bc97cdc19409f",
+      "csv_rows": 10011,
+      "audio_rows": 10011,
+      "duration_seconds": 70250.83733333333,
+      "min_seconds": 1.28,
+      "max_seconds": 25.045333333333332
+    },
+    {
+      "dataset": "5차년도_2차",
+      "csv_sha256": "2188d5f6c0d8c0bf2436cbe9231347f0285f0dab133ff70b672dff8699593e16",
+      "csv_rows": 19374,
+      "audio_rows": 19374,
+      "duration_seconds": 110107.17866666666,
+      "min_seconds": 1.1093333333333333,
+      "max_seconds": 58.965333333333334
+    }
+  ],
+  "strata": [
+    {
+      "key": "4차년도:0",
+      "population": 2918,
+      "min_duration": 0.896,
+      "max_duration": 3.4133333333333336
+    },
+    {
+      "key": "4차년도:1",
+      "population": 2918,
+      "min_duration": 3.4133333333333336,
+      "max_duration": 4.437333333333333
+    },
+    {
+      "key": "4차년도:2",
+      "population": 2918,
+      "min_duration": 4.437333333333333,
+      "max_duration": 5.674666666666667
+    },
+    {
+      "key": "4차년도:3",
+      "population": 2918,
+      "min_duration": 5.674666666666667,
+      "max_duration": 7.68
+    },
+    {
+      "key": "4차년도:4",
+      "population": 2918,
+      "min_duration": 7.722666666666667,
+      "max_duration": 44.117333333333335
+    },
+    {
+      "key": "5차년도:0",
+      "population": 2002,
+      "min_duration": 1.28,
+      "max_duration": 4.48
+    },
+    {
+      "key": "5차년도:1",
+      "population": 2002,
+      "min_duration": 4.48,
+      "max_duration": 5.717333333333333
+    },
+    {
+      "key": "5차년도:2",
+      "population": 2002,
+      "min_duration": 5.717333333333333,
+      "max_duration": 7.04
+    },
+    {
+      "key": "5차년도:3",
+      "population": 2002,
+      "min_duration": 7.04,
+      "max_duration": 9.130666666666666
+    },
+    {
+      "key": "5차년도:4",
+      "population": 2003,
+      "min_duration": 9.130666666666666,
+      "max_duration": 25.045333333333332
+    },
+    {
+      "key": "5차년도_2차:0",
+      "population": 3874,
+      "min_duration": 1.1093333333333333,
+      "max_duration": 3.6693333333333333
+    },
+    {
+      "key": "5차년도_2차:1",
+      "population": 3875,
+      "min_duration": 3.6693333333333333,
+      "max_duration": 4.778666666666667
+    },
+    {
+      "key": "5차년도_2차:2",
+      "population": 3875,
+      "min_duration": 4.778666666666667,
+      "max_duration": 5.973333333333334
+    },
+    {
+      "key": "5차년도_2차:3",
+      "population": 3875,
+      "min_duration": 5.973333333333334,
+      "max_duration": 7.509333333333333
+    },
+    {
+      "key": "5차년도_2차:4",
+      "population": 3875,
+      "min_duration": 7.509333333333333,
+      "max_duration": 58.965333333333334
+    }
+  ],
+  "samples": [
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e460423c38c123b9ec6d5fb",
+      "audio_path": "4차년도/5e460423c38c123b9ec6d5fb.wav",
+      "duration_seconds": 2.56,
+      "stratum": "4차년도:0",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e33c9dd5807b852d9e0564a",
+      "audio_path": "4차년도/5e33c9dd5807b852d9e0564a.wav",
+      "duration_seconds": 2.56,
+      "stratum": "4차년도:0",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e3638528661d6073410fd11",
+      "audio_path": "4차년도/5e3638528661d6073410fd11.wav",
+      "duration_seconds": 3.029333333333333,
+      "stratum": "4차년도:0",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e40c2352b6c8802f2d85805",
+      "audio_path": "4차년도/5e40c2352b6c8802f2d85805.wav",
+      "duration_seconds": 3.072,
+      "stratum": "4차년도:0",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e2eeb425807b852d9e02991",
+      "audio_path": "4차년도/5e2eeb425807b852d9e02991.wav",
+      "duration_seconds": 3.456,
+      "stratum": "4차년도:1",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e2bf3225807b852d9e023be",
+      "audio_path": "4차년도/5e2bf3225807b852d9e023be.wav",
+      "duration_seconds": 3.498666666666667,
+      "stratum": "4차년도:1",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e40e7089329cb02ef38a565",
+      "audio_path": "4차년도/5e40e7089329cb02ef38a565.wav",
+      "duration_seconds": 3.456,
+      "stratum": "4차년도:1",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e337fcb5807b852d9e04c9d",
+      "audio_path": "4차년도/5e337fcb5807b852d9e04c9d.wav",
+      "duration_seconds": 4.309333333333333,
+      "stratum": "4차년도:1",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e47dcecc38c123b9ec6d712",
+      "audio_path": "4차년도/5e47dcecc38c123b9ec6d712.wav",
+      "duration_seconds": 4.736,
+      "stratum": "4차년도:2",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e35132b5807b852d9e07630",
+      "audio_path": "4차년도/5e35132b5807b852d9e07630.wav",
+      "duration_seconds": 5.333333333333333,
+      "stratum": "4차년도:2",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e37d4d405fef317e874c060",
+      "audio_path": "4차년도/5e37d4d405fef317e874c060.wav",
+      "duration_seconds": 5.12,
+      "stratum": "4차년도:2",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e36ebe57995ef170fc0edba",
+      "audio_path": "4차년도/5e36ebe57995ef170fc0edba.wav",
+      "duration_seconds": 5.077333333333334,
+      "stratum": "4차년도:2",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e37bd94dbc4b7182a6a9c60",
+      "audio_path": "4차년도/5e37bd94dbc4b7182a6a9c60.wav",
+      "duration_seconds": 7.168,
+      "stratum": "4차년도:3",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e37989305fef317e874bcf1",
+      "audio_path": "4차년도/5e37989305fef317e874bcf1.wav",
+      "duration_seconds": 7.466666666666667,
+      "stratum": "4차년도:3",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e48924c963e443aee02b370",
+      "audio_path": "4차년도/5e48924c963e443aee02b370.wav",
+      "duration_seconds": 7.594666666666667,
+      "stratum": "4차년도:3",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e37a974dbc4b7182a6a9b5c",
+      "audio_path": "4차년도/5e37a974dbc4b7182a6a9b5c.wav",
+      "duration_seconds": 7.381333333333333,
+      "stratum": "4차년도:3",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e4635bdf2fe7a3b1d544a00",
+      "audio_path": "4차년도/5e4635bdf2fe7a3b1d544a00.wav",
+      "duration_seconds": 15.104,
+      "stratum": "4차년도:4",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e4815f58849ac3aacea5208",
+      "audio_path": "4차년도/5e4815f58849ac3aacea5208.wav",
+      "duration_seconds": 15.104,
+      "stratum": "4차년도:4",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e30025a5807b852d9e02cf3",
+      "audio_path": "4차년도/5e30025a5807b852d9e02cf3.wav",
+      "duration_seconds": 9.941333333333333,
+      "stratum": "4차년도:4",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e365d7bee8206179943beed",
+      "audio_path": "4차년도/5e365d7bee8206179943beed.wav",
+      "duration_seconds": 8.789333333333333,
+      "stratum": "4차년도:4",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "4차년도",
+      "wav_id": "5e49df93963e443aee02b5e4",
+      "audio_path": "4차년도/5e49df93963e443aee02b5e4.wav",
+      "duration_seconds": 44.117333333333335,
+      "stratum": null,
+      "diagnostic_only": true
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5f031f82b140144dfcfede55",
+      "audio_path": "5차년도/5f031f82b140144dfcfede55.wav",
+      "duration_seconds": 4.224,
+      "stratum": "5차년도:0",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5f0acdf8b140144dfcff22cf",
+      "audio_path": "5차년도/5f0acdf8b140144dfcff22cf.wav",
+      "duration_seconds": 3.7546666666666666,
+      "stratum": "5차년도:0",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5ef69c73497740547350b968",
+      "audio_path": "5차년도/5ef69c73497740547350b968.wav",
+      "duration_seconds": 4.096,
+      "stratum": "5차년도:0",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5f0d393fb140144dfcff3409",
+      "audio_path": "5차년도/5f0d393fb140144dfcff3409.wav",
+      "duration_seconds": 4.309333333333333,
+      "stratum": "5차년도:0",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5f007977704f492ee12560ef",
+      "audio_path": "5차년도/5f007977704f492ee12560ef.wav",
+      "duration_seconds": 5.632,
+      "stratum": "5차년도:1",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5ed0bd7e1dcf350eeded49d0",
+      "audio_path": "5차년도/5ed0bd7e1dcf350eeded49d0.wav",
+      "duration_seconds": 4.565333333333333,
+      "stratum": "5차년도:1",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5ec3cc0e7e21a10eee253365",
+      "audio_path": "5차년도/5ec3cc0e7e21a10eee253365.wav",
+      "duration_seconds": 4.8213333333333335,
+      "stratum": "5차년도:1",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5ece068e1dcf350eeded47ea",
+      "audio_path": "5차년도/5ece068e1dcf350eeded47ea.wav",
+      "duration_seconds": 5.205333333333333,
+      "stratum": "5차년도:1",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5ed49c1c1dcf350eeded4c29",
+      "audio_path": "5차년도/5ed49c1c1dcf350eeded4c29.wav",
+      "duration_seconds": 5.973333333333334,
+      "stratum": "5차년도:2",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5eff1d73704f492ee1255144",
+      "audio_path": "5차년도/5eff1d73704f492ee1255144.wav",
+      "duration_seconds": 5.802666666666667,
+      "stratum": "5차년도:2",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5f047c6db140144dfcfef04d",
+      "audio_path": "5차년도/5f047c6db140144dfcfef04d.wav",
+      "duration_seconds": 6.570666666666667,
+      "stratum": "5차년도:2",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5ece5b979aa8ea0eec53ef40",
+      "audio_path": "5차년도/5ece5b979aa8ea0eec53ef40.wav",
+      "duration_seconds": 6.101333333333334,
+      "stratum": "5차년도:2",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5f0d9f9fb140144dfcff3917",
+      "audio_path": "5차년도/5f0d9f9fb140144dfcff3917.wav",
+      "duration_seconds": 7.125333333333334,
+      "stratum": "5차년도:3",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5ed7779fc90a530ee56b5d8a",
+      "audio_path": "5차년도/5ed7779fc90a530ee56b5d8a.wav",
+      "duration_seconds": 7.637333333333333,
+      "stratum": "5차년도:3",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5f032339b140144dfcfede8f",
+      "audio_path": "5차년도/5f032339b140144dfcfede8f.wav",
+      "duration_seconds": 8.32,
+      "stratum": "5차년도:3",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5f013ee0704f492ee12565f8",
+      "audio_path": "5차년도/5f013ee0704f492ee12565f8.wav",
+      "duration_seconds": 9.002666666666666,
+      "stratum": "5차년도:3",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5f112cfdb140144dfcff560f",
+      "audio_path": "5차년도/5f112cfdb140144dfcff560f.wav",
+      "duration_seconds": 9.984,
+      "stratum": "5차년도:4",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5f012311704f492ee12565b9",
+      "audio_path": "5차년도/5f012311704f492ee12565b9.wav",
+      "duration_seconds": 10.112,
+      "stratum": "5차년도:4",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5f1128e3b140144dfcff55df",
+      "audio_path": "5차년도/5f1128e3b140144dfcff55df.wav",
+      "duration_seconds": 12.032,
+      "stratum": "5차년도:4",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5ed5d5d1c90a530ee56b5c06",
+      "audio_path": "5차년도/5ed5d5d1c90a530ee56b5c06.wav",
+      "duration_seconds": 10.709333333333333,
+      "stratum": "5차년도:4",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도",
+      "wav_id": "5ece4fff7e21a10eee2535f9",
+      "audio_path": "5차년도/5ece4fff7e21a10eee2535f9.wav",
+      "duration_seconds": 25.045333333333332,
+      "stratum": null,
+      "diagnostic_only": true
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5f621ebf3bd6941613f6d5bc",
+      "audio_path": "5차년도_2차/5f621ebf3bd6941613f6d5bc.wav",
+      "duration_seconds": 2.3893333333333335,
+      "stratum": "5차년도_2차:0",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5fb893e7cb503578af9edbd9",
+      "audio_path": "5차년도_2차/5fb893e7cb503578af9edbd9.wav",
+      "duration_seconds": 3.541333333333333,
+      "stratum": "5차년도_2차:0",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5f62d82bb878131628349e43",
+      "audio_path": "5차년도_2차/5f62d82bb878131628349e43.wav",
+      "duration_seconds": 1.7493333333333334,
+      "stratum": "5차년도_2차:0",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5fb8e879cb503578af9eddd3",
+      "audio_path": "5차년도_2차/5fb8e879cb503578af9eddd3.wav",
+      "duration_seconds": 1.8773333333333333,
+      "stratum": "5차년도_2차:0",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5fbc44f8cb503578af9ee5f7",
+      "audio_path": "5차년도_2차/5fbc44f8cb503578af9ee5f7.wav",
+      "duration_seconds": 4.48,
+      "stratum": "5차년도_2차:1",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5f656028f8fac448cc0a587a",
+      "audio_path": "5차년도_2차/5f656028f8fac448cc0a587a.wav",
+      "duration_seconds": 4.650666666666667,
+      "stratum": "5차년도_2차:1",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5f9a2882f8fac448cc0a877b",
+      "audio_path": "5차년도_2차/5f9a2882f8fac448cc0a877b.wav",
+      "duration_seconds": 4.778666666666667,
+      "stratum": "5차년도_2차:1",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5f63814c54b2361621284d9d",
+      "audio_path": "5차년도_2차/5f63814c54b2361621284d9d.wav",
+      "duration_seconds": 4.778666666666667,
+      "stratum": "5차년도_2차:1",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5fbb65c94c55eb78bd7ce5ab",
+      "audio_path": "5차년도_2차/5fbb65c94c55eb78bd7ce5ab.wav",
+      "duration_seconds": 5.888,
+      "stratum": "5차년도_2차:2",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5f980298f8fac448cc0a83c9",
+      "audio_path": "5차년도_2차/5f980298f8fac448cc0a83c9.wav",
+      "duration_seconds": 5.76,
+      "stratum": "5차년도_2차:2",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5fba3d7f4c55eb78bd7ce2d2",
+      "audio_path": "5차년도_2차/5fba3d7f4c55eb78bd7ce2d2.wav",
+      "duration_seconds": 4.778666666666667,
+      "stratum": "5차년도_2차:2",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5f937a919e04b149046cddd9",
+      "audio_path": "5차년도_2차/5f937a919e04b149046cddd9.wav",
+      "duration_seconds": 5.418666666666667,
+      "stratum": "5차년도_2차:2",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5f71e9a99e04b149046cbfd2",
+      "audio_path": "5차년도_2차/5f71e9a99e04b149046cbfd2.wav",
+      "duration_seconds": 6.613333333333333,
+      "stratum": "5차년도_2차:3",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5fbdd59c576e9378b67ad298",
+      "audio_path": "5차년도_2차/5fbdd59c576e9378b67ad298.wav",
+      "duration_seconds": 6.570666666666667,
+      "stratum": "5차년도_2차:3",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5fbb6f3544697678c497b77d",
+      "audio_path": "5차년도_2차/5fbb6f3544697678c497b77d.wav",
+      "duration_seconds": 6.1866666666666665,
+      "stratum": "5차년도_2차:3",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5f87baf7111dfd48d40fe2ce",
+      "audio_path": "5차년도_2차/5f87baf7111dfd48d40fe2ce.wav",
+      "duration_seconds": 7.381333333333333,
+      "stratum": "5차년도_2차:3",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5fbc63ffcb503578af9ee632",
+      "audio_path": "5차년도_2차/5fbc63ffcb503578af9ee632.wav",
+      "duration_seconds": 7.509333333333333,
+      "stratum": "5차년도_2차:4",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5f6303ed54b2361621284d07",
+      "audio_path": "5차년도_2차/5f6303ed54b2361621284d07.wav",
+      "duration_seconds": 9.472,
+      "stratum": "5차년도_2차:4",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5f81c9b49e04b149046cc594",
+      "audio_path": "5차년도_2차/5f81c9b49e04b149046cc594.wav",
+      "duration_seconds": 9.301333333333334,
+      "stratum": "5차년도_2차:4",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5fbc80b244697678c497b9ca",
+      "audio_path": "5차년도_2차/5fbc80b244697678c497b9ca.wav",
+      "duration_seconds": 9.514666666666667,
+      "stratum": "5차년도_2차:4",
+      "diagnostic_only": false
+    },
+    {
+      "dataset": "5차년도_2차",
+      "wav_id": "5fba3c67576e9378b67ac87e",
+      "audio_path": "5차년도_2차/5fba3c67576e9378b67ac87e.wav",
+      "duration_seconds": 58.965333333333334,
+      "stratum": null,
+      "diagnostic_only": true
+    }
+  ]
+}

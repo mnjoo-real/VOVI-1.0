@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "notebook_sha256": "5790f02d1d15c100b2ad239f4871a814f870f14cc392ac85624d99dc674388ca",
+  "code_cells_compile": 6,
+  "package_crc_ok": true,
+  "bundled_scripts_match_current_source": true,
+  "baseline_manifest_exact_match": true,
+  "baseline_records": 43975,
+  "gpu_execution_performed": false
+}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "models": 18,
+  "head_measurements": 16200,
+  "audio_measurements": 270,
+  "checks": [
+    "All 18 checkpoint hashes match previously verified models",
+    "All raw timing counts match declared repetitions",
+    "Nonnegative stages sum to total",
+    "RTF calculated from audio duration",
+    "Summary statistics independently recomputed",
+    "Identical decisions across timing repeats",
+    "18 individual latency sections and summary table; all links exist"
+  ]
+}

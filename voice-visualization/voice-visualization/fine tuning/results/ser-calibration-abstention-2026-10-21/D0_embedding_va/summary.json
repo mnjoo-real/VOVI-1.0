@@ -1,0 +1,902 @@
+{
+  "dataset": "D0",
+  "mode": "VA+Embedding",
+  "parameters": {
+    "temperature": 1.0460698924713003,
+    "fit_soft_nll": 1.1944825347301375,
+    "raw_fit_soft_nll": 1.195383730909013,
+    "boundary": false,
+    "optimizer_success": true,
+    "policy": {
+      "confidence": 0.4,
+      "margin": 0.15,
+      "force_abstain": false,
+      "dev_accepted_all": 2368,
+      "dev_accepted_hard": 2066,
+      "dev_wa": 0.8010648596321394
+    }
+  },
+  "calibration": {
+    "raw": {
+      "n": 6585,
+      "soft_nll": 1.2051714327166403,
+      "soft_brier": 0.23331213006218046,
+      "soft_top_ece": 0.01841324390997203,
+      "soft_classwise_ece": 0.012598882151997965,
+      "hard_top_ece": 0.09400199415642303,
+      "soft_reliability_bins": [
+        {
+          "bin": 0,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 0,
+          "confidence": null,
+          "observed": null
+        },
+        {
+          "bin": 1,
+          "low": 0.06666666666666667,
+          "high": 0.13333333333333333,
+          "n": 0,
+          "confidence": null,
+          "observed": null
+        },
+        {
+          "bin": 2,
+          "low": 0.13333333333333333,
+          "high": 0.2,
+          "n": 4,
+          "confidence": 0.19034779708934624,
+          "observed": 0.1
+        },
+        {
+          "bin": 3,
+          "low": 0.2,
+          "high": 0.26666666666666666,
+          "n": 105,
+          "confidence": 0.24660539622167785,
+          "observed": 0.2438095238095238
+        },
+        {
+          "bin": 4,
+          "low": 0.26666666666666666,
+          "high": 0.3333333333333333,
+          "n": 467,
+          "confidence": 0.30458305945074465,
+          "observed": 0.3173447537473233
+        },
+        {
+          "bin": 5,
+          "low": 0.3333333333333333,
+          "high": 0.4,
+          "n": 730,
+          "confidence": 0.36886041911109974,
+          "observed": 0.34958904109589045
+        },
+        {
+          "bin": 6,
+          "low": 0.4,
+          "high": 0.4666666666666667,
+          "n": 845,
+          "confidence": 0.4336078268390797,
+          "observed": 0.41633136094674555
+        },
+        {
+          "bin": 7,
+          "low": 0.4666666666666667,
+          "high": 0.5333333333333333,
+          "n": 804,
+          "confidence": 0.498876268194297,
+          "observed": 0.47611940298507466
+        },
+        {
+          "bin": 8,
+          "low": 0.5333333333333333,
+          "high": 0.6,
+          "n": 739,
+          "confidence": 0.5654197800045648,
+          "observed": 0.53531799729364
+        },
+        {
+          "bin": 9,
+          "low": 0.6,
+          "high": 0.6666666666666666,
+          "n": 613,
+          "confidence": 0.6328040523156989,
+          "observed": 0.5970636215334421
+        },
+        {
+          "bin": 10,
+          "low": 0.6666666666666666,
+          "high": 0.7333333333333333,
+          "n": 556,
+          "confidence": 0.7002832161920616,
+          "observed": 0.6863309352517986
+        },
+        {
+          "bin": 11,
+          "low": 0.7333333333333333,
+          "high": 0.8,
+          "n": 579,
+          "confidence": 0.7667734686600106,
+          "observed": 0.7544041450777201
+        },
+        {
+          "bin": 12,
+          "low": 0.8,
+          "high": 0.8666666666666667,
+          "n": 487,
+          "confidence": 0.8343809906686436,
+          "observed": 0.8205338809034908
+        },
+        {
+          "bin": 13,
+          "low": 0.8666666666666667,
+          "high": 0.9333333333333333,
+          "n": 459,
+          "confidence": 0.8976412497757184,
+          "observed": 0.8989106753812637
+        },
+        {
+          "bin": 14,
+          "low": 0.9333333333333333,
+          "high": 1.0,
+          "n": 197,
+          "confidence": 0.9549559086178369,
+          "observed": 0.9614213197969542
+        }
+      ],
+      "hard_reliability_bins": [
+        {
+          "bin": 0,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 0,
+          "confidence": null,
+          "observed": null
+        },
+        {
+          "bin": 1,
+          "low": 0.06666666666666667,
+          "high": 0.13333333333333333,
+          "n": 0,
+          "confidence": null,
+          "observed": null
+        },
+        {
+          "bin": 2,
+          "low": 0.13333333333333333,
+          "high": 0.2,
+          "n": 3,
+          "confidence": 0.18767206382084578,
+          "observed": 0.0
+        },
+        {
+          "bin": 3,
+          "low": 0.2,
+          "high": 0.26666666666666666,
+          "n": 68,
+          "confidence": 0.24504059508453124,
+          "observed": 0.3088235294117647
+        },
+        {
+          "bin": 4,
+          "low": 0.26666666666666666,
+          "high": 0.3333333333333333,
+          "n": 321,
+          "confidence": 0.3052890811295254,
+          "observed": 0.3956386292834891
+        },
+        {
+          "bin": 5,
+          "low": 0.3333333333333333,
+          "high": 0.4,
+          "n": 541,
+          "confidence": 0.3698581494496663,
+          "observed": 0.4121996303142329
+        },
+        {
+          "bin": 6,
+          "low": 0.4,
+          "high": 0.4666666666666667,
+          "n": 650,
+          "confidence": 0.43389454176836634,
+          "observed": 0.5276923076923077
+        },
+        {
+          "bin": 7,
+          "low": 0.4666666666666667,
+          "high": 0.5333333333333333,
+          "n": 649,
+          "confidence": 0.4989611288636127,
+          "observed": 0.5993836671802774
+        },
+        {
+          "bin": 8,
+          "low": 0.5333333333333333,
+          "high": 0.6,
+          "n": 588,
+          "confidence": 0.5656176913561599,
+          "observed": 0.6683673469387755
+        },
+        {
+          "bin": 9,
+          "low": 0.6,
+          "high": 0.6666666666666666,
+          "n": 527,
+          "confidence": 0.6331417331958941,
+          "observed": 0.7343453510436433
+        },
+        {
+          "bin": 10,
+          "low": 0.6666666666666666,
+          "high": 0.7333333333333333,
+          "n": 501,
+          "confidence": 0.7002185446409755,
+          "observed": 0.8163672654690619
+        },
+        {
+          "bin": 11,
+          "low": 0.7333333333333333,
+          "high": 0.8,
+          "n": 530,
+          "confidence": 0.7666023306131385,
+          "observed": 0.9037735849056604
+        },
+        {
+          "bin": 12,
+          "low": 0.8,
+          "high": 0.8666666666666667,
+          "n": 460,
+          "confidence": 0.8346995327079133,
+          "observed": 0.9304347826086956
+        },
+        {
+          "bin": 13,
+          "low": 0.8666666666666667,
+          "high": 0.9333333333333333,
+          "n": 449,
+          "confidence": 0.8977731419223274,
+          "observed": 0.977728285077951
+        },
+        {
+          "bin": 14,
+          "low": 0.9333333333333333,
+          "high": 1.0,
+          "n": 194,
+          "confidence": 0.9551932953972904,
+          "observed": 0.9948453608247423
+        }
+      ]
+    },
+    "calibrated": {
+      "n": 6585,
+      "soft_nll": 1.2038196922801332,
+      "soft_brier": 0.23298255860915873,
+      "soft_top_ece": 0.013660235048469149,
+      "soft_classwise_ece": 0.01171485743198096,
+      "hard_top_ece": 0.10886851346394621,
+      "soft_reliability_bins": [
+        {
+          "bin": 0,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 0,
+          "confidence": null,
+          "observed": null
+        },
+        {
+          "bin": 1,
+          "low": 0.06666666666666667,
+          "high": 0.13333333333333333,
+          "n": 0,
+          "confidence": null,
+          "observed": null
+        },
+        {
+          "bin": 2,
+          "low": 0.13333333333333333,
+          "high": 0.2,
+          "n": 4,
+          "confidence": 0.1882768457628614,
+          "observed": 0.1
+        },
+        {
+          "bin": 3,
+          "low": 0.2,
+          "high": 0.26666666666666666,
+          "n": 127,
+          "confidence": 0.24625035919645905,
+          "observed": 0.2677165354330709
+        },
+        {
+          "bin": 4,
+          "low": 0.26666666666666666,
+          "high": 0.3333333333333333,
+          "n": 528,
+          "confidence": 0.30456571527154536,
+          "observed": 0.32045454545454544
+        },
+        {
+          "bin": 5,
+          "low": 0.3333333333333333,
+          "high": 0.4,
+          "n": 775,
+          "confidence": 0.3689595607871991,
+          "observed": 0.3548387096774194
+        },
+        {
+          "bin": 6,
+          "low": 0.4,
+          "high": 0.4666666666666667,
+          "n": 879,
+          "confidence": 0.4332308662033828,
+          "observed": 0.42116040955631406
+        },
+        {
+          "bin": 7,
+          "low": 0.4666666666666667,
+          "high": 0.5333333333333333,
+          "n": 834,
+          "confidence": 0.4990005884358984,
+          "observed": 0.5067146282973621
+        },
+        {
+          "bin": 8,
+          "low": 0.5333333333333333,
+          "high": 0.6,
+          "n": 721,
+          "confidence": 0.5650919348094764,
+          "observed": 0.5375866851595007
+        },
+        {
+          "bin": 9,
+          "low": 0.6,
+          "high": 0.6666666666666666,
+          "n": 604,
+          "confidence": 0.6319698578130309,
+          "observed": 0.6208609271523179
+        },
+        {
+          "bin": 10,
+          "low": 0.6666666666666666,
+          "high": 0.7333333333333333,
+          "n": 568,
+          "confidence": 0.6999661341172317,
+          "observed": 0.7151408450704225
+        },
+        {
+          "bin": 11,
+          "low": 0.7333333333333333,
+          "high": 0.8,
+          "n": 530,
+          "confidence": 0.7649834206585115,
+          "observed": 0.7622641509433963
+        },
+        {
+          "bin": 12,
+          "low": 0.8,
+          "high": 0.8666666666666667,
+          "n": 490,
+          "confidence": 0.8335736641537511,
+          "observed": 0.846530612244898
+        },
+        {
+          "bin": 13,
+          "low": 0.8666666666666667,
+          "high": 0.9333333333333333,
+          "n": 378,
+          "confidence": 0.8970296607805986,
+          "observed": 0.9095238095238095
+        },
+        {
+          "bin": 14,
+          "low": 0.9333333333333333,
+          "high": 1.0,
+          "n": 147,
+          "confidence": 0.9522196410312357,
+          "observed": 0.9714285714285715
+        }
+      ],
+      "hard_reliability_bins": [
+        {
+          "bin": 0,
+          "low": 0.0,
+          "high": 0.06666666666666667,
+          "n": 0,
+          "confidence": null,
+          "observed": null
+        },
+        {
+          "bin": 1,
+          "low": 0.06666666666666667,
+          "high": 0.13333333333333333,
+          "n": 0,
+          "confidence": null,
+          "observed": null
+        },
+        {
+          "bin": 2,
+          "low": 0.13333333333333333,
+          "high": 0.2,
+          "n": 3,
+          "confidence": 0.18572556780112193,
+          "observed": 0.0
+        },
+        {
+          "bin": 3,
+          "low": 0.2,
+          "high": 0.26666666666666666,
+          "n": 82,
+          "confidence": 0.2450407721519279,
+          "observed": 0.35365853658536583
+        },
+        {
+          "bin": 4,
+          "low": 0.26666666666666666,
+          "high": 0.3333333333333333,
+          "n": 360,
+          "confidence": 0.3048016498972179,
+          "observed": 0.39444444444444443
+        },
+        {
+          "bin": 5,
+          "low": 0.3333333333333333,
+          "high": 0.4,
+          "n": 585,
+          "confidence": 0.36930116092807297,
+          "observed": 0.4222222222222222
+        },
+        {
+          "bin": 6,
+          "low": 0.4,
+          "high": 0.4666666666666667,
+          "n": 681,
+          "confidence": 0.4336348015789262,
+          "observed": 0.5374449339207048
+        },
+        {
+          "bin": 7,
+          "low": 0.4666666666666667,
+          "high": 0.5333333333333333,
+          "n": 671,
+          "confidence": 0.4988286829612159,
+          "observed": 0.639344262295082
+        },
+        {
+          "bin": 8,
+          "low": 0.5333333333333333,
+          "high": 0.6,
+          "n": 586,
+          "confidence": 0.5656480199908677,
+          "observed": 0.6655290102389079
+        },
+        {
+          "bin": 9,
+          "low": 0.6,
+          "high": 0.6666666666666666,
+          "n": 528,
+          "confidence": 0.6325572788761118,
+          "observed": 0.7518939393939394
+        },
+        {
+          "bin": 10,
+          "low": 0.6666666666666666,
+          "high": 0.7333333333333333,
+          "n": 516,
+          "confidence": 0.7001384359023156,
+          "observed": 0.8546511627906976
+        },
+        {
+          "bin": 11,
+          "low": 0.7333333333333333,
+          "high": 0.8,
+          "n": 485,
+          "confidence": 0.7650617364787513,
+          "observed": 0.9010309278350516
+        },
+        {
+          "bin": 12,
+          "low": 0.8,
+          "high": 0.8666666666666667,
+          "n": 469,
+          "confidence": 0.8338776887116297,
+          "observed": 0.9466950959488273
+        },
+        {
+          "bin": 13,
+          "low": 0.8666666666666667,
+          "high": 0.9333333333333333,
+          "n": 368,
+          "confidence": 0.8970519307786402,
+          "observed": 0.9864130434782609
+        },
+        {
+          "bin": 14,
+          "low": 0.9333333333333333,
+          "high": 1.0,
+          "n": 147,
+          "confidence": 0.9522196410312357,
+          "observed": 0.9931972789115646
+        }
+      ]
+    }
+  },
+  "policies": {
+    "raw_all": {
+      "n_all": 6585,
+      "n_displayed_all": 6585,
+      "coverage_all": 1.0,
+      "n_hard": 5481,
+      "n_displayed_hard": 5481,
+      "coverage_hard": 1.0,
+      "conditional": {
+        "n": 5481,
+        "wa": 0.69896004378763,
+        "ua": 0.607492887099821,
+        "macro_f1": 0.6439228395795835,
+        "weighted_f1": 0.6919581020022472,
+        "present_classes": 7
+      },
+      "effective": {
+        "n": 5481,
+        "wa": 0.69896004378763,
+        "ua": 0.607492887099821,
+        "macro_f1": 0.6439228395795835,
+        "weighted_f1": 0.6919581020022472,
+        "present_classes": 7
+      },
+      "per_class_coverage": [
+        {
+          "label": "happiness",
+          "n": 516,
+          "n_displayed": 516,
+          "n_held": 0,
+          "coverage": 1.0
+        },
+        {
+          "label": "angry",
+          "n": 1045,
+          "n_displayed": 1045,
+          "n_held": 0,
+          "coverage": 1.0
+        },
+        {
+          "label": "disgust",
+          "n": 315,
+          "n_displayed": 315,
+          "n_held": 0,
+          "coverage": 1.0
+        },
+        {
+          "label": "fear",
+          "n": 361,
+          "n_displayed": 361,
+          "n_held": 0,
+          "coverage": 1.0
+        },
+        {
+          "label": "neutral",
+          "n": 811,
+          "n_displayed": 811,
+          "n_held": 0,
+          "coverage": 1.0
+        },
+        {
+          "label": "sadness",
+          "n": 2318,
+          "n_displayed": 2318,
+          "n_held": 0,
+          "coverage": 1.0
+        },
+        {
+          "label": "surprise",
+          "n": 115,
+          "n_displayed": 115,
+          "n_held": 0,
+          "coverage": 1.0
+        }
+      ]
+    },
+    "calibrated_all": {
+      "n_all": 6585,
+      "n_displayed_all": 6585,
+      "coverage_all": 1.0,
+      "n_hard": 5481,
+      "n_displayed_hard": 5481,
+      "coverage_hard": 1.0,
+      "conditional": {
+        "n": 5481,
+        "wa": 0.69896004378763,
+        "ua": 0.607492887099821,
+        "macro_f1": 0.6439228395795835,
+        "weighted_f1": 0.6919581020022472,
+        "present_classes": 7
+      },
+      "effective": {
+        "n": 5481,
+        "wa": 0.69896004378763,
+        "ua": 0.607492887099821,
+        "macro_f1": 0.6439228395795835,
+        "weighted_f1": 0.6919581020022472,
+        "present_classes": 7
+      },
+      "per_class_coverage": [
+        {
+          "label": "happiness",
+          "n": 516,
+          "n_displayed": 516,
+          "n_held": 0,
+          "coverage": 1.0
+        },
+        {
+          "label": "angry",
+          "n": 1045,
+          "n_displayed": 1045,
+          "n_held": 0,
+          "coverage": 1.0
+        },
+        {
+          "label": "disgust",
+          "n": 315,
+          "n_displayed": 315,
+          "n_held": 0,
+          "coverage": 1.0
+        },
+        {
+          "label": "fear",
+          "n": 361,
+          "n_displayed": 361,
+          "n_held": 0,
+          "coverage": 1.0
+        },
+        {
+          "label": "neutral",
+          "n": 811,
+          "n_displayed": 811,
+          "n_held": 0,
+          "coverage": 1.0
+        },
+        {
+          "label": "sadness",
+          "n": 2318,
+          "n_displayed": 2318,
+          "n_held": 0,
+          "coverage": 1.0
+        },
+        {
+          "label": "surprise",
+          "n": 115,
+          "n_displayed": 115,
+          "n_held": 0,
+          "coverage": 1.0
+        }
+      ]
+    },
+    "raw_fixed": {
+      "n_all": 6585,
+      "n_displayed_all": 2415,
+      "coverage_all": 0.36674259681093396,
+      "n_hard": 5481,
+      "n_displayed_hard": 2255,
+      "coverage_hard": 0.411421273490239,
+      "conditional": {
+        "n": 2255,
+        "wa": 0.9055432372505543,
+        "ua": 0.8152252869480969,
+        "macro_f1": 0.8551439428913066,
+        "weighted_f1": 0.9025447867706526,
+        "present_classes": 7
+      },
+      "effective": {
+        "n": 5481,
+        "wa": 0.3725597518700967,
+        "ua": 0.26665204429670514,
+        "macro_f1": 0.3932567516879643,
+        "weighted_f1": 0.5006822772047143,
+        "present_classes": 7
+      },
+      "per_class_coverage": [
+        {
+          "label": "happiness",
+          "n": 516,
+          "n_displayed": 208,
+          "n_held": 308,
+          "coverage": 0.40310077519379844
+        },
+        {
+          "label": "angry",
+          "n": 1045,
+          "n_displayed": 311,
+          "n_held": 734,
+          "coverage": 0.2976076555023923
+        },
+        {
+          "label": "disgust",
+          "n": 315,
+          "n_displayed": 73,
+          "n_held": 242,
+          "coverage": 0.23174603174603176
+        },
+        {
+          "label": "fear",
+          "n": 361,
+          "n_displayed": 106,
+          "n_held": 255,
+          "coverage": 0.29362880886426596
+        },
+        {
+          "label": "neutral",
+          "n": 811,
+          "n_displayed": 167,
+          "n_held": 644,
+          "coverage": 0.2059186189889026
+        },
+        {
+          "label": "sadness",
+          "n": 2318,
+          "n_displayed": 1370,
+          "n_held": 948,
+          "coverage": 0.5910267471958585
+        },
+        {
+          "label": "surprise",
+          "n": 115,
+          "n_displayed": 20,
+          "n_held": 95,
+          "coverage": 0.17391304347826086
+        }
+      ]
+    },
+    "calibrated_fixed": {
+      "n_all": 6585,
+      "n_displayed_all": 2250,
+      "coverage_all": 0.3416856492027335,
+      "n_hard": 5481,
+      "n_displayed_hard": 2110,
+      "coverage_hard": 0.38496624703521254,
+      "conditional": {
+        "n": 2110,
+        "wa": 0.9132701421800948,
+        "ua": 0.8134997496638047,
+        "macro_f1": 0.8535322860047473,
+        "weighted_f1": 0.910151418503833,
+        "present_classes": 7
+      },
+      "effective": {
+        "n": 5481,
+        "wa": 0.35157817916438605,
+        "ua": 0.242665940875385,
+        "macro_f1": 0.36239050360160363,
+        "weighted_f1": 0.4785588006783677,
+        "present_classes": 7
+      },
+      "per_class_coverage": [
+        {
+          "label": "happiness",
+          "n": 516,
+          "n_displayed": 188,
+          "n_held": 328,
+          "coverage": 0.3643410852713178
+        },
+        {
+          "label": "angry",
+          "n": 1045,
+          "n_displayed": 289,
+          "n_held": 756,
+          "coverage": 0.276555023923445
+        },
+        {
+          "label": "disgust",
+          "n": 315,
+          "n_displayed": 63,
+          "n_held": 252,
+          "coverage": 0.2
+        },
+        {
+          "label": "fear",
+          "n": 361,
+          "n_displayed": 92,
+          "n_held": 269,
+          "coverage": 0.2548476454293629
+        },
+        {
+          "label": "neutral",
+          "n": 811,
+          "n_displayed": 141,
+          "n_held": 670,
+          "coverage": 0.17385943279901356
+        },
+        {
+          "label": "sadness",
+          "n": 2318,
+          "n_displayed": 1321,
+          "n_held": 997,
+          "coverage": 0.5698878343399483
+        },
+        {
+          "label": "surprise",
+          "n": 115,
+          "n_displayed": 16,
+          "n_held": 99,
+          "coverage": 0.1391304347826087
+        }
+      ]
+    },
+    "calibrated_dev_policy": {
+      "n_all": 6585,
+      "n_displayed_all": 4600,
+      "coverage_all": 0.6985573272589218,
+      "n_hard": 5481,
+      "n_displayed_hard": 4008,
+      "coverage_hard": 0.7312534209085934,
+      "conditional": {
+        "n": 4008,
+        "wa": 0.7936626746506986,
+        "ua": 0.6984252767953014,
+        "macro_f1": 0.7407141270837826,
+        "weighted_f1": 0.7879131012338337,
+        "present_classes": 7
+      },
+      "effective": {
+        "n": 5481,
+        "wa": 0.5803685458857872,
+        "ua": 0.472218159829022,
+        "macro_f1": 0.5826666338757125,
+        "weighted_f1": 0.6562076635826671,
+        "present_classes": 7
+      },
+      "per_class_coverage": [
+        {
+          "label": "happiness",
+          "n": 516,
+          "n_displayed": 363,
+          "n_held": 153,
+          "coverage": 0.7034883720930233
+        },
+        {
+          "label": "angry",
+          "n": 1045,
+          "n_displayed": 708,
+          "n_held": 337,
+          "coverage": 0.6775119617224881
+        },
+        {
+          "label": "disgust",
+          "n": 315,
+          "n_displayed": 186,
+          "n_held": 129,
+          "coverage": 0.5904761904761905
+        },
+        {
+          "label": "fear",
+          "n": 361,
+          "n_displayed": 231,
+          "n_held": 130,
+          "coverage": 0.6398891966759003
+        },
+        {
+          "label": "neutral",
+          "n": 811,
+          "n_displayed": 517,
+          "n_held": 294,
+          "coverage": 0.6374845869297164
+        },
+        {
+          "label": "sadness",
+          "n": 2318,
+          "n_displayed": 1938,
+          "n_held": 380,
+          "coverage": 0.8360655737704918
+        },
+        {
+          "label": "surprise",
+          "n": 115,
+          "n_displayed": 65,
+          "n_held": 50,
+          "coverage": 0.5652173913043478
+        }
+      ]
+    }
+  }
+}

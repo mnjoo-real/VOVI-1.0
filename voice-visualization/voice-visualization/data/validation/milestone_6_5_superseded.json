@@ -1,0 +1,11 @@
+{
+  "version": "milestone_6_5A",
+  "invalid_review_version": "milestone_6_5",
+  "replacement_version": "milestone_6_5r",
+  "reason": "Native compressed-audio seeking played source samples about 2.4–2.6 seconds before the requested canonical time; previous annotations cannot be human-validation evidence.",
+  "preserved_files": {
+    "data/validation/milestone_6_5_review_set.json": "932267bf9c39ca6b091b6c5a6e0fd276539827a21d20c02e449d6c25d12190cb"
+  },
+  "all_previous_browser_answers_invalid": true,
+  "old_answers_migrated": false
+}

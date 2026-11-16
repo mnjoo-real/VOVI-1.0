@@ -1,0 +1,940 @@
+[
+  {
+    "event_id": "emphasis_positive_word_0007_0003",
+    "canonical_word_id": "word_0007_0003",
+    "segment_id": "seg_0007",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "짧은",
+    "start": 39.62,
+    "end": 40.06,
+    "duration": 0.44000000000000483,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.07731783722014332,
+      "f0_hz": 310.08942077621623,
+      "voiced_fraction": 0.05263157894736842,
+      "frame_count": 38,
+      "voiced_frame_count": 2,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 2,
+      "duration_per_syllable": 0.22000000000000242,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#EAAE9E",
+      "font_weight": 700,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 39.62,
+    "focus_end": 40.06,
+    "threshold_margins": {
+      "f0_hz": 20.765760865467428,
+      "rms": 0.007930568028685789
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0007_0003_39.62s.wav",
+      "source_start": 38.12,
+      "source_end": 41.56,
+      "duration": 3.44,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 151704,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0030_0003",
+    "canonical_word_id": "word_0030_0003",
+    "segment_id": "seg_0030",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "번째",
+    "start": 120.9,
+    "end": 121.06,
+    "duration": 0.1599999999999966,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.08044958094585669,
+      "f0_hz": 347.05836208420885,
+      "voiced_fraction": 0.3,
+      "frame_count": 10,
+      "voiced_frame_count": 3,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 2,
+      "duration_per_syllable": 0.0799999999999983,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#E18A73",
+      "font_weight": 700,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 120.9,
+    "focus_end": 121.06,
+    "threshold_margins": {
+      "f0_hz": 57.73470217346005,
+      "rms": 0.01106231175439916
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0030_0003_120.90s.wav",
+      "source_start": 119.4,
+      "source_end": 122.56,
+      "duration": 3.16,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 139356,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0080_0004",
+    "canonical_word_id": "word_0080_0004",
+    "segment_id": "seg_0080",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "토요일",
+    "start": 245.5,
+    "end": 246.0,
+    "duration": 0.5,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.06958446829868255,
+      "f0_hz": 303.8820846259238,
+      "voiced_fraction": 0.022727272727272728,
+      "frame_count": 44,
+      "voiced_frame_count": 1,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 3,
+      "duration_per_syllable": 0.16666666666666666,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#EBB4A5",
+      "font_weight": 700,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 245.5,
+    "focus_end": 246.0,
+    "threshold_margins": {
+      "f0_hz": 14.558424715175022,
+      "rms": 0.00019719910722501566
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0080_0004_245.50s.wav",
+      "source_start": 244.0,
+      "source_end": 247.5,
+      "duration": 3.5,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 154350,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0101_0001",
+    "canonical_word_id": "word_0101_0001",
+    "segment_id": "seg_0101",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "응답하라19구사에서",
+    "start": 295.78,
+    "end": 296.9,
+    "duration": 1.1200000000000045,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.0771631256720419,
+      "f0_hz": 295.23115155842805,
+      "voiced_fraction": 0.009433962264150943,
+      "frame_count": 106,
+      "voiced_frame_count": 1,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 8,
+      "duration_per_syllable": null,
+      "extension_available": false
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#EEBCAF",
+      "font_weight": 700,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 295.78,
+    "focus_end": 296.9,
+    "threshold_margins": {
+      "f0_hz": 5.907491647679251,
+      "rms": 0.007775856480584362
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0101_0001_295.78s.wav",
+      "source_start": 294.28,
+      "source_end": 298.4,
+      "duration": 4.12,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 181692,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0122_0002",
+    "canonical_word_id": "word_0122_0002",
+    "segment_id": "seg_0122",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "창업을",
+    "start": 355.68,
+    "end": 356.24,
+    "duration": 0.5600000000000023,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.07168823526688922,
+      "f0_hz": 295.23115155842805,
+      "voiced_fraction": 0.24,
+      "frame_count": 50,
+      "voiced_frame_count": 12,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 3,
+      "duration_per_syllable": 0.18666666666666742,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#EEBCAF",
+      "font_weight": 700,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 355.68,
+    "focus_end": 356.24,
+    "threshold_margins": {
+      "f0_hz": 5.907491647679251,
+      "rms": 0.00230096607543169
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0122_0002_355.68s.wav",
+      "source_start": 354.18,
+      "source_end": 357.74,
+      "duration": 3.56,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 156996,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0146_0002",
+    "canonical_word_id": "word_0146_0002",
+    "segment_id": "seg_0146",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "창업을",
+    "start": 411.88,
+    "end": 412.56,
+    "duration": 0.6800000000000068,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.0714215334027035,
+      "f0_hz": 335.23628019429054,
+      "voiced_fraction": 0.2903225806451613,
+      "frame_count": 62,
+      "voiced_frame_count": 18,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 3,
+      "duration_per_syllable": 0.22666666666666893,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#E49680",
+      "font_weight": 700,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 411.88,
+    "focus_end": 412.56,
+    "threshold_margins": {
+      "f0_hz": 45.91262028354174,
+      "rms": 0.002034264211245973
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0146_0002_411.88s.wav",
+      "source_start": 410.38,
+      "source_end": 414.06,
+      "duration": 3.68,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 162288,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0152_0001",
+    "canonical_word_id": "word_0152_0001",
+    "segment_id": "seg_0152",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "인정받고",
+    "start": 421.08,
+    "end": 421.76,
+    "duration": 0.6800000000000068,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.08154882506027787,
+      "f0_hz": 295.23115155842805,
+      "voiced_fraction": 0.20967741935483872,
+      "frame_count": 62,
+      "voiced_frame_count": 13,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 4,
+      "duration_per_syllable": 0.1700000000000017,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#EEBCAF",
+      "font_weight": 700,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 421.08,
+    "focus_end": 421.76,
+    "threshold_margins": {
+      "f0_hz": 5.907491647679251,
+      "rms": 0.01216155586882034
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0152_0001_421.08s.wav",
+      "source_start": 419.58,
+      "source_end": 423.26,
+      "duration": 3.68,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 162288,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0162_0002",
+    "canonical_word_id": "word_0162_0002",
+    "segment_id": "seg_0162",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "이런",
+    "start": 444.06,
+    "end": 444.28,
+    "duration": 0.21999999999997044,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.1232476748436298,
+      "f0_hz": 295.23115155842805,
+      "voiced_fraction": 0.1875,
+      "frame_count": 16,
+      "voiced_frame_count": 3,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 2,
+      "duration_per_syllable": 0.10999999999998522,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#EEBCAF",
+      "font_weight": 900,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 444.06,
+    "focus_end": 444.28,
+    "threshold_margins": {
+      "f0_hz": 5.907491647679251,
+      "rms": 0.053860405652172275
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0162_0002_444.06s.wav",
+      "source_start": 442.56,
+      "source_end": 445.78,
+      "duration": 3.22,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 142002,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0173_0001",
+    "canonical_word_id": "word_0173_0001",
+    "segment_id": "seg_0173",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "계속",
+    "start": 466.44,
+    "end": 466.84,
+    "duration": 0.39999999999997726,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.08132462501254938,
+      "f0_hz": 400.97481460606457,
+      "voiced_fraction": 0.08823529411764706,
+      "frame_count": 34,
+      "voiced_frame_count": 3,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 2,
+      "duration_per_syllable": 0.19999999999998863,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#D35634",
+      "font_weight": 700,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 466.44,
+    "focus_end": 466.84,
+    "threshold_margins": {
+      "f0_hz": 111.65115469531577,
+      "rms": 0.011937355821091844
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0173_0001_466.44s.wav",
+      "source_start": 464.94,
+      "source_end": 468.34,
+      "duration": 3.4,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 149940,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0178_0003",
+    "canonical_word_id": "word_0178_0003",
+    "segment_id": "seg_0178",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "번째",
+    "start": 476.8,
+    "end": 477.02,
+    "duration": 0.21999999999997044,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.07691194406493167,
+      "f0_hz": 290.159257083858,
+      "voiced_fraction": 0.1875,
+      "frame_count": 16,
+      "voiced_frame_count": 3,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 2,
+      "duration_per_syllable": 0.10999999999998522,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#EFC1B5",
+      "font_weight": 700,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 476.8,
+    "focus_end": 477.02,
+    "threshold_margins": {
+      "f0_hz": 0.8355971731091927,
+      "rms": 0.007524674873474135
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0178_0003_476.80s.wav",
+      "source_start": 475.3,
+      "source_end": 478.52,
+      "duration": 3.22,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 142002,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0189_0002",
+    "canonical_word_id": "word_0189_0002",
+    "segment_id": "seg_0189",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "저도",
+    "start": 494.52,
+    "end": 495.06,
+    "duration": 0.5400000000000205,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.06947303713093955,
+      "f0_hz": 306.6300177481226,
+      "voiced_fraction": 0.041666666666666664,
+      "frame_count": 48,
+      "voiced_frame_count": 2,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 2,
+      "duration_per_syllable": 0.27000000000001023,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#EBB1A2",
+      "font_weight": 700,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 494.52,
+    "focus_end": 495.06,
+    "threshold_margins": {
+      "f0_hz": 17.30635783737381,
+      "rms": 8.576793948202044e-05
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0189_0002_494.52s.wav",
+      "source_start": 493.02,
+      "source_end": 496.56,
+      "duration": 3.54,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 156114,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0192_0001",
+    "canonical_word_id": "word_0192_0001",
+    "segment_id": "seg_0192",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "너무",
+    "start": 499.0,
+    "end": 499.38,
+    "duration": 0.37999999999999545,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.07226625478898444,
+      "f0_hz": 313.6924862891832,
+      "voiced_fraction": 0.3125,
+      "frame_count": 32,
+      "voiced_frame_count": 10,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 2,
+      "duration_per_syllable": 0.18999999999999773,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#E9AA99",
+      "font_weight": 700,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 499.0,
+    "focus_end": 499.38,
+    "threshold_margins": {
+      "f0_hz": 24.36882637843439,
+      "rms": 0.0028789855975269035
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0192_0001_499.00s.wav",
+      "source_start": 497.5,
+      "source_end": 500.88,
+      "duration": 3.38,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 149058,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0292_0002",
+    "canonical_word_id": "word_0292_0002",
+    "segment_id": "seg_0292",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "때",
+    "start": 660.62,
+    "end": 660.76,
+    "duration": 0.13999999999998636,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.10401313766242881,
+      "f0_hz": 302.13185260903833,
+      "voiced_fraction": 0.25,
+      "frame_count": 8,
+      "voiced_frame_count": 2,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 1,
+      "duration_per_syllable": 0.13999999999998636,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#ECB6A7",
+      "font_weight": 900,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 660.62,
+    "focus_end": 660.76,
+    "threshold_margins": {
+      "f0_hz": 12.808192698289531,
+      "rms": 0.03462586847097128
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0292_0002_660.62s.wav",
+      "source_start": 659.12,
+      "source_end": 662.26,
+      "duration": 3.14,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 138474,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  },
+  {
+    "event_id": "emphasis_positive_word_0428_0001",
+    "canonical_word_id": "word_0428_0001",
+    "segment_id": "seg_0428",
+    "category": "emphasis",
+    "subgroup": "positive",
+    "judgment_type": "emphasis",
+    "word": "끊임없이",
+    "start": 894.83,
+    "end": 895.31,
+    "duration": 0.4799999999999045,
+    "gap_before": 0.0,
+    "acoustic": {
+      "rms": 0.08955993627596533,
+      "f0_hz": 341.0961071537367,
+      "voiced_fraction": 0.16666666666666666,
+      "frame_count": 42,
+      "voiced_frame_count": 7,
+      "status": "voiced"
+    },
+    "derived": {
+      "korean_syllable_count": 4,
+      "duration_per_syllable": 0.11999999999997613,
+      "extension_available": true
+    },
+    "detector_output": {
+      "emphasis": true,
+      "extension": false,
+      "pause_before": false
+    },
+    "visual": {
+      "color": "#E2907A",
+      "font_weight": 700,
+      "extension_marker": null,
+      "emphasis_marker": "!",
+      "pause_before_marker": null
+    },
+    "thresholds": {
+      "extension_duration_per_syllable": 0.4899999999999963,
+      "extension_min_rms": 0.019491868422199507,
+      "emphasis_pitch_hz": 289.3236599107488,
+      "emphasis_rms": 0.06938726919145753,
+      "pause_gap_seconds": 0.4599999999999938
+    },
+    "sampling_reason": "all detected emphasis events",
+    "diagnostic_gap": null,
+    "focus_start": 894.83,
+    "focus_end": 895.31,
+    "threshold_margins": {
+      "f0_hz": 51.77244724298788,
+      "rms": 0.020172667084507795
+    },
+    "clip": {
+      "audio_path": "audio/emphasis/emphasis_positive_word_0428_0001_894.83s.wav",
+      "source_start": 893.33,
+      "source_end": 896.81,
+      "duration": 3.48,
+      "event_offset_seconds": 1.5,
+      "sample_rate": 44100,
+      "channels": 2,
+      "sample_count": 153468,
+      "format": "WAV IEEE FLOAT32",
+      "processing": "native rate/channels; decode/float representation only; no DSP",
+      "context_seconds_requested": 1.5,
+      "experimental_stimulus": false
+    }
+  }
+]

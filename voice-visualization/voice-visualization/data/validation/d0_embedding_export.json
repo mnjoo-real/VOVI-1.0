@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "bundle": "C:\\Users\\mnjoo\\Desktop\\VOVI\\D0_embedding",
+  "model_load_seconds": 60.28346219996456,
+  "runtime_root_is_bundle": true,
+  "raw_head_matches_original_predictions": true,
+  "calibrated_head_matches_temperature_scaling": true,
+  "input_audio": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\data\\audio\\korean_sample.wav",
+  "clip_start_seconds": 12.0,
+  "clip_duration_seconds": 1.0,
+  "result": {
+    "status": "uncertain",
+    "label": null,
+    "candidate_label": "neutral",
+    "scores": {
+      "happiness": 0.1503256857395172,
+      "angry": 0.1431102454662323,
+      "disgust": 0.13594532012939453,
+      "fear": 0.01238112710416317,
+      "neutral": 0.4647933542728424,
+      "sadness": 0.08630191534757614,
+      "surprise": 0.007142422720789909
+    },
+    "confidence": 0.4647933542728424,
+    "margin": 0.3144676685333252,
+    "label_space": "vovi-seven-emotion-soft-labels",
+    "mapping_version": "2026-10-22-user-confirmed-v1",
+    "confidence_semantics": "temperature-scaled five-rater soft-label probabilities; not arousal or majority correctness probability",
+    "human_suitability_validated": false,
+    "emoji": null,
+    "emoji_id": null,
+    "emoji_selection": {
+      "status": "suppressed",
+      "id": null,
+      "reason": "uncertain"
+    },
+    "provider": "vovi_frozen_encoder_trained_softlabel_head",
+    "modality": "audio",
+    "processing_ms": 880.3947999840602,
+    "audio_truncated": false,
+    "text_used": false,
+    "raw_va": {
+      "valence": 0.552095890045166,
+      "arousal": 0.6945958137512207,
+      "dominance": 0.666153073310852,
+      "coordinate_space": "audeering_raw_unmodified_not_survey_va"
+    },
+    "stage_metrics": {
+      "ser_ms": 877.7883000439033,
+      "ser_head_ms": 2.286899951286614
+    },
+    "calibrated": true,
+    "temperature": 1.0519967969743598,
+    "display_policy": "fixed"
+  },
+  "evidence": "Real offline encoder/head inference and stored prediction parity; not human validation."
+}

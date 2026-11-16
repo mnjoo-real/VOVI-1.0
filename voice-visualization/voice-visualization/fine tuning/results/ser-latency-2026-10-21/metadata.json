@@ -1,0 +1,39 @@
+{
+  "measured_at_utc": "2026-10-21T11:34:14.725992+00:00",
+  "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "processor_identifier": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "logical_cpus": 22,
+  "torch": "2.14.1+cpu",
+  "python": "3.13.5",
+  "transformers": "4.57.6",
+  "device": "cpu",
+  "dtype": "float32",
+  "batch_size": 1,
+  "threads": 4,
+  "interop_threads": 1,
+  "cuda_available": false,
+  "encoder_load_ms": 97618.3961,
+  "head_warmups": 30,
+  "head_repeats": 300,
+  "audio_shape_warmups": 1,
+  "audio_repeats": 5,
+  "audio": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\data\\audio\\korean_sample.wav",
+  "audio_sha256": "b9d97ee6102d5bae3d404d76674b5178c2689f74d0c711e0c615190489197379",
+  "clip_start_seconds": 2.0,
+  "clip_durations": [
+    1.0,
+    3.0,
+    5.0
+  ],
+  "audio_protocol": "Same real Korean recording, start at 2s; mono/resample outside timing. Feature extractor + shared encoder + optional VA projection + train scaler + head + temperature + fixed confidence/margin rule + scores list conversion timed.",
+  "head_protocol": "Cached real dev features already CPU tensors; train scaler + head + softmax/list; calibrated stages additionally temperature and decision. Batch1; feature slicing and file I/O excluded.",
+  "limitations": [
+    "Local warmed CPU microbenchmark, not a GPU/Colab or production live latency measurement.",
+    "Only one recording and three cropped durations, not dataset-wide average or speaker coverage.",
+    "Audio n=5 by default: median/min/max descriptive; P95 stored but too few repetitions for stable tail inference.",
+    "Disk decode/resample, model load, audio collection/VAD, STT/alignment, network, rendering and queuing excluded from warmed SER times.",
+    "Models with equal architectures have equal compute structure; small differences may be timing noise.",
+    "No CPU affinity or external-system-load control; random case order across repeats reduces order effects.",
+    "VA-only requires the same encoder to extract VA; VA+Embedding shares one encoder pass, never two."
+  ]
+}

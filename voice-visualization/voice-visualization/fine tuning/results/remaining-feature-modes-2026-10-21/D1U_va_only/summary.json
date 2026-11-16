@@ -1,0 +1,37 @@
+{
+  "full_test_majority": {
+    "n": 5481,
+    "weighted_accuracy": 0.4238277686553549,
+    "unweighted_accuracy": 0.17711758583486512,
+    "macro_f1": 0.1483887855501014,
+    "weighted_f1": 0.3350196635317882
+  },
+  "unanimous_test": {
+    "n": 2011,
+    "weighted_accuracy": 0.5713575335653903,
+    "unweighted_accuracy": 0.19238872470158772,
+    "macro_f1": 0.17539986274656336,
+    "weighted_f1": 0.5100186756085366
+  },
+  "clean_four_test": {
+    "n": 2764,
+    "weighted_accuracy": 0.5274963820549927,
+    "unweighted_accuracy": 0.1883760854295047,
+    "macro_f1": 0.1659222471485949,
+    "weighted_f1": 0.4516918777591035
+  },
+  "inclusive_four_test": {
+    "n": 3661,
+    "weighted_accuracy": 0.48729855230811253,
+    "unweighted_accuracy": 0.18461663418491622,
+    "macro_f1": 0.1609371772102914,
+    "weighted_f1": 0.4075080554716507
+  },
+  "neutral_minority_test": {
+    "n": 2537,
+    "weighted_accuracy": 0.570752857705952,
+    "unweighted_accuracy": 0.1897618802482009,
+    "macro_f1": 0.1706540505394494,
+    "weighted_f1": 0.5094545125619565
+  }
+}

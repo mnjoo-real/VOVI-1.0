@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "n_recordings": 43975,
+  "n_test": 6585,
+  "source_targets_and_intensities_preserved": true,
+  "audio_hash_overlap": 0,
+  "train_only_standardization_verified": true,
+  "dev_only_selection_verified": true,
+  "saved_checkpoint_reproduces_exported_predictions": true,
+  "soft_ce_recomputed": 1.624222727214325,
+  "artifacts_sha256": {
+    "learning_curves.csv": "d1db63624b4a5040db62551658025fee975af61abc236ba1274d8f0aac0517be",
+    "linear.pt": "a9b16d0fd36d665da43f58f1b9c66803ec3680f245231e257d87f264cd2465a5",
+    "mlp16.pt": "c2afeadc0390db1cc8343af5e472961e0363d59b2f112feecae65996a65a9d48",
+    "selected_majority_confusion.csv": "40aa4f948c35932bd596527670e9635afba1b5a3908cd0cd6e07e5f834d93f05",
+    "split_manifest.jsonl": "17b7a9fd446587ffd357dcce7584fa80da6ca6801e72c493d0732c5ff9064d53",
+    "test_predictions.csv": "061d93c9ca1668239090b1e7f29d215a824aa1d265affbd16e2ffd8c25b4baa3",
+    "test_stratified_metrics.csv": "ffc3be97378e7a02229efd32ef6ac4c79b61e00f52c6250bfdd1129655cd5f39",
+    "train_prior_majority_confusion.csv": "981081fb7255fefbe5d6734de800092cc7a2469259469856e823608decf4b018"
+  },
+  "evidence": "Artifact integrity and numerical reproducibility only; not new generalization or human validation."
+}

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ESP32-S3 4-Mic + 2-OLED 회로 구성</title>
+<style>
+:root{
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --text:#172033;
+  --muted:#64748b;
+  --line:#dbe2ea;
+  --power:#e85d04;
+  --mic:#2563eb;
+  --mic2:#7c3aed;
+  --oled:#059669;
+  --warn:#b45309;
+  --dark:#0f172a;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans KR",Arial,sans-serif;
+  line-height:1.55;
+}
+.container{max-width:1200px;margin:auto;padding:32px 20px 60px}
+.hero{
+  background:linear-gradient(135deg,#0f172a,#1e293b);
+  color:white;border-radius:24px;padding:34px 34px 30px;
+  box-shadow:0 12px 35px rgba(15,23,42,.16);
+}
+.hero h1{margin:0 0 8px;font-size:32px}
+.hero p{margin:0;color:#cbd5e1}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.badge{padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.11);font-size:13px}
+.section{margin-top:26px}
+.section-title{font-size:22px;margin:0 0 12px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:20px;box-shadow:0 5px 18px rgba(15,23,42,.05);
+}
+.flow{
+  display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-items:center;
+}
+.flow-item{
+  min-height:120px;border-radius:16px;padding:16px;text-align:center;
+  display:flex;flex-direction:column;justify-content:center;
+  border:2px solid var(--line);background:#fff;
+}
+.flow-item .icon{font-size:28px;margin-bottom:6px}
+.flow-item strong{font-size:16px}
+.flow-item small{color:var(--muted);margin-top:4px}
+.arrow{text-align:center;font-size:24px;color:#94a3b8}
+.power{border-color:#fdba74;background:#fff7ed}
+.mic{border-color:#93c5fd;background:#eff6ff}
+.oled{border-color:#86efac;background:#f0fdf4}
+.esp{border-color:#c4b5fd;background:#f5f3ff}
+.laptop{border-color:#cbd5e1;background:#f8fafc}
+
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.three-col{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.subcard{
+  border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff;
+}
+.subcard h3{margin:0 0 12px;font-size:18px}
+.subcard h4{margin:16px 0 7px;font-size:14px}
+.wire{
+  display:flex;align-items:center;gap:8px;margin:7px 0;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13px;
+}
+.pin{
+  display:inline-block;padding:4px 7px;border-radius:7px;
+  background:#eef2ff;color:#3730a3;font-weight:700;
+}
+.arrow-sm{color:#94a3b8}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:10px 9px;border-bottom:1px solid var(--line);text-align:left}
+th{background:#f8fafc}
+.group-head td{font-weight:800;background:#f1f5f9}
+.note{
+  border-left:5px solid var(--warn);background:#fffbeb;
+  padding:14px 16px;border-radius:10px;color:#713f12;
+}
+.good{
+  border-left:5px solid var(--oled);background:#ecfdf5;
+  padding:14px 16px;border-radius:10px;color:#065f46;
+}
+.svg-wrap{overflow-x:auto}
+svg{display:block;width:100%;min-width:760px;height:auto}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px;font-size:13px;color:var(--muted)}
+.dot{width:11px;height:11px;border-radius:50%;display:inline-block;margin-right:5px;vertical-align:-1px}
+.footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
+@media(max-width:900px){
+  .flow{grid-template-columns:1fr;gap:8px}
+  .arrow{transform:rotate(90deg)}
+  .two-col,.three-col{grid-template-columns:1fr}
+  .hero h1{font-size:25px}
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <section class="hero">
+      <h1>ESP32-S3 · 4-Mic · 2-OLED 회로 구성</h1>
+      <p><strong>안경 착용자 기준: MIC1·2 = RIGHT, MIC3·4 = LEFT.</strong> 마이크 L/R 핀은 I²S 슬롯 선택이며 물리적 좌우와 별개입니다.</p>
+    <p>현재 실제로 연결한 배선을 기준으로 정리한 시각적 회로 안내서</p>
+    <div class="badges">
+      <span class="badge">🎤 INMP441 × 4</span>
+      <span class="badge">🖥 OLED × 2</span>
+      <span class="badge">🔋 Li-Po + TP4056</span>
+      <span class="badge">⚡ MT3608 5V Boost</span>
+      <span class="badge">🧠 ESP32-S3</span>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">1. 전체 전원 흐름</h2>
+    <div class="card">
+      <div class="flow">
+        <div class="flow-item power"><div class="icon">🔋</div><strong>Li-Po</strong><small>3.7V nominal</small></div>
+        <div class="arrow">→</div>
+        <div class="flow-item power"><div class="icon">🔌</div><strong>TP4056</strong><small>B+/B- · OUT+/OUT-</small></div>
+        <div class="arrow">→</div>
+        <div class="flow-item power"><div class="icon">⚡</div><strong>MT3608</strong><small>VOUT ≈ 5V</small></div>
+        <div class="arrow">→</div>
+        <div class="flow-item esp"><div class="icon">🧠</div><strong>ESP32-S3</strong><small>VIN / 5V</small></div>
+      </div>
+      <div class="good" style="margin-top:16px">
+        <strong>전원 핵심:</strong> 배터리 → TP4056 → MT3608 → ESP32 VIN(5V) 순서입니다.
+        마이크와 OLED는 ESP32의 3.3V/GND를 공통으로 사용합니다.
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">2. 전체 시스템 한눈에 보기</h2>
+    <div class="card svg-wrap">
+      <svg viewBox="0 0 1100 590" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="전체 회로 블록도">
+        <defs>
+          <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+            <path d="M0,0 L9,4.5 L0,9 z" fill="#64748b"/>
+          </marker>
+          <marker id="orangeArrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+            <path d="M0,0 L9,4.5 L0,9 z" fill="#e85d04"/>
+          </marker>
+          <marker id="blueArrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+            <path d="M0,0 L9,4.5 L0,9 z" fill="#2563eb"/>
+          </marker>
+          <marker id="greenArrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto">
+            <path d="M0,0 L9,4.5 L0,9 z" fill="#059669"/>
+          </marker>
+        </defs>
+
+        <!-- power -->
+        <rect x="35" y="45" width="160" height="90" rx="16" fill="#fff7ed" stroke="#fb923c" stroke-width="2"/>
+        <text x="115" y="78" text-anchor="middle" font-size="25">🔋</text>
+        <text x="115" y="104" text-anchor="middle" font-weight="700">Li-Po Battery</text>
+        <text x="115" y="123" text-anchor="middle" font-size="12" fill="#64748b">+ → B+ / - → B-</text>
+
+        <rect x="250" y="45" width="160" height="90" rx="16" fill="#fff7ed" stroke="#fb923c" stroke-width="2"/>
+        <text x="330" y="78" text-anchor="middle" font-size="25">🔌</text>
+        <text x="330" y="104" text-anchor="middle" font-weight="700">TP4056</text>
+        <text x="330" y="123" text-anchor="middle" font-size="12" fill="#64748b">OUT+ / OUT-</text>
+
+        <rect x="465" y="45" width="160" height="90" rx="16" fill="#fff7ed" stroke="#fb923c" stroke-width="2"/>
+        <text x="545" y="78" text-anchor="middle" font-size="25">⚡</text>
+        <text x="545" y="104" text-anchor="middle" font-weight="700">MT3608</text>
+        <text x="545" y="123" text-anchor="middle" font-size="12" fill="#64748b">VIN → VOUT ≈ 5V</text>
+
+        <rect x="680" y="35" width="200" height="110" rx="16" fill="#f5f3ff" stroke="#a78bfa" stroke-width="2"/>
+        <text x="780" y="68" text-anchor="middle" font-size="25">🧠</text>
+        <text x="780" y="96" text-anchor="middle" font-weight="700">ESP32-S3</text>
+        <text x="780" y="116" text-anchor="middle" font-size="12" fill="#64748b">VIN = 5V</text>
+        <text x="780" y="133" text-anchor="middle" font-size="12" fill="#64748b">3.3V + GND 공통</text>
+
+        <line x1="195" y1="90" x2="250" y2="90" stroke="#e85d04" stroke-width="3" marker-end="url(#orangeArrow)"/>
+        <line x1="410" y1="90" x2="465" y2="90" stroke="#e85d04" stroke-width="3" marker-end="url(#orangeArrow)"/>
+        <line x1="625" y1="90" x2="680" y2="90" stroke="#e85d04" stroke-width="3" marker-end="url(#orangeArrow)"/>
+
+        <!-- mic group 1 -->
+        <rect x="35" y="220" width="470" height="300" rx="18" fill="#eff6ff" stroke="#60a5fa" stroke-width="2"/>
+        <text x="270" y="250" text-anchor="middle" font-size="18" font-weight="700" fill="#1d4ed8">🎤 Mic 1 + Mic 2 · I²S Group 1</text>
+
+        <rect x="60" y="285" width="175" height="95" rx="12" fill="#fff" stroke="#93c5fd"/>
+        <text x="147" y="313" text-anchor="middle" font-weight="700">Mic 1 · RIGHT</text>
+        <text x="147" y="337" text-anchor="middle" font-size="12">SCK GPIO4</text>
+        <text x="147" y="355" text-anchor="middle" font-size="12">WS GPIO5 · SD GPIO6</text>
+        <text x="147" y="373" text-anchor="middle" font-size="12">L/R → GND</text>
+
+        <rect x="270" y="285" width="175" height="95" rx="12" fill="#fff" stroke="#93c5fd"/>
+        <text x="357" y="313" text-anchor="middle" font-weight="700">Mic 2 · RIGHT</text>
+        <text x="357" y="337" text-anchor="middle" font-size="12">SCK GPIO4</text>
+        <text x="357" y="355" text-anchor="middle" font-size="12">WS GPIO5 · SD GPIO6</text>
+        <text x="357" y="373" text-anchor="middle" font-size="12">L/R → 3.3V</text>
+
+        <line x1="780" y1="145" x2="780" y2="210" stroke="#2563eb" stroke-width="2" marker-end="url(#blueArrow)"/>
+        <line x1="780" y1="210" x2="235" y2="210" stroke="#2563eb" stroke-width="2"/>
+        <line x1="235" y1="210" x2="235" y2="285" stroke="#2563eb" stroke-width="2" marker-end="url(#blueArrow)"/>
+        <line x1="235" y1="210" x2="357" y2="210" stroke="#2563eb" stroke-width="2"/>
+        <line x1="357" y1="210" x2="357" y2="285" stroke="#2563eb" stroke-width="2" marker-end="url(#blueArrow)"/>
+        <text x="480" y="202" font-size="12" fill="#2563eb">GPIO4 / GPIO5 / GPIO6</text>
+
+        <!-- mic group 2 -->
+        <rect x="535" y="220" width="470" height="300" rx="18" fill="#f5f3ff" stroke="#a78bfa" stroke-width="2"/>
+        <text x="770" y="250" text-anchor="middle" font-size="18" font-weight="700" fill="#6d28d9">🎤 Mic 3 + Mic 4 · I²S Group 2</text>
+
+        <rect x="560" y="285" width="175" height="95" rx="12" fill="#fff" stroke="#c4b5fd"/>
+        <text x="647" y="313" text-anchor="middle" font-weight="700">Mic 3 · LEFT</text>
+        <text x="647" y="337" text-anchor="middle" font-size="12">SCK GPIO12</text>
+        <text x="647" y="355" text-anchor="middle" font-size="12">WS GPIO11 · SD GPIO10</text>
+        <text x="647" y="373" text-anchor="middle" font-size="12">L/R → GND</text>
+
+        <rect x="770" y="285" width="175" height="95" rx="12" fill="#fff" stroke="#c4b5fd"/>
+        <text x="857" y="313" text-anchor="middle" font-weight="700">Mic 4 · LEFT</text>
+        <text x="857" y="337" text-anchor="middle" font-size="12">SCK GPIO12</text>
+        <text x="857" y="355" text-anchor="middle" font-size="12">WS GPIO11 · SD GPIO10</text>
+        <text x="857" y="373" text-anchor="middle" font-size="12">L/R → 3.3V</text>
+
+        <line x1="780" y1="145" x2="780" y2="210" stroke="#7c3aed" stroke-width="2"/>
+        <line x1="780" y1="210" x2="647" y2="210" stroke="#7c3aed" stroke-width="2"/>
+        <line x1="647" y1="210" x2="647" y2="285" stroke="#7c3aed" stroke-width="2" marker-end="url(#blueArrow)"/>
+        <line x1="780" y1="210" x2="857" y2="210" stroke="#7c3aed" stroke-width="2"/>
+        <line x1="857" y1="210" x2="857" y2="285" stroke="#7c3aed" stroke-width="2" marker-end="url(#blueArrow)"/>
+        <text x="760" y="202" font-size="12" fill="#7c3aed">GPIO12 / GPIO11 / GPIO10</text>
+
+        <!-- OLED -->
+        <rect x="35" y="545" width="470" height="0" rx="18" fill="#f0fdf4"/>
+      </svg>
+      <div class="legend">
+        <span><i class="dot" style="background:#e85d04"></i>전원 경로</span>
+        <span><i class="dot" style="background:#2563eb"></i>Mic 1/2 I²S</span>
+        <span><i class="dot" style="background:#7c3aed"></i>Mic 3/4 I²S</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">3. 마이크 배선</h2>
+    <div class="two-col">
+      <div class="subcard" style="border-color:#93c5fd">
+        <h3>🎤 Mic 1 + Mic 2</h3>
+        <div class="wire"><span class="pin">GPIO4</span><span class="arrow-sm">→</span><b>SCK</b><span>→ Mic1 + Mic2</span></div>
+        <div class="wire"><span class="pin">GPIO5</span><span class="arrow-sm">→</span><b>WS</b><span>→ Mic1 + Mic2</span></div>
+        <div class="wire"><span class="pin">GPIO6</span><span class="arrow-sm">→</span><b>SD</b><span>→ Mic1 + Mic2</span></div>
+        <h4>Mic 1</h4>
+        <div>VDD → 3.3V &nbsp; | &nbsp; GND → GND &nbsp; | &nbsp; L/R → GND (I2S LEFT slot)</div>
+        <h4>Mic 2</h4>
+        <div>VDD → 3.3V &nbsp; | &nbsp; GND → GND &nbsp; | &nbsp; L/R → 3.3V (I2S RIGHT slot)</div>
+        <div class="good" style="margin-top:12px">GPIO6 I²S 슬롯: LEFT=Mic1, RIGHT=Mic2. 두 마이크 모두 착용자의 RIGHT에 배치됩니다.</div>
+      </div>
+
+      <div class="subcard" style="border-color:#c4b5fd">
+        <h3>🎤 Mic 3 + Mic 4</h3>
+        <div class="wire"><span class="pin">GPIO12</span><span class="arrow-sm">→</span><b>SCK</b><span>→ Mic3 + Mic4</span></div>
+        <div class="wire"><span class="pin">GPIO11</span><span class="arrow-sm">→</span><b>WS</b><span>→ Mic3 + Mic4</span></div>
+        <div class="wire"><span class="pin">GPIO10</span><span class="arrow-sm">→</span><b>SD</b><span>→ Mic3 + Mic4</span></div>
+        <h4>Mic 3</h4>
+        <div>VDD → 3.3V &nbsp; | &nbsp; GND → GND &nbsp; | &nbsp; L/R → GND (I2S LEFT slot)</div>
+        <h4>Mic 4</h4>
+        <div>VDD → 3.3V &nbsp; | &nbsp; GND → GND &nbsp; | &nbsp; L/R → 3.3V (I2S RIGHT slot)</div>
+        <div class="good" style="margin-top:12px">GPIO10 I²S 슬롯: LEFT=Mic3, RIGHT=Mic4. 두 마이크 모두 착용자의 LEFT에 배치됩니다.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">4. OLED 배선</h2>
+    <div class="two-col">
+      <div class="subcard" style="border-color:#86efac">
+        <h3>🖥 OLED 1</h3>
+        <div class="wire"><span class="pin">GPIO17</span><span>→ SDA</span></div>
+        <div class="wire"><span class="pin">GPIO18</span><span>→ SCL</span></div>
+        <div class="wire"><span class="pin">3.3V</span><span>→ VCC</span></div>
+        <div class="wire"><span class="pin">GND</span><span>→ GND</span></div>
+        <p style="color:#64748b;font-size:13px">Mic 1 / Mic 2 값을 표시하는 OLED.</p>
+      </div>
+      <div class="subcard" style="border-color:#86efac">
+        <h3>🖥 OLED 2</h3>
+        <div class="wire"><span class="pin">GPIO19</span><span>→ SDA</span></div>
+        <div class="wire"><span class="pin">GPIO20</span><span>→ SCL</span></div>
+        <div class="wire"><span class="pin">3.3V</span><span>→ VCC</span></div>
+        <div class="wire"><span class="pin">GND</span><span>→ GND</span></div>
+        <p style="color:#64748b;font-size:13px">Mic 3 / Mic 4 값을 표시하는 OLED.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">5. 최종 GPIO 핀맵</h2>
+    <div class="card">
+      <table>
+        <thead><tr><th>GPIO</th><th>연결 대상</th><th>역할</th></tr></thead>
+        <tbody>
+          <tr class="group-head"><td colspan="3">🎤 Mic 1 / Mic 2</td></tr>
+          <tr><td><b>GPIO4</b></td><td>Mic1 + Mic2</td><td>SCK</td></tr>
+          <tr><td><b>GPIO5</b></td><td>Mic1 + Mic2</td><td>WS</td></tr>
+          <tr><td><b>GPIO6</b></td><td>Mic1 + Mic2</td><td>SD</td></tr>
+
+          <tr class="group-head"><td colspan="3">🎤 Mic 3 / Mic 4</td></tr>
+          <tr><td><b>GPIO12</b></td><td>Mic3 + Mic4</td><td>SCK</td></tr>
+          <tr><td><b>GPIO11</b></td><td>Mic3 + Mic4</td><td>WS</td></tr>
+          <tr><td><b>GPIO10</b></td><td>Mic3 + Mic4</td><td>SD</td></tr>
+
+          <tr class="group-head"><td colspan="3">🖥 OLED</td></tr>
+          <tr><td><b>GPIO17</b></td><td>OLED1</td><td>SDA</td></tr>
+          <tr><td><b>GPIO18</b></td><td>OLED1</td><td>SCL</td></tr>
+          <tr><td><b>GPIO19</b></td><td>OLED2</td><td>SDA</td></tr>
+          <tr><td><b>GPIO20</b></td><td>OLED2</td><td>SCL</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">6. 전원 연결만 따로 보기</h2>
+    <div class="three-col">
+      <div class="subcard">
+        <h3>🔋 배터리</h3>
+        <div class="wire"><span class="pin">Li-Po +</span><span>→ TP4056 B+</span></div>
+        <div class="wire"><span class="pin">Li-Po -</span><span>→ TP4056 B-</span></div>
+      </div>
+      <div class="subcard">
+        <h3>⚡ 승압</h3>
+        <div class="wire"><span class="pin">OUT+</span><span>→ MT3608 VIN+</span></div>
+        <div class="wire"><span class="pin">OUT-</span><span>→ MT3608 VIN-</span></div>
+        <div class="wire"><span class="pin">VOUT+</span><span>→ ESP32 VIN/5V</span></div>
+        <div class="wire"><span class="pin">VOUT-</span><span>→ ESP32 GND</span></div>
+      </div>
+      <div class="subcard">
+        <h3>🔌 3.3V / GND</h3>
+        <div>ESP32 3.3V → Mic 4개 + OLED 2개 VCC</div>
+        <div style="margin-top:8px">ESP32 GND → Mic 4개 + OLED 2개 GND</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">7. 초보자용 연결 순서</h2>
+    <div class="card">
+      <ol>
+        <li><b>배터리:</b> Li-Po +/− → TP4056 B+/B−</li>
+        <li><b>전원 출력:</b> TP4056 OUT+/OUT− → MT3608 VIN+/VIN−</li>
+        <li><b>승압:</b> MT3608 VOUT을 멀티미터로 확인하고 약 5V로 조정</li>
+        <li><b>ESP32 전원:</b> MT3608 VOUT+ → ESP32 VIN/5V, VOUT− → ESP32 GND</li>
+        <li><b>공통 3.3V/GND:</b> ESP32 3.3V와 GND를 마이크 4개 및 OLED 2개에 분배</li>
+        <li><b>Mic1/2:</b> GPIO4/5/6에 연결하고 Mic1=L, Mic2=R 설정</li>
+        <li><b>Mic3/4:</b> GPIO12/11/10에 연결하고 Mic3=L, Mic4=R 설정</li>
+        <li><b>OLED1:</b> GPIO17/18, OLED2: GPIO19/20에 연결</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="note">
+      <strong>⚠️ 전원 주의</strong><br>
+      MT3608의 출력 전압은 ESP32에 연결하기 전에 멀티미터로 확인하세요.
+      목표는 약 5V이며, 3.3V 핀에는 Li-Po 또는 MT3608 출력을 직접 넣지 않습니다.
+    </div>
+  </section>
+
+  <div class="footer">
+    현재 대화에서 확정된 배선 기준 · ESP32-S3 / INMP441 ×4 / OLED ×2
+  </div>
+
+</div>
+</body>
+</html>

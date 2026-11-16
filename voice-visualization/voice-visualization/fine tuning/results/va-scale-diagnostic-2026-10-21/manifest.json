@@ -1,0 +1,30 @@
+{
+  "n_audio": 43975,
+  "train": 30805,
+  "test": 6585,
+  "sources": [
+    {
+      "path": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\soft-va-emoji-2026-10-21\\audio_soft_va.npz",
+      "sha256": "d5082b7ca874fc38d302ae61d66cf5332c28cf8317810f4703baa1bc76e71241"
+    },
+    {
+      "path": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\soft-va-emoji-2026-10-21\\emoji_distributions.json",
+      "sha256": "a9b218e936f0f81fb69d12abe14fb800ee31b00986bda1f0d8c606cfd0ecb2c3"
+    },
+    {
+      "path": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\soft-label-va-2026-10-15\\test_predictions.csv",
+      "sha256": "061d93c9ca1668239090b1e7f29d215a824aa1d265affbd16e2ffd8c25b4baa3"
+    },
+    {
+      "path": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\embedding-7emotion-2026-10-15\\heads\\summary.json",
+      "sha256": "bedae4ef30253183ca0e2d88b71e5c2eb631575551603dd8fcc8592c4cbe22df"
+    }
+  ],
+  "limitations": [
+    "Existing exploratory split, previously inspected test; no fresh confirmatory evaluation.",
+    "Speaker independence not guaranteed. No inferential confidence intervals.",
+    "No paired audio-human VA or audio-emoji targets; scale calibration is not identifiable.",
+    "Neutral anchor scenarios are sensitivity analyses only, not validated or deployed calibration.",
+    "Embedding metrics reused from saved report; no encoder or head retraining."
+  ]
+}

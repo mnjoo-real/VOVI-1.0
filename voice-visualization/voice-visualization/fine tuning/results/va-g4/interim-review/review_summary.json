@@ -1,0 +1,42 @@
+{
+  "phase": "exploratory descriptive review; no thresholds, split or weights fitted",
+  "n_ok": 43975,
+  "n_non_ok": 16,
+  "audio_hours": 73.63235555555555,
+  "n_clean": 22078,
+  "n_mixed": 21897,
+  "n_clean_majority": 19095,
+  "n_outside_zero_one": 81,
+  "duplicate_hash_rows": 0,
+  "duplicate_hash_groups": 0,
+  "axis_duration_spearman": {
+    "valence": 0.0579123549125903,
+    "arousal": 0.04927351802818033,
+    "dominance": 0.029059609720807872
+  },
+  "sources": [
+    {
+      "dataset": "4차년도",
+      "file": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\va-g4\\4차년도\\va_records.jsonl",
+      "sha256": "ed43e6eef8fa21963956b5464e281818e7195a479311057381d3e341de2fa38c"
+    },
+    {
+      "dataset": "5차년도",
+      "file": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\va-g4\\5차년도\\va_records.jsonl",
+      "sha256": "febc468b475aa2437e1fd58d78a7416cb17416a67b56d149239a377970c24e0d"
+    },
+    {
+      "dataset": "5차년도_2차",
+      "file": "C:\\Users\\mnjoo\\Desktop\\VOVI\\voice-visualization\\voice-visualization\\fine tuning\\results\\va-g4\\5차년도_2차\\va_records.jsonl",
+      "sha256": "913938061cfc45156f751c791950cf36f053ce3b7a1a43fd420fd1be5095d432"
+    }
+  ],
+  "limitations": [
+    "No continuous VA ground truth or Korean accuracy measured.",
+    "No speaker/session identifiers; observations may be dependent.",
+    "Whole-dataset inspection is exploratory; a later random holdout is not untouched.",
+    "Pooled trends may reflect year, speaker, text or recording differences.",
+    "Neutral comparison uses unanimous neutral, not all majority-neutral recordings.",
+    "Matching-rater intensity is ordinal; reported means/correlations are descriptive."
+  ]
+}

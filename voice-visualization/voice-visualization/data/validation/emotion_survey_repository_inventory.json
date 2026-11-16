@@ -1,0 +1,773 @@
+{
+  "source_repository": "C:\\Users\\mnjoo\\Desktop\\VOVI\\emotion-survey\\emotion-survey",
+  "read_only": true,
+  "files": [
+    {
+      "path": "tsconfig.json",
+      "bytes": 704,
+      "sha256": "032ef215e32ec422b33f4074598d6a155eaeedf26a4bfb167562ef5b417d1423"
+    },
+    {
+      "path": "package.json",
+      "bytes": 675,
+      "sha256": "64773259f75977f0e4dd2f18a2f6933c2887528bdd355eb942453ae818e76bff"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "bytes": 615,
+      "sha256": "bef65b5ef1d867775c8a6aaf156a18c1d400046962c492f401153f2c7a5602d1"
+    },
+    {
+      "path": "next.config.mjs",
+      "bytes": 118,
+      "sha256": "73f18ea67787ab9d40bedbf6600bc6f822dfc31347374a54677d67a36567b20b"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 65,
+      "sha256": "4f4aa3f0b49e47052176502ced1f3ad7436a50b3409cd536f5999aff199e3999"
+    },
+    {
+      "path": "next-env.d.ts",
+      "bytes": 303,
+      "sha256": "b8b3a344484b959af5e4e3fc1a1609dac3cb9ece0cdeb6c145be29bc4c491000"
+    },
+    {
+      "path": "README.md",
+      "bytes": 45869,
+      "sha256": "349973ce520d572379adf35c1659398819af22e2646e1606eee710d8f1a75be3"
+    },
+    {
+      "path": "tests/survey.test.cjs",
+      "bytes": 19752,
+      "sha256": "ee1d87306c15a29b52b7485853c41fe91f81626eead7b9243860e394b30d3a98"
+    },
+    {
+      "path": "scripts/check-database.mjs",
+      "bytes": 2454,
+      "sha256": "3bb3ddd535dc243172ba2c4474898d6fcb3831cb012e867b98705e723141fd5a"
+    },
+    {
+      "path": "supabase/schema.sql",
+      "bytes": 4800,
+      "sha256": "271b3af1e1c23c7ebda0e94d44dd8a35ad56c79f6694ff81f91f292b81384768"
+    },
+    {
+      "path": "src/components/VASliders.tsx",
+      "bytes": 4092,
+      "sha256": "6bdd2ee21cb4f4664fa07379759df85e2dd9c46b66e76bd4c0fe8ea1e69e7a0e"
+    },
+    {
+      "path": "src/components/VAPlane.tsx",
+      "bytes": 1886,
+      "sha256": "b466206b6d678ff02aa6894d1ea190a416a20ffec43efc7e1bf836cc9f0e054f"
+    },
+    {
+      "path": "src/components/SurveyRunner.tsx",
+      "bytes": 10580,
+      "sha256": "8f261e79ac925d3c3fb2bc8604298b812a8cc6a732e70725677507c0406afb0f"
+    },
+    {
+      "path": "src/components/SurveyEnrollment.tsx",
+      "bytes": 3241,
+      "sha256": "3af1b2400620384dd0fe4f68510a4a48c29c73eb01455d2621d7f14b5488dddf"
+    },
+    {
+      "path": "src/components/StartSurvey.tsx",
+      "bytes": 3030,
+      "sha256": "93c15696cf775473fef13f811d307d2c168fa6974beac856b7497bf8aa589172"
+    },
+    {
+      "path": "src/components/LanguageSelection.tsx",
+      "bytes": 825,
+      "sha256": "31f3567c9c9cee67f0988e794423f032a185c722269ebb832e4fd8fcd8f1dd9e"
+    },
+    {
+      "path": "src/components/EmotionPlane.tsx",
+      "bytes": 6243,
+      "sha256": "56aec17f9cd5f02bb17a08c7ac229735d471339e0744dfa61a55b687db0abc56"
+    },
+    {
+      "path": "src/components/AdminDashboard.tsx",
+      "bytes": 8767,
+      "sha256": "03a844843cc6ecd7e8bf3cead181afc9bd6aa3c44ddd8fa2ed738e07cb9f823c"
+    },
+    {
+      "path": "results/vovi-va-2026-10-14.csv",
+      "bytes": 613388,
+      "sha256": "6601778336071ee20089e1f20487a6440e8dedd0c3a86a9fa0065eca0a3a697b"
+    },
+    {
+      "path": "results/vovi-va-2026-10-13.csv",
+      "bytes": 461009,
+      "sha256": "1a0727c8c6aace469a3f81f4b69791caa5ead4b553490022bc369db5c1a15746"
+    },
+    {
+      "path": "results/vovi-va-2026-10-12.csv",
+      "bytes": 264725,
+      "sha256": "87345d2e35173569cdf6259f324763867de44980f5faa6375f04dfc24f82e2c7"
+    },
+    {
+      "path": "results/vovi-va-2026-10-08.csv",
+      "bytes": 118620,
+      "sha256": "c10e9dbf2a219c22f4d7985374bef1e348cddf014f6793cf9196de112c078025"
+    },
+    {
+      "path": "results/vovi-selection-relative-2026-10-13.csv",
+      "bytes": 3203,
+      "sha256": "b0e1d1f1b83e898c35345e99050e773410777248b749cdb3307a60413bacac07"
+    },
+    {
+      "path": "results/vovi-selection-2026-10-13.md",
+      "bytes": 2388,
+      "sha256": "2f242973b1ea3888fe3ae4991b5027ae055797bb13016e8727c01768602423c0"
+    },
+    {
+      "path": "results/interim-va-map-2026-10-14.png",
+      "bytes": 116235,
+      "sha256": "ae868350bb9036d5ea27e5ced9bea2d08e8a42d393086f52f82c26f111f2fe7b"
+    },
+    {
+      "path": "results/interim-va-map-2026-10-13.png",
+      "bytes": 117136,
+      "sha256": "085b8d549fde4e039564c37b19285fcdf49237a8ec90f5df3a876e45b8ac765e"
+    },
+    {
+      "path": "results/interim-va-map-2026-10-12.png",
+      "bytes": 117590,
+      "sha256": "5aeac24a25c488967c05558b156d605368931d70bf017e14e4b6954d7ad7858d"
+    },
+    {
+      "path": "results/interim-va-map-2026-10-08.png",
+      "bytes": 121584,
+      "sha256": "af5e309c5a31c417438f200e99027de245c8954a7cd51564a128d054283841e5"
+    },
+    {
+      "path": "results/interim-summary-2026-10-14.csv",
+      "bytes": 4974,
+      "sha256": "91c3495030c63bf50b6c9035dc47b613d270215de2b6058b9d0c06c0c0c06f88"
+    },
+    {
+      "path": "results/interim-summary-2026-10-13.csv",
+      "bytes": 4936,
+      "sha256": "b672acf9e05489fa37e641068ce717ca5b2bbcc92f70c1d6c14e743942532b23"
+    },
+    {
+      "path": "results/interim-summary-2026-10-12.csv",
+      "bytes": 4786,
+      "sha256": "06fa4487663c94d8d220f4b65f7370ada16e514fdbf74c454e75c41f97ab4d78"
+    },
+    {
+      "path": "results/interim-summary-2026-10-08.csv",
+      "bytes": 4761,
+      "sha256": "0fbfa19254c4d04c87e41af498e0336c0129880ee252c18d6da839db3faaded1"
+    },
+    {
+      "path": "results/interim-report-2026-10-14.md",
+      "bytes": 7019,
+      "sha256": "b166c2f6e243562b2a4af842f6aa494cd505ecb147508eb4faf8f5684672a03e"
+    },
+    {
+      "path": "results/interim-report-2026-10-13.md",
+      "bytes": 10297,
+      "sha256": "b60b2a6563b055fc284426631eaa2809587af023d376778f6c6337c80a4790fb"
+    },
+    {
+      "path": "results/interim-report-2026-10-12.md",
+      "bytes": 7343,
+      "sha256": "6471cb430adc60415af5c7c4b7ccabd9175f91703468c4ca4f2f1ee0a828e549"
+    },
+    {
+      "path": "results/interim-report-2026-10-08.md",
+      "bytes": 8136,
+      "sha256": "c4a28fc25dfc4e6bb6f56580527ab9e4db252c5897ca4ad899dce77f6a382f02"
+    },
+    {
+      "path": "results/interim-comparison-2026-10-14.csv",
+      "bytes": 4812,
+      "sha256": "7a1b88fbfff85966c4c92a497650dfb81fa62c299cedf7f2eef6adfd42ef9ca3"
+    },
+    {
+      "path": "results/interim-comparison-2026-10-13.csv",
+      "bytes": 4856,
+      "sha256": "2dde219ab81d2b9abb521c68041366b17ef7924d78b184502622be2e596a94a9"
+    },
+    {
+      "path": "results/interim-checks-2026-10-14.json",
+      "bytes": 10833,
+      "sha256": "c4b0092d2c21e28abc55d18f407ea8dd8446ce4a47ba087b5a4579b3a4402150"
+    },
+    {
+      "path": "results/interim-checks-2026-10-13.json",
+      "bytes": 10748,
+      "sha256": "143e2421c16f4ba26784060963030ba8a2b480833ac55c8641fe04d8c4598fdb"
+    },
+    {
+      "path": "results/interim-checks-2026-10-12.json",
+      "bytes": 4460,
+      "sha256": "48aa14023bf441a0e20b01c387569e3eab107871f853161fdb92946da2df82f9"
+    },
+    {
+      "path": "results/interim-analysis-2026-10-14.json",
+      "bytes": 18434,
+      "sha256": "53aa821b50c63adbccfd3fed1115a13cd1cfcc4e4debbff7a6bf0874d29eb4b3"
+    },
+    {
+      "path": "results/interim-analysis-2026-10-13.json",
+      "bytes": 17179,
+      "sha256": "b5f95d1c10e4cf31a4c6282fdd211fc1aa421a8be90dbc6db1695274bf8dc747"
+    },
+    {
+      "path": "results/interim-analysis-2026-10-12.json",
+      "bytes": 15498,
+      "sha256": "de14c6bf090fc0a6c1e0cc52a04e75f29efa38b00d4f85050bc59354b1928113"
+    },
+    {
+      "path": "results/interim-analysis-2026-10-08.json",
+      "bytes": 14297,
+      "sha256": "396b86c71850879e9cb589e59ac662031cf546146b1d454e8ae8e0063f28e44f"
+    },
+    {
+      "path": "results/finalize_emoji_structure_20261014.py",
+      "bytes": 17607,
+      "sha256": "58c222186b57b61b15173ba390647332addb50ecbfbf9e86cac4efabff2955aa"
+    },
+    {
+      "path": "results/final-report-2026-10-14.md",
+      "bytes": 9101,
+      "sha256": "c9616f0039ca432546c1ed2197a61e2e687a7b96930bd867c10edc0d3ed7c46a"
+    },
+    {
+      "path": "results/final-neutral-relative-summary-2026-10-14.csv",
+      "bytes": 3744,
+      "sha256": "f0e8e40022c21bc8907ad3e5ba86c9f507e13a50be1a4687f213f6943c3f2824"
+    },
+    {
+      "path": "results/final-emoji-structure-2026-10-14.png",
+      "bytes": 74772,
+      "sha256": "10841db5f0406f8815205698ca0b3f959371de78021c8d7bb118acabd27ecca9"
+    },
+    {
+      "path": "results/final-emoji-structure-2026-10-14.json",
+      "bytes": 6376,
+      "sha256": "a361e5327c2dbedc66adfddb3918651c4e81970789dfd3e7012542b25a551886"
+    },
+    {
+      "path": "results/check_interim_20261012.py",
+      "bytes": 9442,
+      "sha256": "cb8e030facddedd23d640bd4baca76662a7835b10e6da8213c3c41158f50fffa"
+    },
+    {
+      "path": "results/check_interim.py",
+      "bytes": 16162,
+      "sha256": "4de2262696ec222aa5ac263ea67cfedd5a3f94e0093dbc832cebc334f987248a"
+    },
+    {
+      "path": "results/analyze_interim.py",
+      "bytes": 5112,
+      "sha256": "2e1fda68f3ac121736d3ed5b8cf73d66fed5519266d4e9a1d742b797466deb61"
+    },
+    {
+      "path": "src/lib/serverError.ts",
+      "bytes": 889,
+      "sha256": "1b43b88072707368b7ff6023fb8ad50ff5816dbf3a742a95d474ec36c49a5560"
+    },
+    {
+      "path": "src/lib/random.ts",
+      "bytes": 1205,
+      "sha256": "f12cb99dabbda2ccd48a0adb5066affabbd5263ad27f81b6d10be7c7ca72118c"
+    },
+    {
+      "path": "src/lib/language.ts",
+      "bytes": 351,
+      "sha256": "7d5a83a4dd39127d22f8744891232e72760312e279558ce392ff04ac020b252d"
+    },
+    {
+      "path": "src/lib/analysis.ts",
+      "bytes": 593,
+      "sha256": "7b9be720735da31db2c03739bbf4b79037dbd54b9ae612c016abd8b4dcf6f1a2"
+    },
+    {
+      "path": "src/lib/surveyData.ts",
+      "bytes": 507,
+      "sha256": "6da1880a1b35e65a0667ca1a85fb99fed8318f6181c3ff138187a727dcb896b7"
+    },
+    {
+      "path": "src/lib/supabaseAdmin.ts",
+      "bytes": 399,
+      "sha256": "3b2d6038777879c9742cd5e950e526b3ca4380250762cd0e0619db53dcba48f6"
+    },
+    {
+      "path": "supabase/migrations/20261006_va_only_four_blocks.sql",
+      "bytes": 2836,
+      "sha256": "9f7f31f0285df9f2c227710216e10defa12a9c57ebb72459b9fb4b91814ed0d6"
+    },
+    {
+      "path": "src/lib/types.ts",
+      "bytes": 575,
+      "sha256": "9c06502f4f8e10fbefcc137373288c0b97750b1eec1b0be4112e27aa6cd110e8"
+    },
+    {
+      "path": "supabase/migrations/20261005_add_emoji_evaluations.sql",
+      "bytes": 6040,
+      "sha256": "87f5a78469e51775cc54766977242870d783ff6a28859c5fcbb8c32e7a7edf9d"
+    },
+    {
+      "path": "src/lib/useSurveyLanguage.ts",
+      "bytes": 1358,
+      "sha256": "5f508fa3186d48e617bf805f8e841ea99e3dc4a6e299b086e07a4e343268a98f"
+    },
+    {
+      "path": "src/data/vovi-emojis.ts",
+      "bytes": 2596,
+      "sha256": "a6c3c8c81f53a16ea500116d5f207ccaa49683b0624d6fea7e0cc2fa267ab271"
+    },
+    {
+      "path": "src/data/emojis.ts",
+      "bytes": 2893,
+      "sha256": "f3b27e2b11624bbd0dbafe7a4f5fd4492d0982880571a0c2cca1f70c250b3062"
+    },
+    {
+      "path": "src/config/survey.ts",
+      "bytes": 1125,
+      "sha256": "00d075372a5f012232a18b8b7c73bb5513e594ca260fb10b3e5146991a5021c8"
+    },
+    {
+      "path": "src/app/globals.css",
+      "bytes": 25448,
+      "sha256": "22cef61dbe13dfd042b632b9b5eeeda6ca981d61d91a5787d352d9a93bfd4721"
+    },
+    {
+      "path": "src/app/layout.tsx",
+      "bytes": 973,
+      "sha256": "aa0442d269a79d4cf3ac9562a96daea0469f78b594cfd4641c07e5cfb843f385"
+    },
+    {
+      "path": "src/app/page.tsx",
+      "bytes": 219,
+      "sha256": "51637088679080d40fc331989135e17fdfb7f37de2ce5eca1ca7a99c19836f66"
+    },
+    {
+      "path": "src/app/admin/page.tsx",
+      "bytes": 203,
+      "sha256": "a2c2f51c48c0912af441b81eaabb46daf77c919ed78ab598bbc9e4b4b24776c0"
+    },
+    {
+      "path": "src/app/survey/page.tsx",
+      "bytes": 217,
+      "sha256": "ec90809559e276d52528e6d8049a79dcadd7351e5c434f08d0ea36652a3036c9"
+    },
+    {
+      "path": "src/app/survey/start/page.tsx",
+      "bytes": 190,
+      "sha256": "21cfb7f8bcc0ea6c3c09546702cd641ae3156e7976bd766e1e3a67faa72354b8"
+    },
+    {
+      "path": "src/app/api/session/route.ts",
+      "bytes": 4711,
+      "sha256": "c495023b720ddc94ec3112b1c94f453bb964a64e3dcb8850a2cfb6f849af120f"
+    },
+    {
+      "path": "src/app/intro/[language]/page.tsx",
+      "bytes": 450,
+      "sha256": "301039130f9a4226413bffbfc94614fe2314667fb4ef72e6bc4fda3b1666d757"
+    },
+    {
+      "path": "src/app/api/response/route.ts",
+      "bytes": 3288,
+      "sha256": "951b0e210f91120e1fe49bfb390b48401727cbe889e626f99b79365d577c0800"
+    },
+    {
+      "path": "src/app/api/admin/stats/route.ts",
+      "bytes": 4666,
+      "sha256": "47bd043eb2b5b8bca601c665b317399dbdc2db55fca24c03f635b12e9942439b"
+    },
+    {
+      "path": "src/app/api/admin/export/route.ts",
+      "bytes": 3206,
+      "sha256": "09b66ed43d276b37309ef34f008e55941449c12e29ed70e995f39ada030195c3"
+    }
+  ],
+  "csv_tables": [
+    {
+      "path": "results\\vovi-va-2026-10-14.csv",
+      "rows": 3414,
+      "columns": [
+        "participant_code",
+        "session_id",
+        "protocol_version",
+        "survey_language",
+        "trial_index",
+        "block_index",
+        "repetition",
+        "is_warmup",
+        "included_in_analysis",
+        "emoji_id",
+        "emoji_glyph",
+        "valence",
+        "arousal",
+        "response_ms",
+        "created_at"
+      ]
+    },
+    {
+      "path": "results\\vovi-va-2026-10-13.csv",
+      "rows": 2565,
+      "columns": [
+        "participant_code",
+        "session_id",
+        "protocol_version",
+        "survey_language",
+        "trial_index",
+        "block_index",
+        "repetition",
+        "is_warmup",
+        "included_in_analysis",
+        "emoji_id",
+        "emoji_glyph",
+        "valence",
+        "arousal",
+        "response_ms",
+        "created_at"
+      ]
+    },
+    {
+      "path": "results\\vovi-va-2026-10-12.csv",
+      "rows": 1469,
+      "columns": [
+        "participant_code",
+        "session_id",
+        "protocol_version",
+        "survey_language",
+        "trial_index",
+        "block_index",
+        "repetition",
+        "is_warmup",
+        "included_in_analysis",
+        "emoji_id",
+        "emoji_glyph",
+        "valence",
+        "arousal",
+        "response_ms",
+        "created_at"
+      ]
+    },
+    {
+      "path": "results\\vovi-va-2026-10-08.csv",
+      "rows": 676,
+      "columns": [
+        "participant_code",
+        "session_id",
+        "protocol_version",
+        "trial_index",
+        "block_index",
+        "repetition",
+        "is_warmup",
+        "included_in_analysis",
+        "emoji_id",
+        "emoji_glyph",
+        "valence",
+        "arousal",
+        "response_ms",
+        "created_at"
+      ]
+    },
+    {
+      "path": "results\\vovi-selection-relative-2026-10-13.csv",
+      "rows": 21,
+      "columns": [
+        "emoji_id",
+        "glyph",
+        "measured_valence",
+        "measured_arousal",
+        "relative_valence",
+        "relative_arousal",
+        "coordinate_source",
+        "selection_status"
+      ]
+    },
+    {
+      "path": "results\\interim-summary-2026-10-14.csv",
+      "rows": 20,
+      "columns": [
+        "emoji_id",
+        "glyph",
+        "n",
+        "valence",
+        "arousal",
+        "sd_v",
+        "sd_a",
+        "ci_v_low",
+        "ci_v_high",
+        "ci_a_low",
+        "ci_a_high",
+        "dispersion",
+        "repeat_distance",
+        "participant_median_rt_s",
+        "partial_sensitivity_distance"
+      ]
+    },
+    {
+      "path": "results\\interim-summary-2026-10-13.csv",
+      "rows": 20,
+      "columns": [
+        "emoji_id",
+        "glyph",
+        "n",
+        "valence",
+        "arousal",
+        "sd_v",
+        "sd_a",
+        "ci_v_low",
+        "ci_v_high",
+        "ci_a_low",
+        "ci_a_high",
+        "dispersion",
+        "repeat_distance",
+        "participant_median_rt_s",
+        "partial_sensitivity_distance"
+      ]
+    },
+    {
+      "path": "results\\interim-summary-2026-10-12.csv",
+      "rows": 20,
+      "columns": [
+        "emoji_id",
+        "glyph",
+        "n",
+        "valence",
+        "arousal",
+        "sd_v",
+        "sd_a",
+        "ci_v_low",
+        "ci_v_high",
+        "ci_a_low",
+        "ci_a_high",
+        "dispersion",
+        "repeat_distance",
+        "participant_median_rt_s",
+        "partial_sensitivity_distance"
+      ]
+    },
+    {
+      "path": "results\\interim-summary-2026-10-08.csv",
+      "rows": 20,
+      "columns": [
+        "emoji_id",
+        "glyph",
+        "n",
+        "valence",
+        "arousal",
+        "sd_v",
+        "sd_a",
+        "ci_v_low",
+        "ci_v_high",
+        "ci_a_low",
+        "ci_a_high",
+        "dispersion",
+        "repeat_distance",
+        "participant_median_rt_s",
+        "partial_sensitivity_distance"
+      ]
+    },
+    {
+      "path": "results\\interim-comparison-2026-10-14.csv",
+      "rows": 20,
+      "columns": [
+        "emoji_id",
+        "glyph",
+        "previous_v",
+        "previous_a",
+        "current_v",
+        "current_a",
+        "delta_v",
+        "delta_a",
+        "center_shift",
+        "previous_dispersion",
+        "current_dispersion",
+        "previous_repeat_distance",
+        "current_repeat_distance"
+      ]
+    },
+    {
+      "path": "results\\interim-comparison-2026-10-13.csv",
+      "rows": 20,
+      "columns": [
+        "emoji_id",
+        "glyph",
+        "previous_v",
+        "previous_a",
+        "current_v",
+        "current_a",
+        "delta_v",
+        "delta_a",
+        "center_shift",
+        "previous_dispersion",
+        "current_dispersion",
+        "previous_repeat_distance",
+        "current_repeat_distance"
+      ]
+    },
+    {
+      "path": "results\\final-neutral-relative-summary-2026-10-14.csv",
+      "rows": 20,
+      "columns": [
+        "emoji_id",
+        "glyph",
+        "n",
+        "delta_v",
+        "delta_a",
+        "sd_delta_v",
+        "sd_delta_a",
+        "ci_delta_v_low",
+        "ci_delta_v_high",
+        "ci_delta_a_low",
+        "ci_delta_a_high",
+        "positive_high_count",
+        "positive_low_count",
+        "negative_low_count",
+        "negative_high_count"
+      ]
+    }
+  ],
+  "json_tables": [
+    {
+      "path": "tsconfig.json",
+      "keys": [
+        "compilerOptions",
+        "include",
+        "exclude"
+      ]
+    },
+    {
+      "path": "package.json",
+      "keys": [
+        "name",
+        "version",
+        "private",
+        "scripts",
+        "dependencies",
+        "devDependencies"
+      ]
+    },
+    {
+      "path": "results\\interim-checks-2026-10-14.json",
+      "keys": [
+        "date",
+        "previous_date",
+        "checks",
+        "sensitivity"
+      ]
+    },
+    {
+      "path": "results\\interim-checks-2026-10-13.json",
+      "keys": [
+        "date",
+        "previous_date",
+        "checks",
+        "sensitivity"
+      ]
+    },
+    {
+      "path": "results\\interim-checks-2026-10-12.json",
+      "keys": [
+        "checks",
+        "sensitivity"
+      ]
+    },
+    {
+      "path": "results\\interim-analysis-2026-10-14.json",
+      "keys": [
+        "rows",
+        "sessions",
+        "complete",
+        "analysis_rows",
+        "partial_analysis_rows",
+        "quality",
+        "block_stats",
+        "closest_pairs",
+        "participant",
+        "rt_quantiles_s",
+        "rt_over_30_s",
+        "rt_over_60_s",
+        "summary"
+      ]
+    },
+    {
+      "path": "results\\interim-analysis-2026-10-13.json",
+      "keys": [
+        "rows",
+        "sessions",
+        "complete",
+        "analysis_rows",
+        "partial_analysis_rows",
+        "quality",
+        "block_stats",
+        "closest_pairs",
+        "participant",
+        "rt_quantiles_s",
+        "rt_over_30_s",
+        "rt_over_60_s",
+        "summary"
+      ]
+    },
+    {
+      "path": "results\\interim-analysis-2026-10-12.json",
+      "keys": [
+        "rows",
+        "sessions",
+        "complete",
+        "analysis_rows",
+        "partial_analysis_rows",
+        "quality",
+        "block_stats",
+        "closest_pairs",
+        "participant",
+        "rt_quantiles_s",
+        "rt_over_30_s",
+        "rt_over_60_s",
+        "summary"
+      ]
+    },
+    {
+      "path": "results\\interim-analysis-2026-10-08.json",
+      "keys": [
+        "rows",
+        "sessions",
+        "complete",
+        "analysis_rows",
+        "partial_analysis_rows",
+        "quality",
+        "block_stats",
+        "closest_pairs",
+        "participant",
+        "rt_quantiles_s",
+        "rt_over_30_s",
+        "rt_over_60_s",
+        "summary"
+      ]
+    },
+    {
+      "path": "results\\final-emoji-structure-2026-10-14.json",
+      "keys": [
+        "status",
+        "confirmed_date",
+        "confirmation",
+        "n_complete_sessions",
+        "analysis_rows",
+        "reference_emoji_id",
+        "asset_version",
+        "coordinates",
+        "difference_range",
+        "reference_uncertainty",
+        "classification_thresholds",
+        "missing_or_uncertain_state_policy",
+        "items"
+      ]
+    }
+  ],
+  "authoritative_structure": "results/final-emoji-structure-2026-10-14.json",
+  "superseded_product_code": "src/data/vovi-emojis.ts",
+  "speech_text_training_labels_available": false,
+  "conclusion": "Survey VA perceptions define assets and representative positions, not speech classifier targets/thresholds."
+}

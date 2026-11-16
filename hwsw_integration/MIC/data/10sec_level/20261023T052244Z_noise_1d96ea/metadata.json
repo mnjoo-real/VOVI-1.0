@@ -1,0 +1,98 @@
+{
+  "label": "NOISE",
+  "split": "calibration",
+  "source": "hardware",
+  "distance_m": 0.5,
+  "angle_deg": null,
+  "note": "noise profile",
+  "gains": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "noise_power": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "floor": 0.002,
+  "threshold_db": 3,
+  "seconds": 10.0,
+  "warmup_s": 1,
+  "interval_s": 0.5,
+  "window_packets": 32,
+  "sample_rate": 16000,
+  "oled_updates": false,
+  "save_raw": true,
+  "highpass_hz": 150.0,
+  "offset_db": 0.0,
+  "noise_profile": null,
+  "direction_frame": "wearer_mic12_right_mic34_left_v1",
+  "left_mics": [
+    3,
+    4
+  ],
+  "right_mics": [
+    1,
+    2
+  ],
+  "trial_id": "20261023T052244Z_noise_1d96ea",
+  "status": "complete",
+  "rows": 16,
+  "started_utc": "2026-10-23T05:22:44.995750+00:00",
+  "gaps": [
+    {
+      "group": 0,
+      "at_s": 7.072,
+      "missing_s": 0.576
+    },
+    {
+      "group": 1,
+      "at_s": 7.056,
+      "missing_s": 0.592
+    },
+    {
+      "group": 0,
+      "at_s": 8.64,
+      "missing_s": 0.912
+    },
+    {
+      "group": 1,
+      "at_s": 8.64,
+      "missing_s": 0.912
+    }
+  ],
+  "raw_files": [
+    "MIC1_raw.csv",
+    "MIC1.wav",
+    "MIC2_raw.csv",
+    "MIC2.wav",
+    "MIC3_raw.csv",
+    "MIC3.wav",
+    "MIC4_raw.csv",
+    "MIC4.wav"
+  ],
+  "raw_samples_per_mic": [
+    176000,
+    176000,
+    176000,
+    176000
+  ],
+  "raw_group_start_indices": [
+    21733376,
+    21733376
+  ],
+  "raw_capture_complete": true,
+  "raw_gap_frames": [
+    23808,
+    24064
+  ],
+  "raw_format": "ESP32 transmitted PCM16 before PC gain/noise calibration; not I2S signed32",
+  "raw_time_reference": "time_s starts at each bus's first packet; buses are not sample synchronized",
+  "raw_gap_fill": "audio dropped by the device is zero-filled and marked phase=gap",
+  "wav_warmup_excluded": true,
+  "gap_total_s": 2.992,
+  "ended_utc": "2026-10-23T05:22:59.447259+00:00"
+}

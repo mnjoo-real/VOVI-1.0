@@ -1,0 +1,269 @@
+{
+  "model": "D0 + Embedding",
+  "labels": [
+    "happiness",
+    "angry",
+    "disgust",
+    "fear",
+    "neutral",
+    "sadness",
+    "surprise"
+  ],
+  "encoder_revision": "6eba34a2485ea31cb03600241787c3a5edab8626",
+  "files": [
+    {
+      "path": "backend/__init__.py",
+      "source": "backend/__init__.py",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "transform": null
+    },
+    {
+      "path": "backend/embedding_ser.py",
+      "source": "backend/embedding_ser.py",
+      "source_sha256": "7345fd41a865a3a64cdf3c5df6aa79a78285a3738715d829dadac0fc26176435",
+      "sha256": "ef731ee48b9e5c7196437856b0dceb3ca45546e1c44cc7cc982b11c05c0b8444",
+      "transform": "Use package-relative emoji_structure import; inference logic unchanged."
+    },
+    {
+      "path": "backend/emoji_structure.py",
+      "source": "backend/emoji_structure.py",
+      "source_sha256": "ff3e58abb64ce244a7e57766d2a88c563aa340d69d7fbfd2563d6e395ba891f5",
+      "sha256": "ff3e58abb64ce244a7e57766d2a88c563aa340d69d7fbfd2563d6e395ba891f5",
+      "transform": null
+    },
+    {
+      "path": "config/embedding-ser.json",
+      "source": "config/embedding-ser.json",
+      "source_sha256": "ab721bc02a94f342b4cc843ed31a4250ac9193db1fcd71733c0abef3e0f60f6d",
+      "sha256": "ab721bc02a94f342b4cc843ed31a4250ac9193db1fcd71733c0abef3e0f60f6d",
+      "transform": null
+    },
+    {
+      "path": "config/emotion.yaml",
+      "source": "config/emotion.yaml",
+      "source_sha256": "5b9c0535913b3029262e887ba8c8f558104eb59d832dd51c49450c0b8aaa5afb",
+      "sha256": "5b9c0535913b3029262e887ba8c8f558104eb59d832dd51c49450c0b8aaa5afb",
+      "transform": null
+    },
+    {
+      "path": "config/emoji-structure.json",
+      "source": "config/emoji-structure.json",
+      "source_sha256": "147a6ebcb4e1fac08138fbc523b271d9b602cfd445671fd064a2b54f922f00d6",
+      "sha256": "147a6ebcb4e1fac08138fbc523b271d9b602cfd445671fd064a2b54f922f00d6",
+      "transform": null
+    },
+    {
+      "path": "config/ser-emoji-mapping.json",
+      "source": "config/ser-emoji-mapping.json",
+      "source_sha256": "ac25f15c186192de6a87931d3b427c9d406ae4b77536382bb7b4e594fa5b9b5a",
+      "sha256": "ac25f15c186192de6a87931d3b427c9d406ae4b77536382bb7b4e594fa5b9b5a",
+      "transform": null
+    },
+    {
+      "path": "fine tuning/results/cpu-pilot/model/config.json",
+      "source": "fine tuning/results/cpu-pilot/model/config.json",
+      "source_sha256": "c0962c3d1f065972bbebbba0bbffb8016ef4e9aae4a9b07e5fec22f770d2cddb",
+      "sha256": "c0962c3d1f065972bbebbba0bbffb8016ef4e9aae4a9b07e5fec22f770d2cddb",
+      "transform": null
+    },
+    {
+      "path": "fine tuning/results/cpu-pilot/model/preprocessor_config.json",
+      "source": "fine tuning/results/cpu-pilot/model/preprocessor_config.json",
+      "source_sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf",
+      "sha256": "60ca5a31e13f69ee2fbf147504c8676db5f6398fd7a6b12294341dff838edfcf",
+      "transform": null
+    },
+    {
+      "path": "fine tuning/results/cpu-pilot/model/model.safetensors",
+      "source": "fine tuning/results/cpu-pilot/model/model.safetensors",
+      "source_sha256": "efa5ac1a13b2d2f42182738e44794b1eb4c0cdd221a8b4ae11304c3a5f5fae95",
+      "sha256": "efa5ac1a13b2d2f42182738e44794b1eb4c0cdd221a8b4ae11304c3a5f5fae95",
+      "transform": null
+    },
+    {
+      "path": "fine tuning/results/cpu-pilot/model_snapshot.json",
+      "source": "fine tuning/results/cpu-pilot/model_snapshot.json",
+      "source_sha256": "074ff54474cceb3155c0f51cba6ef298ce75c3e3c46b81ba6dc9668ddf30b146",
+      "sha256": "074ff54474cceb3155c0f51cba6ef298ce75c3e3c46b81ba6dc9668ddf30b146",
+      "transform": null
+    },
+    {
+      "path": "fine tuning/results/embedding-7emotion-2026-10-15/cache/identity.json",
+      "source": "fine tuning/results/embedding-7emotion-2026-10-15/cache/identity.json",
+      "source_sha256": "0ee4703da5a096683520f808aeb590a4c4b02ca11fb73392ab6c3129a9d50472",
+      "sha256": "0ee4703da5a096683520f808aeb590a4c4b02ca11fb73392ab6c3129a9d50472",
+      "transform": null
+    },
+    {
+      "path": "fine tuning/results/embedding-7emotion-2026-10-15/heads/embedding_mlp64.pt",
+      "source": "fine tuning/results/embedding-7emotion-2026-10-15/heads/embedding_mlp64.pt",
+      "source_sha256": "9bbaedb64f19eb34ac071b133f270e276853ec3eb7e33151557bcebaa8d556fe",
+      "sha256": "9bbaedb64f19eb34ac071b133f270e276853ec3eb7e33151557bcebaa8d556fe",
+      "transform": null
+    },
+    {
+      "path": "fine tuning/results/embedding-7emotion-2026-10-15/heads/protocol.json",
+      "source": "fine tuning/results/embedding-7emotion-2026-10-15/heads/protocol.json",
+      "source_sha256": "9f4e39a2743d5b3bcf3be41d0f2db3e6974f0343fae9892e1c95741e61fa1b63",
+      "sha256": "9f4e39a2743d5b3bcf3be41d0f2db3e6974f0343fae9892e1c95741e61fa1b63",
+      "transform": null
+    },
+    {
+      "path": "fine tuning/results/embedding-7emotion-2026-10-15/heads/selection_before_test.json",
+      "source": "fine tuning/results/embedding-7emotion-2026-10-15/heads/selection_before_test.json",
+      "source_sha256": "ec84a6982e5f0d70942c5361d0516c0d63d7dce3a188a0a38ca9826c21a55726",
+      "sha256": "ec84a6982e5f0d70942c5361d0516c0d63d7dce3a188a0a38ca9826c21a55726",
+      "transform": null
+    },
+    {
+      "path": "fine tuning/results/embedding-7emotion-2026-10-15/heads/summary.json",
+      "source": "fine tuning/results/embedding-7emotion-2026-10-15/heads/summary.json",
+      "source_sha256": "bedae4ef30253183ca0e2d88b71e5c2eb631575551603dd8fcc8592c4cbe22df",
+      "sha256": "bedae4ef30253183ca0e2d88b71e5c2eb631575551603dd8fcc8592c4cbe22df",
+      "transform": null
+    },
+    {
+      "path": "fine tuning/results/ser-calibration-abstention-2026-10-21/parameters_before_test.json",
+      "source": "fine tuning/results/ser-calibration-abstention-2026-10-21/parameters_before_test.json",
+      "source_sha256": "77bd9db5855506194426e436438c6140dd11080c30d0f2bab205d648a069e875",
+      "sha256": "77bd9db5855506194426e436438c6140dd11080c30d0f2bab205d648a069e875",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/1f604.svg",
+      "source": "frontend/assets/twemoji-14.0.2/1f604.svg",
+      "source_sha256": "aa02ba3edc78a206b1d9851b16f2d97eb5943c6405fbec0893d52f3d5144aa2b",
+      "sha256": "aa02ba3edc78a206b1d9851b16f2d97eb5943c6405fbec0893d52f3d5144aa2b",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/1f60a.svg",
+      "source": "frontend/assets/twemoji-14.0.2/1f60a.svg",
+      "source_sha256": "bda4e6d76f6b82b87f43755d551b36dd7cfb0d0117fb798435270e7c1127a87e",
+      "sha256": "bda4e6d76f6b82b87f43755d551b36dd7cfb0d0117fb798435270e7c1127a87e",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/1f60c.svg",
+      "source": "frontend/assets/twemoji-14.0.2/1f60c.svg",
+      "source_sha256": "957a957def203e442cfc1db84436fb025626da93b24a53bfac0139cba5379526",
+      "sha256": "957a957def203e442cfc1db84436fb025626da93b24a53bfac0139cba5379526",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/1f60d.svg",
+      "source": "frontend/assets/twemoji-14.0.2/1f60d.svg",
+      "source_sha256": "e17d4d0339ce34ba1ee3274fdc98a1bd5ca4a8f309861b63b746970a609d7d63",
+      "sha256": "e17d4d0339ce34ba1ee3274fdc98a1bd5ca4a8f309861b63b746970a609d7d63",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/1f610.svg",
+      "source": "frontend/assets/twemoji-14.0.2/1f610.svg",
+      "source_sha256": "0814064e227c96db27c5428d3a4922425b4ba68661d6a590c34fb0b79b8f59b3",
+      "sha256": "0814064e227c96db27c5428d3a4922425b4ba68661d6a590c34fb0b79b8f59b3",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/1f614.svg",
+      "source": "frontend/assets/twemoji-14.0.2/1f614.svg",
+      "source_sha256": "fa01d001fa44498bc5809fa7431b6142207c5c2fd8737c24a5b27c2c628da270",
+      "sha256": "fa01d001fa44498bc5809fa7431b6142207c5c2fd8737c24a5b27c2c628da270",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/1f621.svg",
+      "source": "frontend/assets/twemoji-14.0.2/1f621.svg",
+      "source_sha256": "26ff86c1655b7c86feda5a7ce77d55cbebfd346fcc341e8184f702e49eb36314",
+      "sha256": "26ff86c1655b7c86feda5a7ce77d55cbebfd346fcc341e8184f702e49eb36314",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/1f622.svg",
+      "source": "frontend/assets/twemoji-14.0.2/1f622.svg",
+      "source_sha256": "5527ea193cb91de1cea4f3e273eb53b029afc536f1bc79c7ce38e95e658e006e",
+      "sha256": "5527ea193cb91de1cea4f3e273eb53b029afc536f1bc79c7ce38e95e658e006e",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/1f624.svg",
+      "source": "frontend/assets/twemoji-14.0.2/1f624.svg",
+      "source_sha256": "cb7afd3340f443e389fe3e11f0deacd2e60e79506c8e70aa5b7d03485b187fd2",
+      "sha256": "cb7afd3340f443e389fe3e11f0deacd2e60e79506c8e70aa5b7d03485b187fd2",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/1f62e.svg",
+      "source": "frontend/assets/twemoji-14.0.2/1f62e.svg",
+      "source_sha256": "4050b8f2a75f5e63a120d6337befbf184490bb39498d3fb66f70f15d4a921691",
+      "sha256": "4050b8f2a75f5e63a120d6337befbf184490bb39498d3fb66f70f15d4a921691",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/1f630.svg",
+      "source": "frontend/assets/twemoji-14.0.2/1f630.svg",
+      "source_sha256": "c5f5535f429ac5a4a500bacef0bf5ca414d2ed0fdd43957003bbe74e1e2719c4",
+      "sha256": "c5f5535f429ac5a4a500bacef0bf5ca414d2ed0fdd43957003bbe74e1e2719c4",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/1f631.svg",
+      "source": "frontend/assets/twemoji-14.0.2/1f631.svg",
+      "source_sha256": "c050671286ff22d29215d2ecf081a85337b164bdc007e6d342b47f39ef11a339",
+      "sha256": "c050671286ff22d29215d2ecf081a85337b164bdc007e6d342b47f39ef11a339",
+      "transform": null
+    },
+    {
+      "path": "frontend/assets/twemoji-14.0.2/LICENSE-GRAPHICS",
+      "source": "frontend/assets/twemoji-14.0.2/LICENSE-GRAPHICS",
+      "source_sha256": "8ae9438818c26e4873b91d8c6ad620526c011e27e125677f13031eda903f007c",
+      "sha256": "8ae9438818c26e4873b91d8c6ad620526c011e27e125677f13031eda903f007c",
+      "transform": null
+    },
+    {
+      "path": "__init__.py",
+      "source": "scripts\\d0_bundle_template\\__init__.py",
+      "source_sha256": "16fc47f75afe9a0aa87d37b54bff6fe09e398a14620c5025c718118b15edd562",
+      "sha256": "16fc47f75afe9a0aa87d37b54bff6fe09e398a14620c5025c718118b15edd562",
+      "transform": null
+    },
+    {
+      "path": "infer.py",
+      "source": "scripts\\d0_bundle_template\\infer.py",
+      "source_sha256": "da766899c43ed1c166ed7af811706670f0fa8c3bd8d6b301462bb117c5913918",
+      "sha256": "da766899c43ed1c166ed7af811706670f0fa8c3bd8d6b301462bb117c5913918",
+      "transform": null
+    },
+    {
+      "path": "README_KO.md",
+      "source": "scripts\\d0_bundle_template\\README_KO.md",
+      "source_sha256": "0d6513ea30cf04867b397444c379a882121b58335879d137d59d55b39425b5ae",
+      "sha256": "0d6513ea30cf04867b397444c379a882121b58335879d137d59d55b39425b5ae",
+      "transform": null
+    },
+    {
+      "path": "requirements-tested.txt",
+      "source": "scripts\\d0_bundle_template\\requirements-tested.txt",
+      "source_sha256": "05eab40229bf282f7b0e415a8f8eeecb946d6916708c1611bc62956c92e799b7",
+      "sha256": "05eab40229bf282f7b0e415a8f8eeecb946d6916708c1611bc62956c92e799b7",
+      "transform": null
+    },
+    {
+      "path": "requirements.txt",
+      "source": "scripts\\d0_bundle_template\\requirements.txt",
+      "source_sha256": "bac4669a016fd85d08251a3774a365b6811fe94a829f6800e192f4c9394abeb4",
+      "sha256": "bac4669a016fd85d08251a3774a365b6811fe94a829f6800e192f4c9394abeb4",
+      "transform": null
+    },
+    {
+      "path": "verify_bundle.py",
+      "source": "scripts\\d0_bundle_template\\verify_bundle.py",
+      "source_sha256": "742d759af604288ba4efec09aed3934899bbadb72ca5f6fc03b404a2e55057eb",
+      "sha256": "742d759af604288ba4efec09aed3934899bbadb72ca5f6fc03b404a2e55057eb",
+      "transform": null
+    }
+  ],
+  "runtime_paths": "Relative to bundle root; original folder layout preserved.",
+  "default": "Uncalibrated raw probabilities and original fixed thresholds; calibration/dev policy opt-in."
+}

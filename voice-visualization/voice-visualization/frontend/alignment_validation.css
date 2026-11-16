@@ -1,0 +1,14 @@
+.alignment65-track { position:relative; height:30px; margin:5px 0 8px 5em; background:#eee; }
+.alignment65-bound { position:absolute; top:2px; height:25px; box-sizing:border-box; min-width:2px; overflow:visible; white-space:nowrap; font-size:12px; }
+.alignment65-canonical { background:#ccc; border:1px solid #777; }
+.alignment65-candidate { background:#b9cceb; border:1px solid #435e8b; }
+.alignment65-label { position:absolute; left:-5em; top:3px; }
+.alignment65-question { margin:16px 0; padding:12px; }
+.alignment65-question label { display:block; margin:8px 0; }
+.alignment65-unit-row { margin:16px 0; padding:12px; border:1px solid #aaa; border-radius:6px; }
+.alignment65-unit-row button { margin:0 8px; }
+.alignment65-short-unit { padding:10px; border-left:4px solid #9a5a00; background:#fff4dd; }
+.alignment65-short-badge { display:block; margin-bottom:6px; color:#754300; }
+.alignment65-short-help { padding:10px; background:#fff4dd; color:#754300; line-height:1.6; }
+.alignment65-heard-label { display:block; margin-top:12px; }
+.alignment65-heard { display:block; box-sizing:border-box; width:100%; max-width:600px; padding:8px; margin-top:6px; font:inherit; }

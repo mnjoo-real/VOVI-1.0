@@ -1,0 +1,67 @@
+{
+  "source_audio": "speech_full.wav",
+  "development_subset": true,
+  "total_words": 91,
+  "words_with_valid_pitch": 39,
+  "visual_mapping": {
+    "granularity": "word",
+    "scope": "full_recording",
+    "source_audio": "speech_full.wav",
+    "full_audio_duration": 1027.08825,
+    "pitch": {
+      "min_hz": 101.40847938173854,
+      "median_hz": 226.34692241356368,
+      "max_hz": 400.97481460606457,
+      "valid_count": 721,
+      "low_color": "#83BF9A",
+      "neutral_color": "#FFFFFF",
+      "high_color": "#D35634",
+      "strategy": "piecewise_linear_rgb",
+      "missing": "neutral",
+      "rounding": "nearest_integer_ties_to_even"
+    },
+    "volume": {
+      "min_rms": 0.0011635940481095175,
+      "max_rms": 0.12329573070605578,
+      "valid_count": 1585,
+      "font_weights": [
+        300,
+        500,
+        700,
+        900
+      ],
+      "strategy": "equal_range_bins",
+      "bin_edges": [
+        0.031696628212596084,
+        0.06222966237708265,
+        0.09276269654156921
+      ],
+      "boundary_rule": "internal boundary belongs to upper bin; clamp outside range",
+      "missing_or_collapsed": 500
+    },
+    "punctuation": {
+      "extension": "~",
+      "emphasis": "!",
+      "pause_before": "…",
+      "suffix_order": [
+        "extension",
+        "emphasis"
+      ],
+      "ordering_status": "implementation convention; not paper-derived",
+      "canonical_text_modified": false
+    }
+  },
+  "font_weight_counts": {
+    "300": 31,
+    "500": 41,
+    "700": 18,
+    "900": 1
+  },
+  "cue_counts": {
+    "extension": 2,
+    "emphasis": 0,
+    "pause_before": 3
+  },
+  "words_with_multiple_cues": 0,
+  "interpretation": "development diagnostics; not research outcomes"
+}

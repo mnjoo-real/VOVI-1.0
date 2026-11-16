@@ -1,0 +1,98 @@
+{
+  "old_mode": "isolated",
+  "production_hashes_before": {
+    "data/processed/speech_full_timeline.json": "4218025a4d8ab65b2d1217b4073d5a65708abcd392e2810822587488568cf42b",
+    "data/processed/speech_debug_timeline.json": "b627f0a4d6dc5b04919f3e667c7979119b19f8a6e97ec77402e3f177637ee101",
+    "data/processed/speech_full_detection_report.json": "7e1d1a07c0e6658b3eed452dcfd03877f13f67a677de4409ed6cf5708096c891",
+    "data/processed/speech_full_detected_events.json": "e9bbbf340bdf6e0ddd4b9eeed52d748b9ade9200d7b1b784d21ab16e29538915",
+    "data/processed/speech_full_visualization_report.json": "9ca739cb63a798c88bcdc9683c111535304149b29aa62bce2ce170138ac35db7",
+    "data/processed/speech_debug_visualization_report.json": "46ca4fc46371c27233a4c04f4ffb18522f3daa25164c3cd74c9f12c38bd589ef",
+    "data/processed/speech_debug_metadata.json": "2a295720a16f044f0ec21161f367c1f4ed6fa3d9ce489f9591c7627ef0b6f8da",
+    "config/audio_features.yaml": "a7ffbaa8e436d924cc7a00675c396bac6673c0efff509ad911a7a317aeb17c48"
+  },
+  "old_pitch": {
+    "min": 101.40847938173854,
+    "median": 226.34692241356368,
+    "max": 400.97481460606457,
+    "valid_count": 721
+  },
+  "old_thresholds": {
+    "extension_duration_per_syllable": 0.4899999999999963,
+    "extension_min_rms": 0.019491868422199507,
+    "emphasis_pitch_hz": 289.3236599107488,
+    "emphasis_rms": 0.06938726919145753,
+    "pause_gap_seconds": 0.4599999999999938
+  },
+  "old_visual_mapping": {
+    "granularity": "word",
+    "scope": "full_recording",
+    "source_audio": "speech_full.wav",
+    "full_audio_duration": 1027.08825,
+    "pitch": {
+      "min_hz": 101.40847938173854,
+      "median_hz": 226.34692241356368,
+      "max_hz": 400.97481460606457,
+      "valid_count": 721,
+      "low_color": "#83BF9A",
+      "neutral_color": "#FFFFFF",
+      "high_color": "#D35634",
+      "strategy": "piecewise_linear_rgb",
+      "missing": "neutral",
+      "rounding": "nearest_integer_ties_to_even"
+    },
+    "volume": {
+      "min_rms": 0.0011635940481095175,
+      "max_rms": 0.12329573070605578,
+      "valid_count": 1585,
+      "font_weights": [
+        300,
+        500,
+        700,
+        900
+      ],
+      "strategy": "equal_range_bins",
+      "bin_edges": [
+        0.031696628212596084,
+        0.06222966237708265,
+        0.09276269654156921
+      ],
+      "boundary_rule": "internal boundary belongs to upper bin; clamp outside range",
+      "missing_or_collapsed": 500
+    },
+    "punctuation": {
+      "extension": "~",
+      "emphasis": "!",
+      "pause_before": "…",
+      "suffix_order": [
+        "extension",
+        "emphasis"
+      ],
+      "ordering_status": "implementation convention; not paper-derived",
+      "canonical_text_modified": false
+    }
+  },
+  "old_emphasis_ids": [
+    "word_0007_0003",
+    "word_0030_0003",
+    "word_0080_0004",
+    "word_0101_0001",
+    "word_0122_0002",
+    "word_0146_0002",
+    "word_0152_0001",
+    "word_0162_0002",
+    "word_0173_0001",
+    "word_0178_0003",
+    "word_0189_0002",
+    "word_0192_0001",
+    "word_0292_0002",
+    "word_0428_0001"
+  ],
+  "authorization": {
+    "recommendation": "RECOMMEND_MIGRATION_TO_CONTINUOUS",
+    "completed": 56,
+    "selected": 56,
+    "completion_percentage": 100.0,
+    "dataset_id": "aa55c3340b2a883efc9b376be6ec4848b57e0108a4d490dacccdf3a77e2befa8"
+  },
+  "source_audio_sha256": "22813dffd18136a5c5cbd1e38f71d014a73e1c9b0a0ec475f6e0b1fc1153b4bd"
+}
