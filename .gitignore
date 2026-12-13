@@ -49,3 +49,13 @@ cache/
 
 # Raw microphone sample captures
 **/MIC/data/**/*_raw.csv
+
+# Editor settings and local AI-agent notes (local only)
+.vscode/
+**/.vscode/
+.DS_Store
+AGENTS.md
+CLAUDE.md
+
+# ESP-IDF build output (regenerate with idf.py build)
+**/firmware/build/
